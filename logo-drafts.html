@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 로고 시안</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#2b2d31;--mute:#6a6c70;--sand:#f4efe6;--line:#e4ddd0;--tang:#b85712}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fbf9f5;color:var(--ink);font:16px/1.6 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:56px 24px 80px}
+header .k{font-size:14px;font-weight:700;color:var(--tang)}
+header h1{font-size:clamp(26px,4vw,38px);margin:6px 0 12px;line-height:1.25}
+header p{margin:0;color:var(--mute);max-width:760px}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 40px;padding:0;list-style:none}
+.rules li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.stage{background:var(--sand);padding:44px 32px 36px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.stage svg{width:min(100%,330px);height:auto}
+.stage .slogan{font-size:15px;letter-spacing:.35em;color:var(--mute);margin-left:.35em}
+.apps{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.dark{background:#2b2d31;border-radius:10px;padding:10px 16px;display:flex}
+.dark svg{height:38px;width:auto}
+.tiny svg{height:22px;width:auto;display:block}
+.apps small{color:var(--mute);font-size:12px;margin-left:auto}
+.body{padding:18px 22px 22px}
+.body h2{font-size:20px;margin:0 0 4px;display:flex;gap:10px;align-items:baseline}
+.body h2 b{font-size:14px;color:#fff;background:var(--ink);border-radius:6px;padding:1px 8px}
+.body p{margin:0;color:var(--mute);font-size:15px}
+.lock{margin-top:56px}
+.lock h2{font-size:22px;margin:0 0 6px}
+.lock>p{color:var(--mute);margin:0 0 18px}
+.lockrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.lockrow .stage{border-radius:20px;flex-direction:row;justify-content:center;gap:22px;min-height:200px}
+.lockrow .stage svg{width:150px}
+.lockrow .v{flex-direction:column}
+.divider{width:1px;align-self:stretch;background:#cfc6b6}
+.lt b{display:block;font-size:18px}
+.lt span{font-size:13px;color:var(--mute)}
+footer{margin-top:48px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+<div class="wrap">
+  <header>
+    <span class="k">[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업</span>
+    <h1>눌굽 로고 시안 <small style="font-size:.5em;color:#b85712">· E안으로 확정</small></h1>
+    <p>"눌굽" 글자가 모두 곧은 획(ㄴ ㅜ ㄹ ㄱ ㅜ ㅂ)으로 이루어진 점을 살려, 글씨 자체를 로고로 썼습니다. 현무암 질감은 작은 부분에만 넣었습니다. 카드마다 어두운 바탕과 아주 작은 크기에서 어떻게 보이는지도 함께 확인할 수 있습니다.</p>
+  </header>
+  <ul class="rules"><li>글씨가 곧 로고</li><li>각진 획</li><li>현무암 질감은 작게</li><li>정갈하고 자연스럽게</li><li>너무 귀엽거나 무겁지 않게</li></ul>
+  <section class="grid" id="grid" aria-label="로고 시안"></section>
+
+  <section class="lock" aria-label="조합 예시">
+    <h2>슬로건 조합 예시</h2>
+    <p>고른 시안을 가로형과 세로형으로 쓰면 이렇게 됩니다. (예시는 확정한 E안)</p>
+    <div class="lockrow">
+      <div class="stage"><span data-mark="E"></span><span class="divider"></span><div class="lt"><b>제주가 쌓이는 집</b><span>제주 구옥 복합 문화 팝업</span></div></div>
+      <div class="stage v"><span data-mark="E"></span><div class="lt" style="text-align:center"><b>제주가 쌓이는 집</b><span>제주 구옥 복합 문화 팝업</span></div></div>
+    </div>
+  </section>
+  <footer>로고는 웹에서 직접 그린 시안입니다. 하나를 고르면 획 두께, 간격, 질감 위치를 더 다듬어 최종 파일(SVG, PNG)로 정리합니다.</footer>
+</div>
+
+<script>
+{
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const basalt = (id, base, pore, speck) => {
+    let s = `<pattern id="${id}" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="${base}"/>`;
+    for (let i = 0; i < 26; i++) s += `<ellipse cx="${(rnd() * 36).toFixed(1)}" cy="${(rnd() * 36).toFixed(1)}" rx="${(0.5 + rnd() * 1.7).toFixed(1)}" ry="${(0.4 + rnd() * 1.2).toFixed(1)}" fill="${pore}"/>`;
+    for (let i = 0; i < 14; i++) s += `<circle cx="${(rnd() * 36).toFixed(1)}" cy="${(rnd() * 36).toFixed(1)}" r="${(0.3 + rnd() * 0.6).toFixed(1)}" fill="${speck}"/>`;
+    return s + '</pattern>';
+  };
+  document.getElementById('defs').innerHTML = basalt('bs', '#3c3e42', '#1c1d20', '#74777c') + basalt('bsL', '#8d9095', '#55585d', '#c4c6c9');
+
+  const P = { ni: 'M22 4 V30 H78', gi: 'M22 6 H78 V32', bar: 'M4 46 H96', stem: 'M50 46 V60',
+              ri: 'M18 70 H82 V92 H18 V114 H82', bi: 'M18 70 V114 H82 V70 M18 92 H82' };
+  const SYL = [{ x: 0, parts: ['ni', 'bar', 'stem', 'ri'], id: 'nul' }, { x: 118, parts: ['gi', 'bar', 'stem', 'bi'], id: 'gup' }];
+
+  const stones = () => {
+    let s = '', x = 0, k = 0;
+    while (x < 214) {
+      const w = 16 + rnd() * 14, top = 134 + rnd() * 3, j = () => (rnd() * 2.4 - 1.2).toFixed(1);
+      const r = Math.min(x + w, 218);
+      s += `<path d="M${x + 2} ${top + 2 + +j()} L${(x + r) / 2} ${top + +j()} L${r - 2} ${top + 2 + +j()} L${r - 1} ${150 + +j()} L${x + 1} ${150 + +j()}Z" fill="url(#BS)"/>`;
+      x = r + 3; k++;
+    }
+    return s;
+  };
+
+  const D = {
+    A: { name: '받침에 돌 한 점', sw: 9, desc: '가장 정갈한 기본형. 굽의 받침 ㅂ 안쪽 한 칸만 현무암으로 채워, 집 안에 무언가 쌓여 있는 느낌을 작게 줍니다.',
+         extra: sw => `<rect x="${118 + 18 + sw / 2 + 1.5}" y="${70 + sw / 2 + 1.5}" width="${64 - sw - 3}" height="${22 - sw - 3}" fill="url(#BS)"/>` },
+    B: { name: '현무암으로 쓴 ㄹ', sw: 8, stone: { 'nul.ri': 12 }, desc: '눌의 받침 ㄹ 한 글자만 현무암 질감으로 썼습니다. 굽이굽이 이어지는 ㄹ이 돌담이나 올레처럼 보이기도 합니다.' },
+    C: { name: '돌담 밑줄', sw: 9, h: 156, desc: '글씨 아래에 현무암 돌을 한 줄 쌓아 돌담을 표현했습니다. 글씨는 깔끔하게 두고, 질감은 바닥에만 깔았습니다.', extra: () => stones() },
+    D: { name: '현무암 도장', sw: 10, w: 284, desc: '큰 글씨 옆에 작은 현무암 도장을 찍었습니다. 도장은 따로 떼어 스티커, 키링 태그, 굿즈 마크로도 쓸 수 있습니다.',
+         extra: (sw, dark) => `<rect x="236" y="74" width="44" height="44" rx="3" fill="url(#BS)"/><text x="258" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="${dark ? '#2b2d31' : '#f4efe6'}" font-family="Noto Sans KR,sans-serif">제주</text>` },
+    E: { name: '가는 획, 돌 매듭', sw: 5.5, ink: '#3e4a43', noStem: true, desc: '획을 가늘게 해 가볍고 자연스러운 느낌을 줬습니다. ㅜ의 짧은 기둥 자리에 작은 현무암 돌을 매달아 포인트를 줬습니다.',
+         extra: () => SYL.map(s => `<rect x="${s.x + 44}" y="48" width="12" height="15" rx="2" fill="url(#BS)"/>`).join('') },
+    F: { name: '아래로 쌓인 받침', sw: 10, stone: { 'nul.ri': 10, 'gup.bi': 10 }, desc: '위쪽 자음과 모음은 먹색, 아래 받침 두 개는 현무암으로 썼습니다. 아래에 무게가 실려 "쌓이는 집"의 안정감을 줍니다.' }
+  };
+
+  const mark = (key, dark = false) => {
+    const d = D[key], ink = dark ? '#f3efe7' : (d.ink || '#2b2d31'), BS = dark ? 'bsL' : 'bs';
+    const w = d.w || 218, h = d.h || 120;
+    let s = `<svg viewBox="-6 -6 ${w + 12} ${h + 12}" role="img" aria-label="눌굽 로고 ${key}안"><g fill="none" stroke-linecap="square" stroke-linejoin="miter">`;
+    SYL.forEach(sy => sy.parts.forEach(p => {
+      if (p === 'stem' && d.noStem) return;
+      const sw = d.stone && d.stone[`${sy.id}.${p}`];
+      s += `<path transform="translate(${sy.x} 0)" d="${P[p]}" stroke="${sw ? 'url(#BS)' : ink}" stroke-width="${sw || d.sw}"/>`;
+    }));
+    s += '</g>' + (d.extra ? d.extra(d.sw, dark) : '') + '</svg>';
+    return s.replaceAll('#BS', '#' + BS);
+  };
+
+  document.getElementById('grid').innerHTML = Object.keys(D).map(k => `
+    <article class="card">
+      <div class="stage">${mark(k)}<span class="slogan">제주가 쌓이는 집</span></div>
+      <div class="apps"><span class="dark">${mark(k, true)}</span><span class="tiny">${mark(k)}</span><small>어두운 바탕 · 작은 크기</small></div>
+      <div class="body"><h2><b>${k}안</b>${D[k].name}</h2><p>${D[k].desc}</p></div>
+    </article>`).join('');
+  document.querySelectorAll('[data-mark]').forEach(el => { el.outerHTML = mark(el.dataset.mark); });
+}
+</script>
+</body>
+</html>
