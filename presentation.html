@@ -103,8 +103,8 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
 .zone p{font-size:27px;margin:0 0 18px}
 .zone .price{margin-top:auto;align-self:flex-start;font-size:22px;font-weight:700;padding:8px 20px;border-radius:999px;background:#fff}
 .zone .price.paid{background:var(--straw)}
-.money{display:grid;gap:16px}
-.money div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--panel);border-radius:18px;padding:24px 32px;font-size:30px}
+.money{display:grid;gap:12px}
+.money div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--panel);border-radius:18px;padding:16px 28px;font-size:28px}
 .money div span{font-weight:800;font-family:"Gothic A1",sans-serif}
 .money div.free span{color:var(--teal)}
 .money div.paid span{color:var(--tangink)}
@@ -142,6 +142,56 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 .zpanel p{font-size:27px;margin:0 0 18px}
 .zpanel .price{margin-top:auto;align-self:flex-start;font-size:22px;font-weight:700;padding:8px 20px;border-radius:999px;background:#fff}
 .zpanel .price.paid{background:var(--straw)}
+[data-logo] svg{width:100%;height:auto;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mark{position:absolute;right:110px;top:74px;width:96px;opacity:.92}
+.logo-slide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.logo-slide figure{margin:0;background:var(--warm);border-radius:28px;height:100%;max-height:600px;display:grid;place-items:center}
+.logo-parts{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.logo-parts li{display:flex;gap:22px;align-items:flex-start;background:var(--panel);border-radius:22px;padding:26px 30px}
+.logo-parts b{flex:none;width:50px;height:50px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font:900 24px "Gothic A1",sans-serif}
+.logo-parts h3{font-size:32px;margin-bottom:6px}
+.logo-parts p{margin:0;font-size:24px;color:var(--mute)}
+.brand-id{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.swatches div{display:flex;flex-direction:column;gap:4px;font-size:21px}
+.swatches i{display:block;height:150px;border-radius:18px;margin-bottom:8px}
+.swatches b{font-size:26px}
+.swatches span{color:var(--mute)}
+.kwt{font-size:28px;margin:38px 0 14px}
+.kws{display:flex;flex-wrap:wrap;gap:12px}
+.kws span{background:#fff;border-radius:999px;padding:10px 24px;font-size:24px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tiles>div{border-radius:22px;aspect-ratio:4/3;display:grid;place-items:center}
+.tiles [data-logo]{width:58%}
+.steps.short li{padding:40px 34px}
+.steps.short h3{font-size:46px;margin-bottom:10px}
+.steps.short p{font-size:25px}
+.notthis{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:27px}
+.notthis span{border-radius:999px;padding:10px 26px}
+.notthis .x{background:var(--panel);color:var(--mute);text-decoration:line-through;text-decoration-color:#b9b2a5}
+.notthis .to{font-weight:700;color:var(--mute);padding:0 4px}
+.notthis .o{background:var(--tang);color:#fff;font-weight:700}
+.pact{display:grid;grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr);align-items:center;gap:20px}
+.pact .side{background:#fff;border-radius:26px;padding:34px 36px;display:flex;flex-direction:column;gap:6px}
+.pact .side.us{outline:4px solid var(--point)}
+.pact small{font-size:21px;color:var(--mute)}
+.pact b{font:800 40px "Gothic A1",sans-serif}
+.pact .side span{font-size:23px;color:var(--mute);line-height:1.5}
+.pact .link{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;color:var(--point);font-size:22px}
+.pact .link svg{width:120px}
+.coop-t{font-size:24px;font-weight:700;margin:0 0 14px}
+.coop-t em{font-style:normal;font-size:18px;color:#fff;background:var(--tang);border-radius:999px;padding:3px 14px;margin-left:8px;vertical-align:middle}
+.coop{background:#fff;border-radius:22px;padding:24px 26px;display:flex;gap:16px;align-items:flex-start}
+.coop>b{flex:none;width:42px;height:42px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font:900 20px "Gothic A1",sans-serif}
+.coop h3{font-size:27px;margin-bottom:4px}
+.coop p{margin:0;font-size:21px;color:var(--mute);line-height:1.45}
+.money b small{display:block;font:400 20px "Noto Sans KR",sans-serif;color:var(--mute);margin-top:2px}
+.vflow{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:v}
+.vflow li{counter-increment:v;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;align-items:start}
+.vflow li::before{content:counter(v);grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font:900 20px "Gothic A1",sans-serif}
+.vflow b{font-size:26px}
+.vflow span{font-size:21px;color:var(--mute);line-height:1.45}
 #bar{position:fixed;left:0;top:0;height:5px;background:var(--tang);z-index:5;width:0}
 @media(prefers-reduced-motion:no-preference){#bar{transition:width .3s}}
 .nav{position:fixed;right:18px;bottom:16px;z-index:5;display:flex;gap:8px;align-items:center;font:600 15px "Noto Sans KR",sans-serif;color:#fff}
@@ -158,6 +208,10 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 </head>
 <body>
 <div id="bar"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <pattern id="bsD" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#5b5e62"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#1b1c1e"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#1b1c1e"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#1b1c1e"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#1b1c1e"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#1b1c1e"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#1b1c1e"/><circle cx="12" cy="8" r=".6" fill="#7a7d82"/><circle cx="21" cy="17" r=".5" fill="#7a7d82"/><circle cx="7" cy="20" r=".6" fill="#7a7d82"/></pattern>
+  <pattern id="bsL" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#9a9c9f"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#5d5f62"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#5d5f62"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#5d5f62"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#5d5f62"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#5d5f62"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#5d5f62"/><circle cx="12" cy="8" r=".6" fill="#d0d1d3"/><circle cx="21" cy="17" r=".5" fill="#d0d1d3"/></pattern>
+</defs></svg>
 <template id="houseT">
     <svg class="house" viewBox="0 0 800 470" role="img" aria-label="나무 그늘 아래 돌담 올레로 들어와 정낭을 지나, 청록 함석지붕 밖거리와 주황 지붕 안거리가 마주 보는 눌굽 마당, 정지와 고팡을 거쳐 다시 정낭으로 나가는 구옥 팝업 동선">
       <defs>
@@ -218,11 +272,12 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 
 <main id="deck">
 
-<section class="slide sky" aria-label="표지">
+<section class="slide sky nomark" aria-label="표지">
   <div class="cover" style="flex:1;padding:0">
     <div>
       <span class="tag">제주 콘텐츠 AI 부트캠프 3기 · DDA 기업 과제</span>
-      <h1>눌굽,<br><span style="white-space:nowrap">제주가 쌓이는 집</span></h1>
+      <div data-logo role="img" aria-label="눌굽" style="width:330px;margin:6px 0 30px"></div>
+      <h1><span class="sr">눌굽, </span><span style="white-space:nowrap">제주가 쌓이는 집</span></h1>
       <p class="mean">제주 구옥 복합 문화 팝업</p>
       <p>제주 구옥 한 채를 걸으며 구조를 체험하고,<br>다시 제주에 오겠다는 마음을 품고 돌아가는 행사</p>
     </div>
@@ -303,53 +358,46 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 
 <section class="slide" aria-label="기획 목표">
   <span class="k">2 · 기획 목표</span>
-  <h2>구옥을 걸어 본 기억이 다시 올 마음이 되게</h2>
-  <p class="lead">제주 구옥이라는 공간 자체를 콘텐츠로 삼아, 방문객의 경험을 네 단계로 설계합니다.</p>
-  <ol class="steps grow" style="align-content:center">
-    <li><b>방문</b><h3>구옥에 들어간다</h3><p>돌담 올레를 지나 정낭을 넘어 실제 구옥 한 채 안으로</p></li>
-    <li><b>체험</b><h3>구조를 겪는다</h3><p>안거리, 밖거리, 정지, 눌굽, 고팡을 순서대로 걸으며 공간의 역할을 경험</p></li>
-    <li><b>기억</b><h3>기억에 남는다</h3><p>직접 만든 정낭 키링을 들고, 정낭에 약속을 걸고 나옴</p></li>
-    <li><b>재방문</b><h3>다시 올 마음을 먹는다</h3><p>"곧 돌아온다"는 정낭의 의미처럼 다음 제주 여행을 약속</p></li>
-  </ol>
-</section>
-
-<section class="slide sky" aria-label="지향점">
-  <span class="k">기획 목표 · 지향점</span>
-  <h2>눌굽이 하는 것과 하지 않는 것</h2>
-  <div class="vs grow" style="align-content:center">
-    <div class="no"><h3>하지 않는 것</h3><ul><li>여행 코스와 정보를 제안하는 행사</li><li>물건을 싸게 파는 부스형 행사</li><li>사야만 남는 경험</li></ul></div>
-    <div class="yes"><h3>하는 것</h3><ul><li>제주 구옥에 직접 들어가 보는 경험</li><li>공간마다 그곳의 역할을 몸으로 겪는 동선</li><li>사지 않아도 손과 기억에 남는 것</li><li>다시 오겠다는 약속</li></ul></div>
+  <h2>구옥을 걸어 본 기억이, 다시 올 마음이 되게</h2>
+  <div class="grow" style="justify-content:center;gap:44px">
+    <ol class="steps short">
+      <li><b>방문</b><h3>들어가고</h3><p>올레와 정낭을 지나</p></li>
+      <li><b>체험</b><h3>겪고</h3><p>공간마다 직접</p></li>
+      <li><b>기억</b><h3>남기고</h3><p>정낭 키링, 정낭 약속</p></li>
+      <li><b>재방문</b><h3>다시 오기로</h3><p>"곧 돌아올게요"</p></li>
+    </ol>
+    <div class="notthis"><span class="x">여행 코스 제안</span><span class="x">할인 판매 부스</span><span class="to">대신</span><span class="o">구옥 한 채를 직접 겪는 행사</span></div>
   </div>
 </section>
 
 <section class="slide warm" aria-label="재방문 근거">
   <span class="k">3 · 재방문 근거</span>
-  <div class="hero-num grow">
-    <div class="num">90.1%</div>
-    <div><h2 style="font-size:54px">제주 관광객 10명 중 9명은 다시 찾은 사람입니다</h2><p style="color:var(--mute)">최근 3년 안에 제주를 다시 방문한 내국인 관광객 비율. 전년보다 3.6%p 올랐습니다.</p></div>
+  <h2>제주는 다시 오는 여행지입니다</h2>
+  <div class="row c2 grow" style="align-content:center;gap:40px">
+    <div class="card" style="padding:44px"><div class="num">90.1%</div><h3 style="margin-top:14px">최근 3년 안에 다시 찾음</h3><p>내국인 관광객 10명 중 9명. 전년보다 3.6%p 올랐습니다.</p></div>
+    <div class="card" style="padding:44px"><div class="num">95.2%</div><h3 style="margin-top:14px">다시 오고 싶음</h3><p>재방문 의향. 다시 올 마음은 이미 충분합니다.</p></div>
   </div>
-  <p class="src">출처: 제주특별자치도·제주관광공사 「2025 제주 방문관광객 실태조사」(2026년 3월 발표) 언론 보도</p>
-</section>
-
-<section class="slide" aria-label="방문과 소비">
-  <span class="k">재방문 근거</span>
-  <h2>다시 오지만, 쓰는 돈은 줄었습니다</h2>
-  <p class="lead">다시 오고 싶은 마음은 크지만 지갑은 얇아졌습니다. 싸게 파는 행사보다 경험의 가치를 높이는 행사가 필요한 이유입니다.</p>
-  <div class="bars grow" style="align-content:center">
-    <div class="bar"><span>재방문 의향</span><i><em style="width:95.2%"></em></i><b>95.2%</b></div>
-    <div class="bar"><span>최근 3년 재방문</span><i><em style="width:90.1%"></em></i><b>90.1%</b></div>
-    <div class="bar"><span>1인당 지출 (전년)</span><i><em class="t" style="width:100%"></em></i><b>약 67만 원</b></div>
-    <div class="bar"><span>1인당 지출 (올해)</span><i><em class="t" style="width:95.4%"></em></i><b>약 64만 원</b></div>
-  </div>
-  <p class="src">지출 막대는 전년 지출을 100으로 놓은 비교입니다. 출처: 「2025 제주 방문관광객 실태조사」 언론 보도</p>
+  <p class="lead" style="margin:28px 0 0;color:var(--ink);font-weight:700">눌굽은 그 마음에 "구옥의 기억"이라는 이유 하나를 더합니다.</p>
+  <p class="src" style="margin-top:18px">출처: 제주특별자치도·제주관광공사 「2025 제주 방문관광객 실태조사」(2026년 3월 발표) 언론 보도</p>
 </section>
 
 <section class="slide sky" aria-label="제주와의 약속">
-  <span class="k">재방문 근거 · 정책 연계</span>
-  <h2>「제주와의 약속」과 같은 방향으로</h2>
-  <div class="row c2 grow" style="align-content:center">
-    <div class="card"><h3>제주도의 캠페인</h3><p>제주도와 제주관광공사는 2024년부터 자연 보전, 공존, 제주문화 존중을 약속하는 「제주와의 약속」 캠페인을 운영하고 있습니다.</p></div>
-    <div class="card hot"><h3>눌굽의 방식</h3><p>서약서에 서명하는 대신, 정낭에 직접 약속을 걸고 나오는 현장 경험으로 같은 메시지를 이어 갑니다.</p></div>
+  <span class="k">재방문 근거 · 지자체 연계</span>
+  <h2>제주도의 약속 캠페인을, 구옥 마당에서 잇습니다</h2>
+  <div class="grow" style="justify-content:center;gap:34px">
+    <div class="pact">
+      <div class="side"><small>제주특별자치도 · 제주관광공사</small><b>「제주와의 약속」</b><span>2024년부터 운영 중인 캠페인<br>자연 보전 · 공존 · 제주문화 존중</span></div>
+      <div class="link" aria-hidden="true"><svg viewBox="0 0 120 100"><rect x="10" y="10" width="16" height="84" rx="4" fill="#56595e"/><rect x="94" y="10" width="16" height="84" rx="4" fill="#56595e"/><line x1="16" y1="34" x2="104" y2="34" stroke="#a8343c" stroke-width="8" stroke-linecap="round"/></svg><span>같은 약속</span></div>
+      <div class="side us"><small>눌굽</small><b>정낭에 거는 약속</b><span>서명하는 대신, 다음 여행의 약속을<br>직접 적어 정낭에 걸고 나옴</span></div>
+    </div>
+    <div>
+      <p class="coop-t">함께할 수 있는 것 <em>협력 제안</em></p>
+      <div class="row c3" style="gap:18px">
+        <div class="coop"><b>1</b><div><h3>캠페인 현장 이벤트</h3><p>정낭 약속을 「제주와의 약속」 참여 이벤트로 운영</p></div></div>
+        <div class="coop"><b>2</b><div><h3>함께 알리기</h3><p>제주도 · 관광공사 채널과 공동 홍보</p></div></div>
+        <div class="coop"><b>3</b><div><h3>약속 기록 나누기</h3><p>쌓인 약속 사진과 문구를 캠페인 콘텐츠로 제공</p></div></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -390,6 +438,19 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
     </div>
   </div>
   <p class="src">출처: 한국민족문화대백과 「눌굽지신」, 「제주도의 초가」</p>
+</section>
+
+<section class="slide nomark" aria-label="브랜드 로고">
+  <span class="k">브랜드 · 로고</span>
+  <h2>집 한 채를 글씨로 쌓았습니다</h2>
+  <div class="logo-slide grow">
+    <figure><div data-logo data-full style="width:400px"></div></figure>
+    <ol class="logo-parts">
+      <li><b>1</b><div><h3>하나로 이은 ㅜ</h3><p>두 글자의 ㅜ 가로획을 한 줄로 이어, 눌과 굽이 한 지붕 아래 있는 것처럼 묶었습니다.</p></div></li>
+      <li><b>2</b><div><h3>매달린 현무암 두 개</h3><p>가로획 아래에 숨구멍이 난 현무암 돌을 매달아, 돌담을 쌓아 올린 제주 집을 담았습니다.</p></div></li>
+      <li><b>3</b><div><h3>마주 보는 두 채</h3><p>밖거리와 안거리, 현무암 돌담, 그 사이에 떨어진 동백 한 송이를 픽토그램으로 그렸습니다.</p></div></li>
+    </ol>
+  </div>
 </section>
 
 <section class="slide warm" aria-label="공간 콘셉트">
@@ -462,15 +523,24 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 
 <section class="slide warm" aria-label="수익 구조">
   <span class="k">운영 · 수익 구조</span>
-  <h2>입장은 무료, 수익은 체험과 판매에서</h2>
-  <div class="row grow" style="grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-content:center;gap:40px">
+  <h2>후원 없이, 팔린 만큼 나누는 구조</h2>
+  <p class="lead" style="margin-bottom:26px">입장은 무료로 열어 두고, 체험비와 판매, 입점 업체의 판매 수수료로 운영합니다.</p>
+  <div class="row grow" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-content:center;gap:36px">
     <div class="money">
-      <div class="free"><b>입장 · 웰컴티 · 정낭 키링</b><span>무료</span></div>
-      <div class="paid"><b>돌담 현무암 방향제 체험</b><span>1만 원</span></div>
-      <div class="paid"><b>정지 제주 간식</b><span>판매</span></div>
-      <div class="paid"><b>고팡 맛집 협업 팝업</b><span>판매 수수료</span></div>
+      <div class="free"><b>입장 · 웰컴티 · 정낭 키링<small>사람을 모으는 문턱 낮추기</small></b><span>무료</span></div>
+      <div class="paid"><b>밖거리 돌담 방향제 체험<small>체험비, 주최 수익</small></b><span>1만 원</span></div>
+      <div class="paid"><b>정지 과즐 · 오메기떡 · 귤주스<small>직접 판매, 주최 수익</small></b><span>판매</span></div>
+      <div class="paid"><b>고팡 입점 업체 판매<small>판매 금액의 일부, 비율은 업체와 협의</small></b><span>수수료</span></div>
     </div>
-    <div class="card" style="background:#fff;display:flex;flex-direction:column;justify-content:center"><small>성과 지표</small><h3 style="font-size:46px">체험 참여율</h3><p>무료로 들어온 방문객 중 체험까지 참여한 비율로 행사의 성과를 측정합니다. 고팡은 입점료 없이 판매 수수료만 받습니다.</p></div>
+    <div class="card" style="background:#fff;padding:34px 36px">
+      <small>고팡 입점 방식</small>
+      <h3 style="font-size:34px;margin-bottom:18px">홍보하고 싶은 업체는 와서 팔고,<br>팔린 만큼만 수수료</h3>
+      <ol class="vflow">
+        <li><b>입점료 0원</b><span>제주 농작물로 음식을 만드는 업체가 부담 없이 입점</span></li>
+        <li><b>홍보 · 판매</b><span>구옥을 찾은 방문객에게 직접 맛보이고 판매</span></li>
+        <li><b>판매 수수료</b><span>팔린 금액에서 정해 둔 비율만 주최에 지불</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -489,9 +559,9 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
   </div>
 </section>
 
-<section class="slide orange end" aria-label="마무리">
+<section class="slide orange end nomark" aria-label="마무리">
   <div class="grow" style="align-items:center">
-    <div id="endjn" style="width:260px;margin:0 auto 30px"></div>
+    <div data-logo="#f4f0e8" data-stone="bsL" data-full data-roofa="#8aa293" data-roofb="#f4f0e8" style="width:280px;margin:0 auto 34px"></div>
     <h2>곧 돌아올게요</h2>
     <p style="color:#dde5df">정낭에 막대 하나가 걸려 있으면, 곧 돌아온다는 뜻입니다.<br>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업<br>감사합니다</p>
   </div>
@@ -508,6 +578,23 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 
 <script>
 {
+  const STONES = ['M40.8 46 H59.6 L60.4 49.8 L58.6 54.6 L59.2 57 L55.4 59.6 L49.6 58.4 L45.8 60 L42.2 57.8 L40.2 53.6 L41.4 50.4 Z', 'M124.8 46 H143.4 L144.2 50.6 L142.6 53.8 L143.4 57.2 L139.6 59.8 L134.8 58.6 L130.2 59.6 L126.4 58.2 L125.2 54.6 L124 51.2 Z'];
+  const WALL = ['M0 186.5 L13.5 185.6 L15 192 L13 197 L1 197.4 Z','M17 186 L31 186.8 L32 193 L30 197.2 L18.2 197 L16.4 191.5 Z','M34.5 185.2 L49.5 186.2 L50.2 196.8 L35.4 197.5 L33.8 190.6 Z','M53 186.6 L66 185.8 L67.4 191.8 L65.8 197.3 L53.6 197 Z','M70 186 L84.5 186.4 L85.2 192.4 L83.6 197.5 L70.6 197.1 L69.2 191 Z','M88 185.6 L102.4 186.5 L103 197.2 L88.6 197.5 L87.2 191.2 Z','M106 186.4 L119.4 185.8 L120.8 192.2 L119 197.3 L106.6 197 Z','M123.6 186 L138 186.6 L138.8 192.6 L137.2 197.4 L124.2 197.2 L122.8 191.4 Z','M141.8 185.4 L156.4 186.4 L157 197.1 L142.4 197.5 L141 190.8 Z','M160 186.6 L173.2 185.8 L174.6 191.9 L173 197.3 L160.6 197 Z','M177 186 L192 186.6 L192.4 197.2 L177.6 197.5 L176.2 191.2 Z'];
+  const logo = (ink = '#303234', stone = 'bsD', cls = '', full = false, roofA = '#41594a', roofB = ink) => `<svg ${cls ? `class="${cls}"` : ''} viewBox="-8 -8 196 ${full ? 216 : 136}" role="img" aria-label="눌굽 로고${full ? ': 글자 아래 마주 보는 두 채의 집과 돌담' : ''}">
+    <g fill="url(#${stone})">${STONES.map(d => `<path d="${d}"/>`).join('')}</g><g fill="#000" opacity=".24"><path d="M58.6 54.6 L59.2 57 L55.4 59.6 L49.6 58.4 L52.8 55.4 Z"/><path d="M142.6 53.8 L143.4 57.2 L139.6 59.8 L134.8 58.6 L137.6 55.6 Z"/></g><g fill="#fff" opacity=".1"><path d="M41.4 50.4 L46 49 L51 51.4 L45.8 54.2 L40.2 53.6 Z"/><path d="M124 51.2 L129 49.6 L133.6 51.8 L129.4 54.6 L125.2 54.6 Z"/></g><g fill="#1f2022"><ellipse cx="45.2" cy="51.6" rx="1.6" ry=".9" transform="rotate(-15 45.2 51.6)"/><ellipse cx="52.6" cy="50.6" rx=".7" ry=".6"/><ellipse cx="55.6" cy="53.2" rx="1.2" ry=".8" transform="rotate(20 55.6 53.2)"/><ellipse cx="47.8" cy="56" rx=".9" ry=".6"/><ellipse cx="50.6" cy="54" rx=".45" ry=".4"/><ellipse cx="128.4" cy="52" rx="1.1" ry=".7" transform="rotate(10 128.4 52)"/><ellipse cx="135" cy="50.4" rx="1.5" ry=".9" transform="rotate(-10 135 50.4)"/><ellipse cx="140.6" cy="52.8" rx=".6" ry=".5"/><ellipse cx="131.4" cy="56.2" rx="1.2" ry=".8" transform="rotate(15 131.4 56.2)"/><ellipse cx="138" cy="56.4" rx=".5" ry=".4"/></g>
+    <g fill="none" stroke="${ink}" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M22 4 V30 H78"/><path d="M18 70 H82 V92 H18 V114 H82"/><path d="M106 6 H162 V32"/><path d="M102 70 V114 H166 V70 M102 92 H166"/><path d="M4 46 H180"/></g>
+    ${full ? `<g transform="scale(0.9375 1)"><path d="M10 162 L84 162 L77 148 L17 148 Z" fill="${roofA}"/><rect x="18.5" y="162" width="57" height="20" fill="none" stroke="${ink}" stroke-width="2.6"/><rect x="40" y="167" width="11" height="15" fill="${roofA}" opacity=".55"/>
+      <path d="M106 160 L184 160 L176 144 L114 144 Z" fill="${roofB}"/><rect x="113.5" y="160" width="63" height="22" fill="none" stroke="${ink}" stroke-width="2.6"/><rect x="120" y="165" width="24" height="10" fill="${roofA}" opacity=".35"/><rect x="155" y="165" width="11" height="17" fill="${roofB}"/>
+      <circle cx="95" cy="178" r="3.6" fill="#a8343c"/><circle cx="98.6" cy="175" r="1.8" fill="#a8343c"/>
+      <g fill="url(#${stone})">${WALL.map(d => `<path d="${d}"/>`).join("")}</g></g>` : ""}</svg>`;
+  document.querySelectorAll('[data-logo]').forEach(el => {
+    el.innerHTML = logo(el.dataset.logo || undefined, el.dataset.stone || undefined, '', el.hasAttribute('data-full'), el.dataset.roofa || undefined, el.dataset.roofb || undefined);
+  });
+  document.querySelectorAll('.slide:not(.nomark)').forEach(s => {
+    const dark = s.classList.contains('orange');
+    s.insertAdjacentHTML('beforeend', `<div class="mark" aria-hidden="true">${dark ? logo('#f4f0e8', 'bsL') : logo()}</div>`);
+  });
   const houseT = document.getElementById('houseT');
   document.querySelectorAll('[data-house]').forEach(el => el.replaceWith(houseT.content.cloneNode(true)));
   document.querySelectorAll('.simple svg').forEach(svg => {
@@ -549,7 +636,6 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
   document.getElementById('jn').innerHTML =
     `<figure>${jn(lowered)}<figcaption>들어올 때<span>막대가 내려진 정낭 · 집에 사람이 있어요</span></figcaption></figure>` +
     `<figure>${jn(one)}<figcaption>나갈 때<span>막대 하나를 건 정낭 · 곧 돌아올게요</span></figcaption></figure>`;
-  document.getElementById('endjn').innerHTML = jn(`<line x1="16" y1="30" x2="104" y2="30" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>`);
 
   const slides = [...document.querySelectorAll('.slide')];
   const bar = document.getElementById('bar'), count = document.getElementById('count');
