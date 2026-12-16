@@ -120,6 +120,28 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
 .end{align-items:center;justify-content:center;text-align:center}
 .end h2{font-size:92px}
 .end p{font-size:32px;color:var(--mute);margin:20px 0 0}
+.why{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center}
+.why .card{padding:24px 32px}.brand .card{padding:28px 34px}.brand .card p{font-size:24px}.brand .card h3{font-size:34px}.why .card h3{font-size:32px;margin-bottom:10px}.why .card p{font-size:24px}
+.why svg{width:100%;height:auto;background:#fff;border-radius:26px;padding:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--warm);border-radius:999px;padding:8px 20px;font-size:23px;font-weight:700}
+.brand{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-content:center}
+.brand figure{margin:0;background:var(--warm);border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.brand figure svg{width:100%;max-width:320px;height:auto}
+.explore{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:34px;flex:1;min-height:0}
+.explore .map{width:100%}
+button.badge{cursor:pointer;padding:0}
+button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--tang);outline:none;transform:translate(-50%,-50%) scale(1.15)}
+.zchips{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:16px}
+.zchips button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 4px;font:700 18px "Noto Sans KR",sans-serif;cursor:pointer;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zchips button.on,.zchips button:hover{background:var(--tang);color:#fff;border-color:var(--tang)}
+.zpanel{background:var(--panel);border-radius:26px;padding:40px;display:flex;flex-direction:column}
+.zpanel .n{font:900 26px "Gothic A1",sans-serif;color:#fff;background:var(--tang);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px}
+.zpanel h3{font-size:46px;margin-bottom:6px}
+.zpanel small{font-size:24px;color:var(--mute);margin-bottom:22px;display:block}
+.zpanel p{font-size:27px;margin:0 0 18px}
+.zpanel .price{margin-top:auto;align-self:flex-start;font-size:22px;font-weight:700;padding:8px 20px;border-radius:999px;background:#fff}
+.zpanel .price.paid{background:var(--straw)}
 #bar{position:fixed;left:0;top:0;height:5px;background:var(--tang);z-index:5;width:0}
 @media(prefers-reduced-motion:no-preference){#bar{transition:width .3s}}
 .nav{position:fixed;right:18px;bottom:16px;z-index:5;display:flex;gap:8px;align-items:center;font:600 15px "Noto Sans KR",sans-serif;color:#fff}
@@ -255,14 +277,48 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
 </section>
 
 <section class="slide" aria-label="트렌드 근거">
-  <span class="k">팝업의 흐름 · 근거</span>
-  <h2>팝업은 늘었고, 사람들은 만들 거리를 찾습니다</h2>
+  <span class="k">팝업이 나아갈 방향</span>
+  <h2>이제 팝업에는 그 지역의 이야기가 필요합니다</h2>
+  <p class="lead">팝업이 1년 새 두 배로 늘어난 지금, 어디서나 볼 수 있는 팝업은 기억에 남지 않습니다.</p>
   <div class="row c3 grow" style="align-content:center">
-    <div class="card"><div class="num sm">약 2배</div><h3 style="margin-top:18px;font-size:30px">팝업 수 급증</h3><p>2025년 운영된 팝업스토어 약 3,371개. 전년(약 1,713개)보다 96% 늘었습니다.</p></div>
-    <div class="card"><div class="num sm">DIY</div><h3 style="margin-top:18px;font-size:30px">직접 만들기</h3><p>키링 제작, 셀프 블렌딩처럼 방문객이 직접 만드는 체험이 팝업의 필수 콘텐츠가 됐습니다.</p></div>
-    <div class="card hot"><div class="num sm">조기 마감</div><h3 style="margin-top:18px;font-size:30px">제주 이야기 체험</h3><p>제주 마을 체험 팝업에서 제주의 자연과 음식을 담은 워크숍이 가장 먼저 마감됐습니다.</p></div>
+    <div class="card"><small>방향 1</small><h3>파는 곳에서<br>겪는 곳으로</h3><p>물건을 사는 자리보다, 그 자리에서만 할 수 있는 경험이 방문 이유가 됩니다.</p></div>
+    <div class="card"><small>방향 2</small><h3>보는 것에서<br>만드는 것으로</h3><p>키링 제작, 셀프 블렌딩처럼 방문객이 직접 손을 움직이는 체험이 팝업의 기본이 됐습니다.</p></div>
+    <div class="card hot"><small>방향 3</small><h3>어디서나 같은 것에서<br>그 지역만의 이야기로</h3><p>제주에서 열리는 팝업이라면 제주의 이야기를 담아야, 다녀간 뒤에도 제주가 남습니다.</p></div>
   </div>
-  <p class="src">출처: 스위트스팟 집계(뉴시스, 2026.3), 위픽 팝업 분석, 카름스테이 팝업 관련 보도</p>
+  <p class="src">출처: 스위트스팟 집계(뉴시스, 2026.3), 위픽 팝업 분석</p>
+</section>
+
+<section class="slide warm" aria-label="구옥을 고른 이유">
+  <span class="k">그래서, 제주 구옥</span>
+  <h2>제주 이야기를 담을 그릇으로 구옥을 골랐습니다</h2>
+  <div class="why grow">
+    <svg viewBox="0 0 600 470" role="img" aria-label="제주 구옥 구조 간단 배치도">
+      <rect x="30" y="24" width="540" height="372" rx="34" fill="#f6f1e6" stroke="#56595e" stroke-width="10" stroke-dasharray="26 8"/>
+      <rect x="70" y="70" width="180" height="120" rx="12" fill="#dcebe8" stroke="#5e968e" stroke-width="4"/>
+      <text x="160" y="125" text-anchor="middle" font-size="30" font-weight="800" fill="#2b2d31">밖거리</text>
+      <text x="160" y="160" text-anchor="middle" font-size="19" fill="#5d5f63">자녀 세대의 집</text>
+      <rect x="320" y="60" width="210" height="190" rx="12" fill="#fde6d2" stroke="#f0802a" stroke-width="4"/>
+      <text x="425" y="112" text-anchor="middle" font-size="30" font-weight="800" fill="#2b2d31">안거리</text>
+      <text x="425" y="143" text-anchor="middle" font-size="19" fill="#5d5f63">부모 세대의 집</text>
+      <rect x="334" y="170" width="86" height="64" rx="8" fill="#fff" stroke="#f0802a" stroke-width="3"/>
+      <text x="377" y="210" text-anchor="middle" font-size="22" font-weight="700" fill="#b85712">정지</text>
+      <rect x="430" y="170" width="86" height="64" rx="8" fill="#fff" stroke="#f0802a" stroke-width="3"/>
+      <text x="473" y="210" text-anchor="middle" font-size="22" font-weight="700" fill="#b85712">고팡</text>
+      <ellipse cx="290" cy="300" rx="120" ry="52" fill="#f3e2b8" stroke="#d9b46a" stroke-width="4" stroke-dasharray="10 7"/>
+      <text x="290" y="296" text-anchor="middle" font-size="28" font-weight="800" fill="#2b2d31">눌굽</text>
+      <text x="290" y="324" text-anchor="middle" font-size="18" fill="#5d5f63">집 한가운데 마당</text>
+      <rect x="258" y="378" width="14" height="40" rx="3" fill="#56595e"/><rect x="328" y="378" width="14" height="40" rx="3" fill="#56595e"/>
+      <line x1="262" y1="388" x2="338" y2="388" stroke="#a5743f" stroke-width="5"/><line x1="262" y1="400" x2="338" y2="400" stroke="#a5743f" stroke-width="5"/>
+      <text x="300" y="440" text-anchor="middle" font-size="22" font-weight="800" fill="#2b2d31">정낭</text>
+      <path d="M300 420 C 270 450, 160 440, 60 458" fill="none" stroke="#56595e" stroke-width="8" stroke-dasharray="4 10" stroke-linecap="round"/>
+      <text x="110" y="436" text-anchor="middle" font-size="22" font-weight="800" fill="#2b2d31">올레</text>
+    </svg>
+    <div style="display:grid;gap:26px">
+      <div class="card" style="background:#fff"><small>생각 1</small><h3>구조가 곧 동선</h3><p>올레를 걸어 정낭을 넘고, 마당을 사이에 둔 두 채를 둘러보는 단순한 구조라 집 한 채가 그대로 관람 순서가 됩니다.</p></div>
+      <div class="card" style="background:#fff"><small>생각 2</small><h3>공간마다 이야기 소재</h3><p style="margin-bottom:18px">이름과 쓰임이 분명한 공간이 많아, 하나하나 체험과 프로그램으로 살릴 수 있습니다.</p>
+        <div class="chips"><span>올레</span><span>정낭</span><span>안거리</span><span>밖거리</span><span>정지</span><span>눌굽</span><span>고팡</span><span>돌담</span></div></div>
+    </div>
+  </div>
 </section>
 
 <section class="slide" aria-label="기획 목표">
@@ -320,9 +376,38 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
 <section class="slide" aria-label="브랜드">
   <span class="k">4 · 브랜드</span>
   <h2>눌굽, 제주가 쌓이는 집</h2>
-  <div class="row c2 grow" style="align-content:center;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)">
-    <div class="card"><small>이름의 뜻</small><h3>눌굽</h3><p>제주 집에서 거둔 곡식(눌)을 쌓아 두던 자리입니다. 이 자리를 지키는 가신 "눌굽지신"도 전해집니다. 제주의 좋은 것과 여행의 기억이 차곡차곡 쌓이는 곳이라는 뜻을 담았습니다.</p></div>
-    <div class="card"><small>존 이름</small><h3>집의 공간 이름 그대로</h3><p>올레, 정낭, 안거리, 밖거리, 정지, 눌굽, 고팡. 어디에나 있는 "마당" 대신 집 한가운데 자리를 브랜드명과 같은 "눌굽"으로 부릅니다.</p></div>
+  <div class="brand grow">
+    <figure>
+      <svg viewBox="0 0 400 420" role="img" aria-label="돌 받침 위에 곡식 단을 둥글게 쌓아 올린 눌 그림">
+        <ellipse cx="200" cy="392" rx="160" ry="18" fill="#00000014"/>
+        <path d="M70 330 h260 v42 q-130 26 -260 0 z" fill="#56595e"/>
+        <g fill="#6f7277">
+          <rect x="80" y="338" width="44" height="22" rx="9"/><rect x="132" y="344" width="50" height="22" rx="9"/><rect x="190" y="346" width="46" height="22" rx="9"/><rect x="244" y="343" width="48" height="22" rx="9"/><rect x="298" y="337" width="26" height="22" rx="9"/>
+        </g>
+        <path d="M86 332 C 80 280, 92 230, 104 196 L 296 196 C 308 230, 320 280, 314 332 Q 200 356 86 332 Z" fill="#e2bd6e"/>
+        <g fill="none" stroke="#b8913f" stroke-width="4" stroke-linecap="round">
+          <path d="M92 300 Q200 322 308 300"/><path d="M96 268 Q200 290 304 268"/><path d="M100 236 Q200 256 300 236"/>
+        </g>
+        <g stroke="#c9a04f" stroke-width="2.4" stroke-linecap="round" opacity=".8">
+          <path d="M120 250 l6 -10 M150 258 l6 -10 M182 262 l6 -10 M214 262 l6 -10 M246 258 l6 -10 M276 250 l6 -10"/>
+          <path d="M114 284 l6 -10 M146 292 l6 -10 M180 296 l6 -10 M214 296 l6 -10 M248 292 l6 -10 M280 284 l6 -10"/>
+          <path d="M112 318 l6 -10 M146 326 l6 -10 M180 330 l6 -10 M214 330 l6 -10 M248 326 l6 -10 M282 318 l6 -10"/>
+        </g>
+        <path d="M84 206 Q 200 236 316 206 L 214 64 Q 200 52 186 64 Z" fill="#cfa652"/>
+        <g fill="none" stroke="#a8823a" stroke-width="3.5" stroke-linecap="round">
+          <path d="M200 64 L 120 214"/><path d="M200 64 L 160 222"/><path d="M200 64 L 200 225"/><path d="M200 64 L 240 222"/><path d="M200 64 L 280 214"/>
+          <path d="M150 140 Q 200 156 250 140"/>
+        </g>
+        <path d="M200 64 C 190 40, 176 30, 168 22 M200 64 C 204 38, 214 28, 228 20 M200 64 C 200 40, 198 28, 200 14" stroke="#cfa652" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <circle cx="200" cy="66" r="9" fill="#a8823a"/>
+        <circle cx="330" cy="318" r="15" fill="#f0802a"/><circle cx="352" cy="330" r="12" fill="#f0802a"/><path d="M330 303 q6 -8 12 -6" stroke="#5e968e" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <figcaption style="font-size:24px;color:var(--mute);margin-top:6px">눌 · 거둔 곡식 단을 둥글게 쌓아 올린 더미</figcaption>
+    </figure>
+    <div style="display:grid;gap:24px">
+      <div class="card"><small>이름의 뜻</small><h3>눌굽</h3><p>제주 집에서 거둔 곡식(눌)을 쌓아 두던 자리입니다. 이 자리를 지키는 가신 "눌굽지신"도 전해집니다. 제주의 좋은 것과 여행의 기억이 차곡차곡 쌓이는 곳이라는 뜻을 담았습니다.</p></div>
+      <div class="card"><small>존 이름</small><h3>집의 공간 이름 그대로</h3><p>어디에나 있는 "마당" 대신, 집 한가운데 자리를 브랜드명과 같은 "눌굽"으로 부릅니다.</p></div>
+    </div>
   </div>
   <p class="src">출처: 한국민족문화대백과 「눌굽지신」, 「제주도의 초가」</p>
 </section>
@@ -352,25 +437,18 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
   <div class="jn grow" style="align-content:center" id="jn"></div>
 </section>
 
-<section class="slide" aria-label="공간 배치">
+<section class="slide" aria-label="공간과 동선">
   <span class="k">5 · 동선과 프로그램</span>
-  <h2 style="margin-bottom:12px">개조한 구옥 한 채의 배치</h2>
-  <div class="grow">
-    <div class="map" id="map"><div data-house></div></div>
+  <h2 style="margin-bottom:10px">번호를 따라 구옥 한 채를 걷습니다</h2>
+  <p class="lead" style="margin-bottom:22px;font-size:25px">입장할 때 번호 코스 팸플릿을 받고 이야기 순서대로 이동합니다. 지도의 번호를 누르면 공간 설명이 바뀝니다.</p>
+  <div class="explore">
+    <div>
+      <div class="map" id="map"><div data-house></div></div>
+      <div class="zchips" id="zchips"></div>
+    </div>
+    <div class="zpanel" id="zpanel" aria-live="polite"></div>
   </div>
 </section>
-
-<section class="slide warm" aria-label="동선">
-  <span class="k">동선과 프로그램</span>
-  <h2>번호를 따라 구옥 한 채를 걷습니다</h2>
-  <p class="lead">입장할 때 번호 코스 팸플릿을 받고, 이야기 순서대로 이동합니다. 혼자 와도 같은 순서로 관람합니다.</p>
-  <div class="grow"><ol class="route" id="route"></ol></div>
-</section>
-
-<section class="slide" aria-label="들어오기"><span class="k">동선 1 · 2</span><h2>들어오기</h2><div class="zone" id="z1"></div></section>
-<section class="slide" aria-label="체험하기"><span class="k">동선 3</span><h2>체험하기</h2><div class="zone" id="z2"></div></section>
-<section class="slide" aria-label="머물기"><span class="k">동선 4 · 5 · 6</span><h2>맛보고, 쉬고, 사 가기</h2><div class="zone" id="z3" style="grid-template-columns:repeat(3,minmax(0,1fr))"></div></section>
-<section class="slide warm" aria-label="나가기"><span class="k">동선 7</span><h2>약속을 걸고 나가기</h2><div class="zone" id="z4" style="grid-template-columns:minmax(0,1fr)"></div></section>
 
 <section class="slide sky" aria-label="가져가는 것">
   <span class="k">방문객이 가져가는 것</span>
@@ -425,7 +503,6 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
       <li>제주 재방문율·만족도 높아졌지만 1인당 소비는 줄었다 (twig24, 2026.3)</li>
       <li>1년 새 두 배, 주류 문화 된 팝업 스토어 (뉴시스, 2026.3)</li>
       <li>데이터로 살펴본 뷰티 브랜드의 팝업 성공 전략 (위픽)</li>
-      <li>서울 한복판은 어떻게 제주 마을이 됐나 (2026)</li>
       <li>제주와의 약속 서약 이벤트 (서울신문, 2025.2)</li>
       <li>한국민족문화대백과 「눌굽지신」, 「제주도의 초가」</li>
     </ol>
@@ -454,9 +531,6 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
   const houseT = document.getElementById('houseT');
   document.querySelectorAll('[data-house]').forEach(el => el.replaceWith(houseT.content.cloneNode(true)));
 
-  const badges = [['1',29,92],['2 · 7',50,79],['3',26,40],['3',72,38],['4',71,53],['5',47,62],['6',88,56]];
-  document.getElementById('map').insertAdjacentHTML('beforeend', badges.map(([n,x,y]) =>
-    `<span class="badge${n.length > 1 ? ' w' : ''}" style="left:${x}%;top:${y}%">${n}</span>`).join(''));
 
   const zones = [
     ['올레','돌담 골목','나무 그늘이 드리운 돌담 골목으로 입장합니다. 웰컴티와 번호 코스 팸플릿을 받습니다.','무료'],
@@ -467,13 +541,19 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
     ['고팡','곳간','제주 농작물로 만든 음식을 제주 맛집과 협업해 선보이는 팝업입니다.','판매'],
     ['정낭','나가는 문','엽서 같은 종이 막대에 다음 제주 여행의 약속을 적어 정낭에 걸고 나갑니다. 쌓여 가는 약속이 행사의 마지막 장면이 됩니다.','무료']
   ];
-  document.getElementById('route').innerHTML = zones.map(([n,s,,],i) =>
-    `<li class="${i === 6 ? 'last' : ''}"><div class="dot">${i + 1}</div><h3>${n.replace(' · ', '<br>')}</h3><p>${s}</p></li>`).join('');
-  const zoneCard = i => { const [n,s,d,p] = zones[i]; return `<div><span class="n">${i + 1}</span><h3>${n}</h3><small>${s}</small><p>${d}</p><span class="price ${p.includes('무료') && !p.includes('원') ? '' : 'paid'}">${p}</span></div>`; };
-  document.getElementById('z1').innerHTML = zoneCard(0) + zoneCard(1);
-  document.getElementById('z2').innerHTML = zoneCard(2).replace('<div>', '<div style="grid-column:1/-1">');
-  document.getElementById('z3').innerHTML = zoneCard(3) + zoneCard(4) + zoneCard(5);
-  document.getElementById('z4').innerHTML = zoneCard(6);
+  const spots = [[0,29,92],[1,45,84],[6,55,84],[2,26,40],[2,72,38],[3,71,53],[4,47,62],[5,88,56]];
+  const map = document.getElementById('map'), panel = document.getElementById('zpanel'), chips = document.getElementById('zchips');
+  map.insertAdjacentHTML('beforeend', spots.map(([z,x,y]) =>
+    `<button class="badge" data-z="${z}" style="left:${x}%;top:${y}%" aria-label="${z + 1}번 ${zones[z][0]}">${z + 1}</button>`).join(''));
+  chips.innerHTML = zones.map(([n],i) => `<button data-z="${i}">${i + 1} ${n.replace('안거리 · 밖거리', '안·밖거리')}</button>`).join('');
+  const pick = z => {
+    const [n,s,d,p] = zones[z];
+    const free = p.includes('무료') && !p.includes('원');
+    panel.innerHTML = `<span class="n">${z + 1}</span><h3>${n}</h3><small>${s}</small><p>${d}</p><span class="price ${free ? '' : 'paid'}">${p}</span>`;
+    document.querySelectorAll('[data-z]').forEach(b => b.classList.toggle('on', +b.dataset.z === z));
+  };
+  [map, chips].forEach(el => el.addEventListener('click', e => { const b = e.target.closest('[data-z]'); if (b) pick(+b.dataset.z); }));
+  pick(0);
 
   const jn = bars => `<svg viewBox="0 0 120 100" aria-hidden="true"><rect x="10" y="10" width="16" height="84" rx="4" fill="#56595e"/><rect x="94" y="10" width="16" height="84" rx="4" fill="#56595e"/>${[30,50,70].map(y => `<ellipse cx="18" cy="${y}" rx="4" ry="3" fill="#1f2023"/><ellipse cx="102" cy="${y}" rx="4" ry="3" fill="#1f2023"/>`).join('')}${bars}</svg>`;
   const lowered = [0,1,2].map(i => `<line x1="${34 + i * 10}" y1="94" x2="${30 + i * 10}" y2="50" stroke="#a5743f" stroke-width="6" stroke-linecap="round"/>`).join('');
@@ -498,6 +578,7 @@ h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margi
   addEventListener('resize', fit);
   addEventListener('hashchange', fromHash);
   addEventListener('keydown', e => {
+    if ([' ','Enter'].includes(e.key) && e.target.closest('button')) return;
     if (['ArrowRight','PageDown',' ','Enter'].includes(e.key)) { e.preventDefault(); show(cur + 1); }
     else if (['ArrowLeft','PageUp','Backspace'].includes(e.key)) { e.preventDefault(); show(cur - 1); }
     else if (e.key === 'Home') show(0);
