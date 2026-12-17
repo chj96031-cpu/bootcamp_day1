@@ -289,7 +289,7 @@ body{margin:0;background:#fff;color:#1d1e20;font-family:"Malgun Gothic","Apple S
       `<circle cx="525" cy="240" r="44" fill="none" stroke="#c9ccd0" stroke-width="10"/><circle cx="520" cy="236" r="44" fill="none" stroke="#f2f4f6" stroke-width="4" opacity=".7"/><line x1="525" y1="284" x2="525" y2="292" stroke="#c9ccd0" stroke-width="8"/>` +
       `<g transform="rotate(8 980 600)"><rect x="900" y="520" width="170" height="70" rx="6" fill="#fbf6ea"/><circle cx="918" cy="555" r="7" fill="#c9a26a"/>${t(995, 565, '곧 돌아올게요', 20, '#5d5f63', 'middle', 0, 500)}</g>` +
       bar(180, 700, 400, 760, 22) + bar(200, 760, 420, 800, 22) + `<rect x="120" y="560" width="50" height="200" rx="14" fill="#56595e" transform="rotate(-20 145 660)"/>`],
-    ['돌담 현무암 방향제', '구멍 숭숭한 현무암 조각을 돌담처럼 쌓아 만드는 방향제. 1만 원 유료 체험입니다.', () =>
+    ['돌담 현무암 방향제', '구멍 숭숭한 현무암 조각을 돌담처럼 쌓아 만드는 방향제. 2만 원 유료 체험입니다.', () =>
       `<rect width="${W}" height="${H}" fill="url(#cem)"/>` + win(700, 60, 420, 260, 'glass', 2) + woodTable(420) + dapple(0, 420, 1200, 480, 20) +
       (() => { let o = ''; for (let i = 0; i < 60; i++) { const x = R(90, 400), y = R(600, 820), r = R(10, 24); o += `<ellipse cx="${P(x + 4)}" cy="${P(y + 6)}" rx="${P(r)}" ry="${P(r * .7)}" fill="#000" opacity=".2"/><ellipse cx="${P(x)}" cy="${P(y)}" rx="${P(r)}" ry="${P(r * .7)}" fill="${['#4a4d52', '#5b5e62', '#3f4145'][i % 3]}"/><circle cx="${P(x - 3)}" cy="${P(y - 2)}" r="2.5" fill="#25272a"/>`; } return o; })() +
       `<ellipse cx="640" cy="770" rx="160" ry="26" fill="#000" opacity=".25"/><rect x="500" y="720" width="270" height="44" rx="8" fill="#8d6136"/>` +
