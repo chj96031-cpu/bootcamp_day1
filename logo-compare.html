@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 로고 비율 4안 적용 비교</title>
+<style>
+  :root{--ink:#303234;--leaf:#41594a;--red:#a8343c;--paper:#f4f0e8;--mute:#6f6a62}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9e4da;color:var(--ink);font-family:"Malgun Gothic",sans-serif}
+  header{padding:28px 24px 6px}
+  h1{font-size:24px;margin:0 0 6px}
+  header p{margin:2px 0;color:var(--mute);line-height:1.6}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));gap:22px;padding:16px 24px 60px}
+  .col{background:var(--paper);border-radius:16px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .col h2{margin:0 0 2px;font-size:20px}.col h2 span{color:var(--red);margin-right:8px}
+  .col>p{margin:0 0 12px;color:var(--mute);font-size:14px}
+  .lab{font-size:13px;font-weight:700;color:var(--leaf);margin:12px 0 6px}
+  .frame{position:relative;width:100%;overflow:hidden;border-radius:8px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+  .frame iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
+  .slide{aspect-ratio:16/9}
+  .poster{aspect-ratio:1160/880}
+  .col a{font-size:13px;color:var(--leaf)}
+</style>
+</head>
+<body>
+<header>
+  <h1>로고 비율 4안 · 발표자료 표지와 포스터에 적용해 비교</h1>
+  <p>B1, B3, C3, E2를 실제 발표자료 1페이지와 포스터(먹빛·한지 두 버전)에 넣었어요. 컬러와 동백 세로획(D안)은 모두 같아요.</p>
+  <p>각 칸 아래 링크를 누르면 그 비율이 적용된 원본 페이지를 크게 열 수 있어요.</p>
+</header>
+<div class="grid" id="grid"></div>
+<script>
+const opts = [
+  ['B1', '조금 좁게 · 지금 길이', 'gap=14&L=26'],
+  ['B3', '조금 좁게 · ㄴㄱ 길게', 'gap=14&L=44'],
+  ['C3', '좁게 · ㄴㄱ 길게', 'gap=9&L=44'],
+  ['E2', '좁게 · ㄴㄱ 길게 + 가로로 바깥 8', 'gap=9&L=44&wx=8'],
+];
+const SW = 1600, SH = 900, PW = 1160, PH = 880;
+document.getElementById('grid').innerHTML = opts.map(([k, t, q]) => `
+  <section class="col">
+    <h2><span>${k}</span>${t}</h2><p>${q.replace(/&/g, ' · ')}</p>
+    <div class="lab">발표자료 1페이지</div>
+    <div class="frame slide"><iframe src="presentation.html?${q}" width="${SW}" height="${SH}" data-w="${SW}" title="${k} 발표자료"></iframe></div>
+    <a href="presentation.html?${q}" target="_blank">발표자료 크게 보기</a>
+    <div class="lab">포스터 (먹빛 · 한지)</div>
+    <div class="frame poster"><iframe src="poster.html?${q}" width="${PW}" height="${PH}" data-w="${PW}" title="${k} 포스터"></iframe></div>
+    <a href="poster.html?${q}" target="_blank">포스터 크게 보기</a>
+  </section>`).join('');
+const fit = () => document.querySelectorAll('.frame iframe').forEach(f => f.style.transform = `scale(${f.parentElement.clientWidth / f.dataset.w})`);
+addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>

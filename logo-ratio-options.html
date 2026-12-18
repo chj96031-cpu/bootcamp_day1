@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 로고 비율 시안</title>
+<style>
+  :root{--ink:#303234;--leaf:#41594a;--red:#a8343c;--paper:#f4f0e8;--mute:#6f6a62}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9e4da;color:var(--ink);font-family:"Malgun Gothic",sans-serif}
+  header{max-width:1200px;margin:0 auto;padding:32px 20px 4px}
+  h1{font-size:24px;margin:0 0 8px}
+  header p{margin:4px 0;color:var(--mute);line-height:1.6}
+  h2{max-width:1200px;margin:22px auto 0;padding:0 20px;font-size:18px}
+  h2 small{font-weight:400;color:var(--mute);margin-left:8px}
+  .grid{max-width:1200px;margin:0 auto;padding:12px 20px 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px}
+  .card{background:var(--paper);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card.now{outline:2px dashed #b9b2a6}
+  .main{height:200px;display:grid;place-items:center;padding:20px}
+  .main svg{height:150px;width:auto;max-width:100%}
+  .row{display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid rgba(48,50,52,.1)}
+  .row .dark{background:var(--leaf);border-radius:8px;padding:8px 12px;display:flex;gap:12px;align-items:center}
+  .row svg{display:block;width:auto}
+  .info{padding:10px 14px 14px;border-top:1px solid rgba(48,50,52,.1);font-size:14px}
+  .info b span{color:var(--red);margin-right:6px}
+  .info p{margin:4px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+  <h1>눌굽 로고 D안 · 비율 시안</h1>
+  <p>두 가지를 조절했어요. <b>글자 간격</b>(눌과 굽 사이)과 <b>ㄴ, ㄱ의 길이</b>예요. ㄴ과 ㄱ은 세로획을 위로 늘려서 글자 키가 커지게 했어요.</p>
+  <p>줄마다 간격이 같고, 오른쪽으로 갈수록 ㄴ과 ㄱ이 길어져요. 점선 테두리가 지금 로고예요. 아래쪽에는 ㄴ과 ㄱ을 가로로 늘린 안도 따로 넣었어요.</p>
+</header>
+<div id="out"></div>
+<script>
+const INK='#303234', RED='#a8343c';
+// gap: 눌과 굽 사이(지금 20), L: ㄴ·ㄱ 세로 길이(지금 26), wx: ㄴ 왼쪽·ㄱ 오른쪽 가로 연장
+function logo({gap=20, L=26, wx=0}, ink=INK, h){
+  const dx = 20 - gap;            // 굽을 왼쪽으로 당기는 양
+  const top = 30 - L;             // ㄴ 세로획 시작
+  const gtop = 32 - L;            // ㄱ 가로획 높이
+  const nl = 22 - wx, gr = 162 - dx + wx;
+  const x0 = Math.min(4, nl - 18), x1 = 180 - dx;
+  const minX = x0 - 8, minY = Math.min(top, gtop) - 10;
+  const W = (x1 + 8) - minX, H = 122 - minY;
+  const red = ink === INK ? RED : '#f0a3a7';
+  return `<svg viewBox="${minX} ${minY} ${W} ${H}" ${h?`height="${h}"`:''} role="img" aria-label="눌굽 로고">
+    <g stroke="${red}" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M${134-dx} 46 V58"/></g>
+    <g fill="none" stroke="${ink}" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M${nl} ${top} V30 H78"/><path d="M18 70 H82 V92 H18 V114 H82"/>
+      <path d="M${106-dx} ${gtop} H${gr} V32"/><path d="M${102-dx} 70 V114 H${166-dx} V70 M${102-dx} 92 H${166-dx}"/>
+      <path d="M${x0} 46 H${x1}"/></g></svg>`;
+}
+const card = (o, label, note, now) => `<div class="card${now?' now':''}">
+  <div class="main">${logo(o)}</div>
+  <div class="row">${logo(o, INK, 28)}${logo(o, INK, 52)}<div class="dark">${logo(o,'#f4f0e8',28)}${logo(o,'#f4f0e8',52)}</div></div>
+  <div class="info"><b><span>${label}</span>${note}</b></div></div>`;
+const gaps = [[20,'지금 간격'],[14,'조금 좁게'],[9,'좁게'],[4,'거의 붙게']];
+const lens = [[26,'지금 길이'],[34,'조금 길게'],[44,'길게']];
+let html = '';
+gaps.forEach(([g,gn],r) => {
+  html += `<h2>${String.fromCharCode(65+r)}줄 · ${gn}<small>간격 ${g}</small></h2><div class="grid">`;
+  lens.forEach(([L,ln],c) => html += card({gap:g, L}, `${String.fromCharCode(65+r)}${c+1}`, `${gn} · ㄴㄱ ${ln}`, g===20 && L===26));
+  html += `</div>`;
+});
+html += `<h2>E줄 · ㄴ, ㄱ을 가로로 늘린 안<small>간격 9 기준</small></h2><div class="grid">`;
+[[{gap:9,L:34,wx:8},'세로 조금 길게 + 가로로 바깥 8'],[{gap:9,L:44,wx:8},'세로 길게 + 가로로 바깥 8'],[{gap:9,L:44,wx:16},'세로 길게 + 가로로 바깥 16']]
+  .forEach(([o,n],i) => html += card(o, `E${i+1}`, n));
+html += `</div><div style="height:50px"></div>`;
+document.getElementById('out').innerHTML = html;
+</script>
+</body>
+</html>

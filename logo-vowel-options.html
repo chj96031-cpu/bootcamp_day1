@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 로고 모음 붙인 시안</title>
+<style>
+  :root{--ink:#303234;--leaf:#41594a;--red:#a8343c;--paper:#f4f0e8;--mute:#6f6a62}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9e4da;color:var(--ink);font-family:"Malgun Gothic",sans-serif}
+  header{max-width:1100px;margin:0 auto;padding:32px 20px 4px}
+  h1{font-size:24px;margin:0 0 8px}
+  header p{margin:4px 0;color:var(--mute);line-height:1.6}
+  .grid{max-width:1100px;margin:0 auto;padding:16px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:18px}
+  .card{background:var(--paper);border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card.now{outline:2px dashed #b9b2a6}
+  .main{padding:28px 40px 20px}
+  .main svg{display:block;width:100%;height:auto}
+  .row{display:flex;align-items:center;gap:14px;padding:12px 18px;border-top:1px solid rgba(48,50,52,.1)}
+  .row .dark{background:var(--ink);border-radius:10px;padding:10px 14px;display:flex;gap:14px;align-items:center}
+  .row svg{display:block;height:auto}
+  .info{padding:12px 18px 16px;border-top:1px solid rgba(48,50,52,.1)}
+  .info b{font-size:16px}.info b span{color:var(--red);margin-right:6px}
+  .info p{margin:6px 0 0;font-size:14px;color:var(--mute);line-height:1.55}
+</style>
+</head>
+<body>
+<header>
+  <h1>눌굽 로고 · 돌 빼고 모음 붙인 시안</h1>
+  <p>지금 발표자료에 쓰는 E안 글씨(가는 획)는 그대로 두고, ㅜ의 세로획 자리에 있던 현무암 돌 두 개를 빼고 진짜 획으로 바꿨어요.</p>
+  <p>카드마다 위는 큰 크기, 아래는 작은 크기(32px, 64px)와 어두운 바탕이에요. 점선 테두리 카드가 지금 로고예요.</p>
+</header>
+<main class="grid" id="grid"></main>
+<script>
+const INK='#303234', RED='#a8343c';
+const base = `<path d="M22 4 V30 H78"/><path d="M18 70 H82 V92 H18 V114 H82"/><path d="M106 6 H162 V32"/><path d="M102 70 V114 H166 V70 M102 92 H166"/>`;
+const stones = `<g fill="#5b5e62"><path d="M40.8 46 H59.6 L60.4 49.8 L58.6 54.6 L59.2 57 L55.4 59.6 L49.6 58.4 L45.8 60 L42.2 57.8 L40.2 53.6 L41.4 50.4 Z"/><path d="M124.8 46 H143.4 L144.2 50.6 L142.6 53.8 L143.4 57.2 L139.6 59.8 L134.8 58.6 L130.2 59.6 L126.4 58.2 L125.2 54.6 L124 51.2 Z"/></g>`;
+const V = [
+  {n:'지금', t:'지금 로고 (비교용)', d:'ㅜ 세로획 자리에 현무암 돌 두 개.', now:true,
+   g:(c)=>`<path d="M4 46 H180"/>`, extra:()=>stones},
+  {n:'A', t:'짧은 세로획', d:'긴 가로획은 그대로 두고, 돌 자리에 짧은 세로획을 내렸어요. 받침과는 떨어져 있어서 가장 가볍게 읽혀요.',
+   g:()=>`<path d="M4 46 H180"/><path d="M50 46 V58"/><path d="M134 46 V58"/>`},
+  {n:'B', t:'받침까지 붙인 세로획', d:'세로획을 아래로 내려 ㄹ, ㅂ과 이었어요. 글자가 한 덩어리로 묶여 단단해 보여요.',
+   g:()=>`<path d="M4 46 H180"/><path d="M50 46 V70"/><path d="M134 46 V92"/>`},
+  {n:'C', t:'글자마다 따로 쓴 ㅜ', d:'두 글자를 잇던 긴 가로획을 글자마다 나눴어요. 가장 평범하게 "눌굽"으로 읽혀요.',
+   g:()=>`<path d="M8 46 H92"/><path d="M92 46" /><path d="M96 46 H176"/><path d="M50 46 V58"/><path d="M134 46 V58"/>`},
+  {n:'D', t:'긴 가로획 + 동백 세로획', d:'A안에서 세로획 두 개만 동백 빛으로 칠했어요. 돌 대신 색으로 포인트를 줬어요.',
+   g:()=>`<path d="M4 46 H180"/>`, extra:(c)=>`<g stroke="${c===INK?RED:'#e07a80'}" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M134 46 V58"/></g>`},
+  {n:'E', t:'긴 가로획 + 붙인 세로획 + 동백', d:'B안처럼 받침까지 잇고, 긴 가로획만 동백 빛으로 칠했어요. 두 글자를 꿰는 한 줄이 눈에 띄어요.',
+   g:()=>`<path d="M50 46 V70"/><path d="M134 46 V92"/>`, extra:(c)=>`<path d="M4 46 H180" stroke="${c===INK?RED:'#e07a80'}" stroke-width="5.5" stroke-linecap="square"/>`},
+];
+const svg = (v, c, w) => `<svg viewBox="-8 -8 196 136" ${w?`width="${w}"`:''} role="img" aria-label="눌굽 ${v.t}">${v.extra?'':''}<g fill="none" stroke="${c}" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">${base}${v.g(c)}</g>${v.extra?v.extra(c):''}</svg>`;
+document.getElementById('grid').innerHTML = V.map(v => `
+  <div class="card${v.now?' now':''}">
+    <div class="main">${svg(v, INK)}</div>
+    <div class="row">${svg(v, INK, 32)}${svg(v, INK, 64)}<div class="dark">${svg(v, '#f4f0e8', 32)}${svg(v, '#f4f0e8', 64)}</div></div>
+    <div class="info"><b><span>${v.n}</span>${v.t}</b><p>${v.d}</p></div>
+  </div>`).join('');
+</script>
+</body>
+</html>
