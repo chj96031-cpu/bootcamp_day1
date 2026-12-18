@@ -342,7 +342,7 @@ body.only{background:none!important}body.only .cover{display:none}body.only svg.
       sign(400, 320, 400, 200, '고팡', 110, -2) +
       (() => { let o = ''; for (let i = 0; i < 26; i++) { const x = R(820, 1200), y = R(0, 420), r = R(18, 34), a = R(0, 360); o += `<ellipse cx="${P(x)}" cy="${P(y)}" rx="${P(r)}" ry="${P(r * .6)}" transform="rotate(${P(a)} ${P(x)} ${P(y)})" fill="${['#4f7a42', '#6f9a5c', '#3f6636'][i % 3]}"/>`; } return o; })() +
       leafShade(0, 0, 900, 900, 30) + dapple(100, 200, 900, 600, 24)],
-    ['약속 쓰는 자리', '나가기 전, 엽서 같은 종이 막대에 다음 제주 여행의 약속을 적습니다.', () =>
+    ['약속 쓰는 자리', '나가기 전, 정낭 엽서(종이 막대)에 다음 제주 여행의 약속을 적습니다.', () =>
       bokehBg() + posts(90, 80, 60, 420) + bar(60, 220, 420, 220, 18) +
       woodTable(480) + dapple(0, 480, 1200, 420, 22) +
       [0, 1, 2, 3, 4].map(i => `<rect x="${170 + i * 14}" y="${560 - i * 8}" width="360" height="90" rx="6" fill="${['#f3e6cf', '#fbf6ea', '#f8e1c8', '#e3efe9', '#fbf6ea'][i]}" stroke="#d9cdb6" stroke-width="2"/>`).join('') +

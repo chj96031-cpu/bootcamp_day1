@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 포스터 · 먹빛 밤과 한지 두 가지 버전</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gowun+Dodum&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Diphylleia&family=Gowun+Dodum&display=swap">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#dcd6cb;color:#303234;font-family:"Gowun Dodum","Malgun Gothic",sans-serif;padding:34px 30px 70px}
@@ -16,7 +16,7 @@ h1{font:800 28px "Hahmlet",serif;margin:0 0 6px}
 .opt>p{margin:0 0 12px;font-size:14px;color:#5d6064;line-height:1.55}
 .pt{aspect-ratio:3/4;position:relative;overflow:hidden;border-radius:4px;box-shadow:0 10px 28px #0003;background:#f4f0e8;container-type:inline-size}
 .pt svg{display:block}
-.hm{font-family:"Hahmlet",serif}
+.hm{font-family:"Diphylleia","Hahmlet",serif;-webkit-text-stroke:.25cqw currentColor;paint-order:stroke fill}
 .ab{position:absolute}
 .meta{font-size:3.2cqw;letter-spacing:.02em;line-height:1.6}
 .pill{display:inline-block;background:#a8343c;color:#f4f0e8;font-size:3cqw;padding:.6cqw 2.6cqw;border-radius:99px}
@@ -29,7 +29,7 @@ h1{font:800 28px "Hahmlet",serif;margin:0 0 6px}
   <pattern id="bsL" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#9a9c9f"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#5d5f62"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#5d5f62"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#5d5f62"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#5d5f62"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#5d5f62"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#5d5f62"/><circle cx="12" cy="8" r=".6" fill="#d0d1d3"/><circle cx="21" cy="17" r=".5" fill="#d0d1d3"/></pattern>
 </defs></svg>
 <h1>[눌굽, 제주가 쌓이는 집] 포스터 · 두 가지 버전</h1>
-<p class="s">같은 구성을 먹빛(어두운) 버전과 한지(밝은) 버전으로 씁니다. 서체와 날짜·장소는 임시입니다.</p>
+<p class="s">같은 구성을 먹빛(어두운) 버전과 한지(밝은) 버전으로 씁니다. 슬로건은 Diphylleia, 날짜·장소는 가상입니다.</p>
 <div class="grid" id="grid"></div>
 <script>
   const WALL = ['M0 186.5 L13.5 185.6 L15 192 L13 197 L1 197.4 Z','M17 186 L31 186.8 L32 193 L30 197.2 L18.2 197 L16.4 191.5 Z','M34.5 185.2 L49.5 186.2 L50.2 196.8 L35.4 197.5 L33.8 190.6 Z','M53 186.6 L66 185.8 L67.4 191.8 L65.8 197.3 L53.6 197 Z','M70 186 L84.5 186.4 L85.2 192.4 L83.6 197.5 L70.6 197.1 L69.2 191 Z','M88 185.6 L102.4 186.5 L103 197.2 L88.6 197.5 L87.2 191.2 Z','M106 186.4 L119.4 185.8 L120.8 192.2 L119 197.3 L106.6 197 Z','M123.6 186 L138 186.6 L138.8 192.6 L137.2 197.4 L124.2 197.2 L122.8 191.4 Z','M141.8 185.4 L156.4 186.4 L157 197.1 L142.4 197.5 L141 190.8 Z','M160 186.6 L173.2 185.8 L174.6 191.9 L173 197.3 L160.6 197 Z','M177 186 L192 186.6 L192.4 197.2 L177.6 197.5 L176.2 191.2 Z'];
@@ -49,21 +49,28 @@ h1{font:800 28px "Hahmlet",serif;margin:0 0 6px}
       <path d="M106 160 L184 160 L176 144 L114 144 Z" fill="${roofB}"/><rect x="113.5" y="160" width="63" height="22" fill="none" stroke="${ink}" stroke-width="2.6"/><rect x="120" y="165" width="24" height="10" fill="${roofA}" opacity=".35"/><rect x="155" y="165" width="11" height="17" fill="${roofB}"/>
       <circle cx="95" cy="178" r="3.6" fill="#a8343c"/><circle cx="98.6" cy="175" r="1.8" fill="#a8343c"/>
       <g fill="url(#${stone})">${WALL.map(d => `<path d="${d}"/>`).join("")}</g></g>` : ""}</svg>`;
-  const D = '2027. 3. 6 – 3. 29', PLACE = '제주시 ○○리 구옥';
+  const D = '2027. 3. 6 – 3. 29', PLACE = '제주 원도심 구옥';
   const flower = (s = '') => `<svg class="ab" viewBox="0 0 40 40" style="right:12cqw;top:10cqw;width:9cqw;${s}"><circle cx="20" cy="20" r="11" fill="#a8343c"/><circle cx="20" cy="20" r="4" fill="#e8c46a"/><path d="M9 26 Q2 34 8 38 Q14 34 12 27 Z" fill="#41594a"/></svg>`;
   const L = (bg, t, m, extra = '', titleColor = '#303234', metaColor = '#41594a', logoTop = 20) => `<div class="ab" style="inset:0;background:${bg}"></div>${extra}
        <div class="ab" style="left:22%;right:22%;top:${logoTop}cqw">${logo('#303234', 'bsD', '', true, '#41594a', '#303234')}</div>
        ${flower()}
-       <div class="ab" style="left:0;right:0;bottom:11cqw;text-align:center"><div class="hm" style="font-size:8cqw;font-weight:800;color:${titleColor}">제주가 쌓이는 집</div><div class="meta" style="color:${metaColor};margin-top:2.5cqw">제주 구옥 복합 문화 팝업<br>${D} · ${PLACE}</div></div>`;
+       <div class="ab" style="left:0;right:0;bottom:11cqw;text-align:center"><div class="hm" style="font-size:8.6cqw;font-weight:400;color:${titleColor}">제주가 쌓이는 집</div><div class="meta" style="color:${metaColor};margin-top:2.5cqw">제주 구옥 복합 문화 팝업<br>${D} · ${PLACE}</div></div>`;
   const opts = [
     ['먹빛', '먹빛 밤 버전', '현무암 먹 바탕에 한지색 로고와 동백 한 송이. 밤, 실내, 인스타그램 스토리처럼 어두운 곳에.', `<div class="ab" style="inset:0;background:#303234"></div>
        <div class="ab" style="left:22%;right:22%;top:20cqw">${logo('#f4f0e8', 'bsL', '', true, '#8aa293', '#f4f0e8')}</div>${flower()}
-       <div class="ab" style="left:0;right:0;bottom:11cqw;text-align:center;color:#f4f0e8"><div class="hm" style="font-size:8cqw;font-weight:800">제주가 쌓이는 집</div><div class="meta" style="opacity:.8;margin-top:2.5cqw">제주 구옥 복합 문화 팝업<br>${D} · ${PLACE}</div></div>`],
+       <div class="ab" style="left:0;right:0;bottom:11cqw;text-align:center;color:#f4f0e8"><div class="hm" style="font-size:8.6cqw;font-weight:400">제주가 쌓이는 집</div><div class="meta" style="opacity:.8;margin-top:2.5cqw">제주 구옥 복합 문화 팝업<br>${D} · ${PLACE}</div></div>`],
     ['한지', '한지 버전', '한지 아이보리 바탕에 먹 로고, 동백잎 지붕, 동백 한 송이. 낮, 게시판, 인쇄물처럼 밝은 곳에.', L('#f4f0e8')],
     ['4-B', '연한 동백잎 바탕', '바탕을 아주 연한 동백잎 색으로. 겨울 숲처럼 차분하고, 동백 빨강이 더 또렷해집니다.', L('#dde5df', '', '', '', '#303234', '#41594a')],
     ['4-C', '한지 + 동백잎 띠', '위는 한지, 아래 3분의 1은 동백잎 띠. 제목과 정보가 띠 위에 한지색으로 올라갑니다.', L('#f4f0e8', '', '', `<div class="ab" style="left:0;right:0;bottom:0;height:36%;background:#41594a"></div>`, '#f4f0e8', '#dde5df', 14)],
     ['4-D', '한지 + 동백 제목', '한지 바탕에 얇은 동백잎 테두리, 제목만 동백 빨강으로. 포인트가 가장 확실합니다.', L('#f4f0e8', '', '', `<div class="ab" style="inset:4cqw;border:.6cqw solid #41594a"></div>`, '#a8343c', '#41594a')]
   ];
+  const ONLY = new URLSearchParams(location.search).get('only');
+  if (ONLY) {
+    const o = opts.find(x => x[0] === ONLY);
+    document.body.style.cssText = 'margin:0;padding:0;background:none;overflow:hidden';
+    document.querySelectorAll('body > h1, body > .s').forEach(e => e.remove());
+    document.getElementById('grid').outerHTML = `<div class="pt" style="width:100vw;border-radius:0;box-shadow:none">${o[3]}</div>`;
+  } else
   document.getElementById('grid').innerHTML = opts.filter(o => o[0] === '먹빛' || o[0] === '한지').map(([k, t, d, body]) => `<div class="opt"><h2><b>${k}</b>${t}</h2><p>${d}</p><div class="pt">${body}</div></div>`).join('');
 </script>
 </body>
