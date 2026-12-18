@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 슬로건 서체 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@800&family=Gowun+Batang:wght@700&family=Nanum+Myeongjo:wght@800&family=Song+Myung&family=Noto+Serif+KR:wght@700&family=Diphylleia&family=Gowun+Dodum&family=IBM+Plex+Sans+KR:wght@600&family=Nanum+Pen+Script&family=Nanum+Brush+Script&family=Gaegu:wght@700&family=Yeon+Sung&display=swap">
+<style>
+  :root{--ink:#303234;--leaf:#41594a;--red:#a8343c;--paper:#f4f0e8;--mute:#6f6a62}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e6e0d5;color:var(--ink);font-family:"Gowun Dodum","Malgun Gothic",sans-serif}
+  header{max-width:1200px;margin:0 auto;padding:30px 22px 6px}
+  h1{font-size:24px;margin:0 0 6px}
+  header p{margin:3px 0;color:var(--mute);line-height:1.6}
+  .grid{max-width:1200px;margin:0 auto;padding:14px 22px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:16px}
+  .card{background:var(--paper);border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card.now{outline:2px dashed #b4ad9f}
+  .bar{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:14px 16px;border-bottom:1px solid rgba(48,50,52,.1)}
+  .bar img{width:44px}
+  .bar .s{text-align:center}
+  .bar .s small{display:block;font-size:9.5px;color:var(--mute)}
+  .bar .s b{display:block;white-space:nowrap;font-weight:inherit;font-size:25px;line-height:1.25}
+  .bar i{font-style:normal;background:var(--red);color:var(--paper);border-radius:99px;padding:5px 11px;font-size:12px}
+  .big{white-space:nowrap;padding:26px 18px 18px;text-align:center;font-size:46px;line-height:1.2}
+  .info{padding:10px 16px 14px;font-size:13.5px;color:var(--mute);border-top:1px solid rgba(48,50,52,.1)}
+  .info b{color:var(--ink);font-size:15px;margin-right:6px}
+  .info b span{color:var(--red);margin-right:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>맨 위 슬로건 "제주가 쌓이는 집" 서체 시안 · 12가지</h1>
+  <p>카드마다 위쪽은 실제 홍보 페이지 맨 위 줄(로고, 슬로건, 체험 신청 버튼) 크기이고, 아래는 크게 본 모양이에요. 점선 카드가 지금 서체(함렛)예요.</p>
+  <p>모두 상업용 무료(OFL) 구글 폰트예요. 1~6은 명조 계열, 7~8은 고딕, 9~12는 손글씨 계열이에요.</p>
+</header>
+<main class="grid" id="grid"></main>
+<script>
+const F = [
+  ['Hahmlet', 800, '함렛', '지금 쓰는 서체. 굵고 단단한 명조', true],
+  ['Gowun Batang', 700, '고운바탕', '부드러운 붓맛이 남은 단정한 바탕체'],
+  ['Nanum Myeongjo', 800, '나눔명조', '가장 익숙하고 정갈한 명조'],
+  ['Song Myung', 400, '송명', '옛 활자 느낌, 획 끝이 또렷한 명조'],
+  ['Noto Serif KR', 700, '본명조', '깔끔하고 현대적인 명조'],
+  ['Diphylleia', 400, '디필레이아', '가늘고 우아한 장식 명조'],
+  ['Gowun Dodum', 400, '고운돋움', '본문과 같은 서체, 둥글고 포근한 돋움'],
+  ['IBM Plex Sans KR', 600, 'IBM 플렉스 산스', '반듯하고 담백한 고딕'],
+  ['Nanum Pen Script', 400, '나눔손글씨 펜', '펜으로 쓴 가벼운 손글씨'],
+  ['Nanum Brush Script', 400, '나눔손글씨 붓', '붓으로 쓴 손글씨, 손맛이 가장 강함'],
+  ['Gaegu', 700, '개구', '동글동글 귀여운 손글씨'],
+  ['Yeon Sung', 400, '연성', '나무에 새긴 듯한 투박한 손글씨'],
+];
+const size = { 'Nanum Pen Script': 1.35, 'Nanum Brush Script': 1.35, 'Gaegu': 1.05 };
+document.getElementById('grid').innerHTML = F.map(([f, w, ko, d, now], i) => {
+  const k = size[f] || 1, st = `font-family:'${f}',serif;font-weight:${w}`;
+  return `<div class="card${now ? ' now' : ''}">
+    <div class="bar"><img src="nulgup-logo.svg" alt=""><div class="s"><small>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업</small><b style="${st};font-size:min(${25 * k}px,${5.6 * k}vw)">제주가 쌓이는 집</b></div><i>체험 신청</i></div>
+    <div class="big" style="${st};font-size:min(${46 * k}px,${10.5 * k}vw)">제주가 쌓이는 집</div>
+    <div class="info"><b><span>${i + 1}</span>${ko}</b>${d}</div></div>`;
+}).join('');
+</script>
+</body>
+</html>

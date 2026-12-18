@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 슬로건 서체 6번 굵기 비교</title>
+<style>
+  body{margin:0;background:#2b2d2f;color:#f4f0e8;font-family:"Malgun Gothic",sans-serif}
+  h1{font-size:20px;margin:0;padding:18px 22px 4px}
+  p.d{margin:0;padding:0 22px 6px;color:#c9c4ba;font-size:14px}
+  .row{display:flex;flex-wrap:wrap;gap:18px;padding:12px 22px 40px}
+  figure{margin:0}
+  figcaption{font-size:15px;margin-bottom:8px}
+  figcaption b{color:#e8868b;margin-right:6px}
+  .frame{width:var(--w);height:var(--h);overflow:hidden;border-radius:12px;background:#f4f0e8}
+  figure .crop{margin-top:8px;height:calc(110px * var(--k) * 2.2);--k2:calc(var(--k) * 2.2)}
+  .crop iframe{transform:translate(calc(-1366px * var(--k2) / 2 + var(--w) / 2),-4px) scale(var(--k2))}
+  iframe{width:1366px;height:768px;border:0;transform:scale(var(--k));transform-origin:0 0}
+</style>
+</head>
+<body>
+<h1>슬로건 서체 · 6번 디필레이아 굵기 비교</h1>
+<p class="d">실제 홍보 페이지(노트북 1366×768 화면)에 적용한 모습이에요. 디필레이아는 굵기가 한 가지뿐이라, 글자 테두리를 덧그려 굵게 만들었어요. 인트로는 건너뛰었어요.</p>
+<div class="row" id="row"></div>
+<script>
+const k = Math.min(0.62, (innerWidth - 66) / 2 / 1366 > 0.3 ? (innerWidth - 66) / 2 / 1366 : (innerWidth - 44) / 1366);
+document.documentElement.style.setProperty('--k', k);
+document.documentElement.style.setProperty('--w', 1366 * k + 'px');
+document.documentElement.style.setProperty('--h', 768 * k + 'px');
+document.getElementById('row').innerHTML = [['6','원래 굵기',0],['6-1','조금 굵게',0.6],['6-2','굵게',1.1],['6-3','아주 굵게',1.6]].map(([n,ko,w]) =>
+  `<figure><figcaption><b>${n}</b>${ko}</figcaption><div class="frame"><iframe src="http://127.0.0.1:5518/?nointro&sf=Diphylleia${w ? '&sw=' + w : ''}" title="디필레이아 ${ko}"></iframe></div>
+  <div class="frame crop"><iframe src="http://127.0.0.1:5518/?nointro&sf=Diphylleia${w ? '&sw=' + w : ''}" title="디필레이아 ${ko} 확대" tabindex="-1"></iframe></div></figure>`).join('');
+</script>
+</body>
+</html>

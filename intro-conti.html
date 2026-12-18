@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 홍보 웹페이지 첫 화면 콘티</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800&family=Gowun+Dodum&display=swap">
+<style>
+  :root{--ink:#303234;--leaf:#41594a;--red:#a8343c;--paper:#f4f0e8;--mute:#6f6a62}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e2dccf;color:var(--ink);font-family:"Gowun Dodum","Malgun Gothic",sans-serif}
+  header{max-width:1180px;margin:0 auto;padding:32px 22px 0}
+  h1{font:800 26px "Hahmlet","Malgun Gothic",serif;margin:0 0 8px}
+  header p{margin:4px 0;color:var(--mute);line-height:1.6}
+  .concept{max-width:1180px;margin:26px auto 0;padding:0 22px}
+  .concept>h2{font:800 22px "Hahmlet","Malgun Gothic",serif;margin:0 0 4px}
+  .concept>h2 span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:var(--paper);font-size:16px;margin-right:8px}
+  .concept>p{margin:0 0 14px;color:var(--mute);line-height:1.6}
+  .box{background:#fbf9f4;border-radius:18px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .stage{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--paper);container-type:inline-size}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%}
+  .final{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 7cqw;background:linear-gradient(90deg,rgba(244,240,232,.95) 0 38%,rgba(244,240,232,0) 70%);opacity:0;pointer-events:none}
+  .final small{font-size:1.5cqw;color:var(--mute)}
+  .final b{font:800 4.6cqw/1.25 "Hahmlet","Malgun Gothic",serif;margin:.6cqw 0 1cqw}
+  .final span{font-size:1.7cqw;color:var(--mute)}
+  .final i{font-style:normal;align-self:flex-start;margin-top:2cqw;background:var(--red);color:var(--paper);border-radius:99px;padding:.8cqw 2.2cqw;font-size:1.5cqw}
+  .play{position:absolute;right:12px;bottom:12px;border:0;border-radius:99px;background:var(--ink);color:var(--paper);padding:8px 16px;font:14px "Gowun Dodum",sans-serif;cursor:pointer;opacity:.85}
+  .frames{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+  .frames figure{margin:0}
+  .frames .stage{border-radius:8px;box-shadow:0 0 0 1px rgba(48,50,52,.12)}
+  .frames figcaption{font-size:12.5px;line-height:1.45;color:var(--mute);margin-top:6px}
+  .frames figcaption b{color:var(--red);margin-right:4px}
+  @media (max-width:760px){.frames{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .draw{stroke-dasharray:1 1}
+  footer{max-width:1180px;margin:30px auto 60px;padding:0 22px;color:var(--mute);font-size:14px;line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+  <h1>홍보 웹페이지 첫 화면 · 인트로 콘티 3안</h1>
+  <p>페이지를 열면 글이 한꺼번에 뜨는 대신, 로고와 구옥이 먼저 나오고 그 안으로 들어가는 느낌을 주는 첫 장면이에요. 모두 4~5초 안에 끝나고, 끝나면 지금 첫 화면(제목, 접수 버튼)으로 이어져요.</p>
+  <p>큰 화면은 실제로 움직이는 미리보기예요(다시 보기 버튼). 아래 다섯 칸은 장면별 콘티 컷이에요. 집 모양은 포스터의 두 채와 돌담을 그대로 썼어요.</p>
+</header>
+<div id="out"></div>
+<footer>
+  실제 페이지에서는 한 번 본 사람에게는 인트로를 건너뛰고, "건너뛰기" 버튼과 움직임 줄이기 설정(prefers-reduced-motion)도 지켜요. 휴대폰 세로 화면용 배치는 고른 안으로 따로 맞출게요.
+</footer>
+
+<script>
+const INK = '#303234', RED = '#a8343c', PAPER = '#f4f0e8', LEAF = '#41594a';
+const WALL = ['M0 186.5 L13.5 185.6 L15 192 L13 197 L1 197.4 Z','M17 186 L31 186.8 L32 193 L30 197.2 L18.2 197 L16.4 191.5 Z','M34.5 185.2 L49.5 186.2 L50.2 196.8 L35.4 197.5 L33.8 190.6 Z','M53 186.6 L66 185.8 L67.4 191.8 L65.8 197.3 L53.6 197 Z','M70 186 L84.5 186.4 L85.2 192.4 L83.6 197.5 L70.6 197.1 L69.2 191 Z','M88 185.6 L102.4 186.5 L103 197.2 L88.6 197.5 L87.2 191.2 Z','M106 186.4 L119.4 185.8 L120.8 192.2 L119 197.3 L106.6 197 Z','M123.6 186 L138 186.6 L138.8 192.6 L137.2 197.4 L124.2 197.2 L122.8 191.4 Z','M141.8 185.4 L156.4 186.4 L157 197.1 L142.4 197.5 L141 190.8 Z','M160 186.6 L173.2 185.8 L174.6 191.9 L173 197.3 L160.6 197 Z','M177 186 L192 186.6 L192.4 197.2 L177.6 197.5 L176.2 191.2 Z'];
+// 확정 로고(B1) 획. 눌과 굽은 가로획 가운데(x=89)에서 나눔
+const L = ['M22 4 V30 H78', 'M18 70 H82 V92 H18 V114 H82', 'M4 46 H89'], LS = 'M50 46 V58';
+const R = ['M100 6 H156 V32', 'M96 70 V114 H160 V70 M96 92 H160', 'M89 46 H174'], RS = 'M128 46 V58';
+const BAR = 'M4 46 H174';
+const T = (cx, cy, s) => `translate(${cx} ${cy}) scale(${s}) translate(-89 -59)`;
+const strokes = (ds, cls = 'draw') => `<g fill="none" stroke="${INK}" stroke-width="5.5" stroke-linecap="square">${ds.map(d => `<path class="${cls}" pathLength="1" d="${d}"/>`).join('')}</g>`;
+const stem = (d, c = '') => `<path class="stem ${c}" d="${d}" stroke="${RED}" stroke-width="5.5" stroke-linecap="square"/>`;
+const defs = `<defs><pattern id="bs" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="scale(.32)"><rect width="28" height="28" fill="#5b5e62"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#1b1c1e"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#1b1c1e"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#1b1c1e"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#1b1c1e"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#1b1c1e"/><circle cx="12" cy="8" r=".6" fill="#7a7d82"/><circle cx="21" cy="17" r=".5" fill="#7a7d82"/></pattern>
+  <pattern id="bsBig" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="scale(.9)"><rect width="28" height="28" fill="#5b5e62"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#1b1c1e"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#1b1c1e"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#1b1c1e"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#1b1c1e"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#1b1c1e"/></pattern></defs>`;
+// 포스터의 두 채 + 돌담 (원래 좌표), 바깥 transform으로 무대에 놓음
+const houses = (tf) => `<g transform="${tf}"><g transform="scale(0.9375 1)">
+  <rect x="-600" y="183" width="1400" height="120" fill="#e9e1d1"/>
+  <ellipse cx="96" cy="184" rx="44" ry="6" fill="#e3d9c6"/>
+  <g class="hL" style="transform-box:fill-box;transform-origin:50% 100%"><path d="M10 162 L84 162 L77 148 L17 148 Z" fill="${LEAF}"/><rect x="18.5" y="162" width="57" height="20" fill="${PAPER}" stroke="${INK}" stroke-width="2.6"/><rect x="40" y="167" width="11" height="15" fill="${LEAF}" opacity=".55"/></g>
+  <g class="hR" style="transform-box:fill-box;transform-origin:50% 100%"><path d="M106 160 L184 160 L176 144 L114 144 Z" fill="${INK}"/><rect x="113.5" y="160" width="63" height="22" fill="${PAPER}" stroke="${INK}" stroke-width="2.6"/><rect x="120" y="165" width="24" height="10" fill="${LEAF}" opacity=".35"/><rect x="155" y="165" width="11" height="17" fill="${INK}"/></g>
+  <g class="fl"><circle cx="95" cy="178" r="3.6" fill="${RED}"/><circle cx="98.6" cy="175" r="1.8" fill="${RED}"/></g>
+  <g class="wall" style="transform-box:fill-box;transform-origin:50% 50%" fill="url(#bs)">${WALL.map(d => `<path d="${d}"/>`).join('')}</g>
+</g></g>`;
+const finalHTML = `<div class="final"><small>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업</small><b>제주가 쌓이는 집</b><span>2027. 3. 6 – 3. 29 · 입장 무료</span><i>체험 접수하기</i></div>`;
+const vb = (cx, cy) => `transform-box:view-box;transform-origin:${cx}px ${cy}px`;
+
+const concepts = [
+{
+  k: 'A', t: '두 글자 대문', d: '눌과 굽이 양쪽 대문이 되어 활짝 열리고, 그 사이로 구옥 마당이 보여요. 동백 빛 기둥은 문고리처럼 보여요. 말씀하신 "두 글자가 문" 안이에요.',
+  svg: () => `${defs}<rect width="800" height="450" fill="${PAPER}"/>
+    <g class="scene" style="${vb(400, 300)}">${houses('translate(400 248) scale(2.9) translate(-90 -170)')}</g>
+    <g class="dL" style="${vb(0, 225)}"><rect width="401" height="450" fill="${PAPER}"/><rect class="sh" width="401" height="450" fill="#000" opacity="0"/>
+      <g transform="${T(400, 225, 1.9)}">${strokes(L)}${stem(LS)}</g></g>
+    <g class="dR" style="${vb(800, 225)}"><rect x="400" width="400" height="450" fill="${PAPER}"/><rect class="sh" x="400" width="400" height="450" fill="#000" opacity="0"/>
+      <g transform="${T(400, 225, 1.9)}">${strokes(R)}${stem(RS)}</g></g>
+    <line class="seam" x1="400" y1="0" x2="400" y2="450" stroke="${INK}" stroke-width="1" opacity="0"/>`,
+  run: (q, A) => {
+    q('.draw', true).forEach((p, i) => A(p, [{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { delay: (i % 3) * 180 + (i > 2 ? 90 : 0), duration: 650 }));
+    q('.stem', true).forEach(p => A(p, [{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { delay: 1050, duration: 400 }));
+    A(q('.seam'), [{ opacity: 0 }, { opacity: .35, offset: .5 }, { opacity: 0 }], { delay: 1500, duration: 700 });
+    const open = { delay: 1900, duration: 1200, easing: 'cubic-bezier(.65,0,.25,1)' };
+    A(q('.dL'), [{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], open);
+    A(q('.dR'), [{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], open);
+    q('.sh', true).forEach(s => A(s, [{ opacity: 0 }, { opacity: .35 }], open));
+    A(q('.scene'), [{ transform: 'scale(.9)', offset: 0 }, { transform: 'scale(1)', offset: .45 }, { transform: 'scale(1.7) translateY(-14px)', offset: 1 }], { delay: 1900, duration: 2700, easing: 'cubic-bezier(.5,0,.2,1)' });
+  },
+  frames: [[500, '획이 그어지며 로고가 써져요'], [1500, '동백 빛 기둥이 문고리처럼 맺혀요'], [2500, '눌과 굽이 양쪽 대문처럼 열려요'], [3700, '열린 문 사이 마당으로 들어가요'], [5000, '마당 위로 제목과 접수 버튼']]
+},
+{
+  k: 'B', t: '정낭 막대가 내려가면', d: '로고의 긴 가로획이 정낭 막대가 돼요. 막대 셋은 "멀리 나감", 하나씩 내려가 모두 없어지면 "집에 있어요, 들어오세요". 정낭 사이로 들어가요.',
+  svg: () => `${defs}<rect width="800" height="450" fill="${PAPER}"/>
+    <g class="world" style="${vb(400, 290)}">
+      ${houses('translate(400 262) scale(1.7) translate(-90 -170)')}
+      <g class="post" style="transform-box:fill-box;transform-origin:50% 100%"><rect x="236" y="150" width="38" height="250" rx="9" fill="url(#bsBig)"/></g>
+      <g class="post" style="transform-box:fill-box;transform-origin:50% 100%"><rect x="526" y="150" width="38" height="250" rx="9" fill="url(#bsBig)"/></g>
+      ${[205, 255, 305].map(y => `<rect class="bar" x="250" y="${y}" width="300" height="15" rx="7.5" fill="#a5743f"/>`).join('')}
+    </g>
+    <g class="lg" style="${vb(400, 120)}"><g transform="${T(400, 120, 1.15)}">${strokes([...L.slice(0, 2), ...R.slice(0, 2), BAR])}${stem(LS)}${stem(RS)}</g></g>`,
+  run: (q, A) => {
+    q('.draw', true).forEach((p, i) => A(p, [{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { delay: i * 140, duration: 600 }));
+    q('.stem', true).forEach(p => A(p, [{ opacity: 0 }, { opacity: 1 }], { delay: 900, duration: 300 }));
+    A(q('.world'), [{ opacity: 0 }, { opacity: 1 }], { delay: 900, duration: 400 });
+    q('.post', true).forEach((p, i) => A(p, [{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { delay: 900 + i * 120, duration: 600, easing: 'cubic-bezier(.3,1.2,.5,1)' }));
+    q('.bar', true).forEach((b, i) => {
+      A(b, [{ opacity: 0, transform: 'translateX(-30px)' }, { opacity: 1, transform: 'none' }], { delay: 1400 + i * 120, duration: 350 });
+    });
+    A(q('.lg'), [{ transform: 'none' }, { transform: 'translateY(-70px) scale(.62)' }], { delay: 1700, duration: 700, easing: 'cubic-bezier(.6,0,.2,1)' });
+    q('.bar', true).reverse().forEach((b, i) => A(b, [{ transform: 'none', opacity: 1 }, { transform: 'translateX(-12px) rotate(-4deg)', opacity: 1, offset: .3 }, { transform: 'translate(-40px,140px) rotate(-70deg)', opacity: 0 }], { delay: 2500 + i * 380, duration: 650, easing: 'cubic-bezier(.5,0,.8,.6)', fill: 'forwards' }));
+    A(q('.lg'), [{ opacity: 1 }, { opacity: 0 }], { delay: 3700, duration: 400 });
+    A(q('.world'), [{ transform: 'scale(1)' }, { transform: 'scale(2.6)' }], { delay: 3700, duration: 1300, easing: 'cubic-bezier(.6,0,.2,1)' });
+  },
+  frames: [[700, '로고가 써져요'], [2000, '정낭 기둥이 서고 막대 셋이 걸려요'], [3100, '막대가 하나씩 내려가요'], [4300, '막대가 다 내려가면 들어오세요'], [5400, '마당 위로 제목과 접수 버튼']]
+},
+{
+  k: 'C', t: '가로획이 돌담이 되어', d: '글자는 위로 올라가 현판처럼 자리 잡고, 긴 가로획은 아래로 내려와 돌담이 돼요. 돌담 위로 두 채가 솟아오르고 그 사이 마당으로 들어가요.',
+  svg: () => `${defs}<rect width="800" height="450" fill="${PAPER}"/>
+    <g class="scene" style="${vb(400, 300)}">${houses('translate(400 255) scale(2.9) translate(-90 -170)')}</g>
+    <g class="lt" style="${vb(400, 200)}"><g transform="${T(400, 200, 1.7)}">${strokes([...L.slice(0, 2), ...R.slice(0, 2)])}${stem(LS)}${stem(RS)}</g></g>
+    <g class="bw" style="${vb(400, 178)}"><g transform="${T(400, 200, 1.7)}">${strokes([BAR])}</g></g>`,
+  run: (q, A) => {
+    q('.draw', true).forEach((p, i) => A(p, [{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { delay: [0, 150, 300, 450, 600][i % 5] ?? 0, duration: 650 }));
+    q('.stem', true).forEach(p => A(p, [{ opacity: 0 }, { opacity: 1 }], { delay: 1050, duration: 300 }));
+    A(q('.wall'), [{ opacity: 0, transform: 'scaleX(.15)' }, { opacity: 1, transform: 'scaleX(1)' }], { delay: 2300, duration: 600 });
+    A(q('.lt'), [{ transform: 'none' }, { transform: 'translateY(-150px) scale(.42)' }], { delay: 1600, duration: 800, easing: 'cubic-bezier(.6,0,.2,1)' });
+    A(q('.bw'), [{ transform: 'none', opacity: 1 }, { transform: 'translateY(150px) scaleX(2.3)', opacity: 1, offset: .75 }, { transform: 'translateY(150px) scaleX(2.3)', opacity: 0 }], { delay: 1600, duration: 1100, easing: 'cubic-bezier(.6,0,.2,1)' });
+    A(q('.hL'), [{ opacity: 1, transform: 'scaleY(0)' }, { opacity: 1, transform: 'scaleY(1)' }], { delay: 2700, duration: 550, easing: 'cubic-bezier(.3,1.3,.5,1)' });
+    A(q('.hR'), [{ opacity: 1, transform: 'scaleY(0)' }, { opacity: 1, transform: 'scaleY(1)' }], { delay: 2850, duration: 550, easing: 'cubic-bezier(.3,1.3,.5,1)' });
+    A(q('.fl'), [{ opacity: 0 }, { opacity: 1 }], { delay: 3200, duration: 300 });
+    A(q('.lt'), [{ opacity: 1 }, { opacity: 0 }], { delay: 3500, duration: 400 });
+    A(q('.scene'), [{ transform: 'scale(1)' }, { transform: 'scale(1.8) translateY(-18px)' }], { delay: 3500, duration: 1300, easing: 'cubic-bezier(.6,0,.2,1)' });
+  },
+  frames: [[700, '로고가 써져요'], [2100, '글자는 위로, 가로획은 아래로'], [3000, '가로획이 돌담이 되고 두 채가 솟아요'], [4200, '두 채 사이 마당으로 들어가요'], [5300, '마당 위로 제목과 접수 버튼']]
+}];
+
+const END = { A: 4700, B: 5000, C: 4800 };
+function mount(stage, c) {
+  stage.innerHTML = `<svg viewBox="0 0 800 450" aria-hidden="true">${c.svg()}</svg>${finalHTML}`;
+  const anims = [];
+  const q = (s, all) => all ? [...stage.querySelectorAll(s)] : stage.querySelector(s);
+  const A = (el, kf, o) => { if (el) anims.push(el.animate(kf, { fill: 'both', easing: 'cubic-bezier(.45,0,.2,1)', ...o })); };
+  c.run(q, A);
+  A(q('.final'), [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { delay: END[c.k], duration: 600 });
+  return anims;
+}
+document.getElementById('out').innerHTML = concepts.map(c => `
+  <section class="concept"><h2><span>${c.k}</span>${c.t}</h2><p>${c.d}</p>
+    <div class="box"><div class="stage" id="s${c.k}"></div>
+      <div class="frames">${c.frames.map(([t, cap], i) => `<figure><div class="stage" data-k="${c.k}" data-t="${t}"></div><figcaption><b>${i + 1}</b>${cap}</figcaption></figure>`).join('')}</div>
+    </div></section>`).join('');
+concepts.forEach(c => {
+  const st = document.getElementById('s' + c.k);
+  const play = () => { mount(st, c); st.insertAdjacentHTML('beforeend', '<button class="play" type="button">다시 보기 ↻</button>'); st.querySelector('.play').onclick = play; };
+  play();
+});
+document.querySelectorAll('.frames .stage').forEach(st => {
+  const c = concepts.find(x => x.k === st.dataset.k);
+  mount(st, c).forEach(a => { a.pause(); a.currentTime = +st.dataset.t; });
+});
+</script>
+</body>
+</html>
