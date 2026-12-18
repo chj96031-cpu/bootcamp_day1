@@ -234,6 +234,25 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 .pr-cards{position:absolute;top:18px;left:18px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .pr-cards span{background:#fffaf0;border:2px solid #ddd2bf;border-radius:8px;padding:8px 14px;font-size:19px;transform:rotate(-2deg);box-shadow:0 4px 0 rgba(0,0,0,.06)}
 .pr-cards span:nth-child(2){transform:rotate(1.5deg)}
+.trend{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:28px;align-items:stretch}
+.trend .card{padding:28px 32px;display:flex;flex-direction:column}
+.trend p{margin:auto 0 0;font-size:21px;color:var(--mute);line-height:1.5}
+.trend p em{font-style:normal;font:800 30px "Gothic A1",sans-serif;color:var(--point);margin-right:6px}
+.vbars{display:flex;gap:30px;align-items:flex-end;height:200px;margin:10px 0 16px;padding:0 20px}
+.vbars>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+.vbars i{width:100%;border-radius:12px 12px 4px 4px;background:#cfd6cf;display:block}
+.vbars i.on{background:var(--tang)}
+.vbars b{font:800 26px "Gothic A1",sans-serif}
+.vbars span{font-size:20px;color:var(--mute)}
+.hb{display:grid;grid-template-columns:290px minmax(0,1fr) 50px;gap:16px;align-items:center;font-size:21px;margin-top:12px}
+.hb i{height:26px;border-radius:13px;background:#fff;display:block;overflow:hidden}
+.hb i em{display:block;height:100%;border-radius:13px;background:var(--tang)}
+.hb b{font:800 26px "Gothic A1",sans-serif;text-align:right}
+.tj p{margin-top:18px;color:var(--ink);font-weight:700}
+.dir{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px;font-size:23px}
+.dir span{background:var(--panel);border-radius:999px;padding:10px 22px}
+.dir span.t{background:none;padding:0 6px 0 0;font-weight:700;color:var(--mute)}
+.dir span.on{background:var(--tang);color:#fff}
 #bar{position:fixed;left:0;top:0;height:5px;background:var(--tang);z-index:5;width:0}
 @media(prefers-reduced-motion:no-preference){#bar{transition:width .3s}}
 .nav{position:fixed;right:18px;bottom:16px;z-index:5;display:flex;gap:8px;align-items:center;font:600 15px "Noto Sans KR",sans-serif;color:#fff}
@@ -375,14 +394,25 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
 
 <section class="slide" aria-label="트렌드 근거">
   <span class="k">팝업이 나아갈 방향</span>
-  <h2>이제 팝업에는 그 지역의 이야기가 필요합니다</h2>
-  <p class="lead">팝업이 1년 새 두 배로 늘어난 지금, 어디서나 볼 수 있는 팝업은 기억에 남지 않습니다.</p>
-  <div class="row c3 grow" style="align-content:center">
-    <div class="card"><small>방향 1</small><h3>파는 곳에서<br>겪는 곳으로</h3><p>물건을 사는 자리보다, 그 자리에서만 할 수 있는 경험이 방문 이유가 됩니다.</p></div>
-    <div class="card"><small>방향 2</small><h3>보는 것에서<br>만드는 것으로</h3><p>키링 제작, 셀프 블렌딩처럼 방문객이 직접 손을 움직이는 체험이 팝업의 기본이 됐습니다.</p></div>
-    <div class="card hot"><small>방향 3</small><h3>어디서나 같은 것에서<br>그 지역만의 이야기로</h3><p>제주에서 열리는 팝업이라면 제주의 이야기를 담아야, 다녀간 뒤에도 제주가 남습니다.</p></div>
+  <h2>팝업은 지역으로, 제주에서도 이어지고 있습니다</h2>
+  <div class="trend grow">
+    <div class="card tw">
+      <small>전국 · 1~11월 신규 팝업</small>
+      <div class="vbars"><div><b>2,953</b><i style="height:71%"></i><span>2025</span></div><div><b>4,163</b><i class="on" style="height:100%"></i><span>2026</span></div></div>
+      <p><em>+41%</em> 성수 비중 30%→21%, 부산 3.5배.<br>팝업이 서울 밖으로 퍼지는 중</p>
+    </div>
+    <div class="card tj">
+      <small>제주 · 2026 하반기 제주 로컬브랜드 팝업 (참여 브랜드 수)</small>
+      <div class="hb"><span>8월 · 신라면세점 제주점</span><i><em style="width:41.7%"></em></i><b>10</b></div>
+      <div class="hb"><span>9월 · 서울 성수동</span><i><em style="width:58.3%"></em></i><b>14</b></div>
+      <div class="hb"><span>9월 · 제주 원도심 LPP</span><i><em style="width:70.8%"></em></i><b>17</b></div>
+      <div class="hb"><span>9월 · 애월 제주당</span><i><em style="width:20.8%"></em></i><b>5</b></div>
+      <div class="hb"><span>10~11월 · LPP 주도적 장터</span><i><em style="width:100%"></em></i><b>24</b></div>
+      <p>넉 달 동안 5번, 제주 브랜드 70곳이 팝업으로</p>
+    </div>
   </div>
-  <p class="src">출처: 스위트스팟 집계(뉴시스, 2026.3), 위픽 팝업 분석</p>
+  <div class="dir"><span class="t">그래서 눌굽은</span><span>파는 곳보다 <b>겪는 곳</b></span><span>보는 것보다 <b>만드는 것</b></span><span class="on">어디서나 같은 것보다 <b>제주의 이야기</b></span></div>
+  <p class="src" style="margin-top:14px">출처: 스위트스팟 집계(한국경제, 2026.12.16) · 제주 로컬브랜드 팝업 보도(제민일보, 헤드라인제주, 미디어제주, 세계일보, 제주팟, 2026.8~10). 제주만 따로 낸 통계가 없어 개별 행사를 모음</p>
 </section>
 
 <section class="slide warm" aria-label="구옥을 고른 이유">
@@ -550,14 +580,14 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
       <tr><td>입장</td><td>무료 · 회차별 사전 예약 + 현장 대기 번호표</td></tr>
       <tr><td>동선</td><td>팸플릿의 번호 순서대로 이동</td></tr>
       <tr><td>관람 시간</td><td>기본 30분 · 유료 체험 포함 60분</td></tr>
-      <tr><td>홍보</td><td>인스타그램</td></tr>
+      <tr><td>홍보</td><td>포스터(먹빛 · 한지) · 인스타그램 피드와 스토리</td></tr>
     </table>
   </div>
 </section>
 
 <section class="slide warm" aria-label="수익 구조">
   <span class="k">운영 · 수익 구조</span>
-  <h2>후원 없이, 팔린 만큼 나누는 구조</h2>
+  <h2>입장은 무료, 수익은 세 갈래로</h2>
   <p class="lead" style="margin-bottom:26px">입장은 무료로 열어 두고, 체험비와 판매, 입점 업체의 판매 수수료로 운영합니다.</p>
   <div class="row grow" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-content:center;gap:36px">
     <div class="money">
@@ -588,7 +618,7 @@ button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--t
       <div><small>제주도 · 지자체</small><h3>현장에서 지켜지는 약속</h3><p>「제주와의 약속」이 서명이 아닌 경험으로 이어지고, 빈 구옥이 다시 쓰입니다.</p></div>
     </div>
     <div class="profit">
-      <div class="pt"><small>주최 수익성</small><b>후원 없이 굴러가는 구조</b></div>
+      <div class="pt"><small>주최 수익성</small><b>세 갈래로 버는 구조</b></div>
       <div class="pi"><b>체험비</b><span>방향제 2만 원</span></div>
       <span class="plus">+</span>
       <div class="pi"><b>직접 판매</b><span>정지 간식</span></div>

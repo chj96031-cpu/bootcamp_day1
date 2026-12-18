@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 서체 시안</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;800&family=Nanum+Gothic:wght@400;700&family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;700&family=Hahmlet:wght@500;700&family=Gothic+A1:wght@400;800&family=Song+Myung&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9e4da;color:#303234;font-family:"Pretendard","Malgun Gothic",sans-serif;padding:32px 28px 60px}
+h1{font-size:26px;margin:0 0 6px}
+.s{margin:0 0 26px;color:#6b6e72;font-size:15px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px}
+.opt h2{font-size:18px;margin:0 0 4px;font-family:"Pretendard",sans-serif}
+.opt h2 b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#41594a;color:#fff;font-size:15px;margin-right:8px}
+.opt>p{margin:0 0 12px;font-size:13.5px;color:#6b6e72;line-height:1.5;font-family:"Pretendard",sans-serif}
+.poster{aspect-ratio:3/4;background:#f4f0e8;border-radius:8px;box-shadow:0 6px 20px #0002;padding:9% 9% 7%;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden}
+.poster .logo{width:52%;margin:4% 0 7%}
+.poster .t{font-size:30px;line-height:1.25;margin:0}
+.poster .sub{font-size:14px;margin:10px 0 0;color:#41594a;letter-spacing:.02em}
+.poster .lead{font-size:13px;line-height:1.7;margin:16px 0 0;color:#55585c}
+.poster .meta{margin-top:auto;width:100%;border-top:1.5px solid #303234;padding-top:10px;display:flex;justify-content:space-between;font-size:11.5px;color:#303234}
+.poster .stamp{position:absolute;top:5%;right:6%;background:#a8343c;color:#f4f0e8;font-size:11px;padding:4px 10px;border-radius:99px}
+.tag{display:block;margin-top:10px;font-size:12.5px;color:#6b6e72;font-family:"Pretendard",sans-serif}
+</style>
+</head>
+<body>
+<h1>서체 시안 · 로고 중심 포스터</h1>
+<p class="s">포스터는 사진 없이 글자+픽토그램 로고(두 채, 돌담)만 두는 방향으로 만들었습니다. 같은 포스터에 제목용·본문용 서체 조합만 바꿨습니다. 모두 무료 상업용 서체(OFL)입니다. 알파벳으로 골라 주세요. 날짜·장소는 임시입니다.</p>
+<div class="grid" id="grid"></div>
+<script>
+const opts = [
+  ['★', '함렛 + 고운돋움 (직접 고른 조합)', '각진 로고와 어울리는 또렷한 함렛 제목에, 부드러운 고운돋움 본문을 더한 조합입니다.', 'Hahmlet', 700, 'Gowun Dodum'],
+  ['A', '고운바탕 + 고운돋움', '부드러운 옛 활자 느낌. "포근한, 시간이 쌓인"에 가장 가깝습니다.', 'Gowun Batang', 700, 'Gowun Dodum'],
+  ['B', '나눔명조 + 나눔고딕', '익숙하고 단정한 명조. 무난하지만 개성은 약합니다.', 'Nanum Myeongjo', 800, 'Nanum Gothic'],
+  ['C', '본명조(Noto Serif) + 본고딕(Noto Sans)', '가장 정갈하고 반듯합니다. "정갈한, 차분한"에 가깝습니다.', 'Noto Serif KR', 700, 'Noto Sans KR'],
+  ['D', '함렛 + 프리텐다드', '획 끝이 또렷한 현대적 명조. 각진 로고와 잘 어울립니다.', 'Hahmlet', 700, 'Pretendard'],
+  ['E', 'Gothic A1 + 프리텐다드', '지금 발표자료 서체. 깔끔하지만 옛스러움은 적습니다.', 'Gothic A1', 800, 'Pretendard'],
+  ['F', '송명 + 고운돋움', '옛 활판 인쇄 같은 붓 맛. "기억에 남는" 인상이 가장 강합니다.', 'Song Myung', 400, 'Gowun Dodum']
+];
+document.getElementById('grid').innerHTML = opts.map(([k, name, desc, title, w, body]) => `
+  <div class="opt"><h2><b>${k}</b>${name}</h2><p>${desc}</p>
+    <div class="poster" style="font-family:'${body}',sans-serif">
+      <span class="stamp" style="font-family:'${body}',sans-serif">입장 무료</span>
+      <img class="logo" src="nulgup-logo-full.svg" alt="눌굽">
+      <p class="t" style="font-family:'${title}',serif;font-weight:${w}">제주가 쌓이는 집</p>
+      <p class="sub">제주 구옥 복합 문화 팝업</p>
+      <p class="lead">구옥 한 채를 걸으며 집의 구조를 겪고,<br>정낭에 약속 하나 걸고 돌아가세요.</p>
+      <div class="meta"><span>2027. 3. 00 – 3. 00</span><span>제주 ○○리 구옥</span></div>
+    </div>
+    <span class="tag">제목: ${title} · 본문: ${body}</span>
+  </div>`).join('');
+</script>
+</body>
+</html>

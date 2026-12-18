@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 15번 이미지 시안</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f0e8;color:#303234;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:32px 28px 60px}
+h1{font-size:26px;margin:0 0 6px}
+.s{margin:0 0 24px;color:#6b6e72;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:22px}
+.c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px #0001}
+.c svg{display:block;width:100%;height:auto}
+.c .im{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.cap{padding:14px 18px 18px}
+.cap b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#41594a;color:#fff;font-size:17px;margin-right:8px;vertical-align:middle}
+.cap h2{display:inline;font-size:19px;vertical-align:middle}
+.cap p{margin:8px 0 0;font-size:14px;color:#6b6e72;line-height:1.5}
+.cap em{font-style:normal;color:#a8343c;font-weight:700}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0e8"/><stop offset="1" stop-color="#f8f0e0"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d9a8"/><stop offset="1" stop-color="#fbeedb"/></linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8" stop-opacity=".95"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vign" cx=".5" cy=".48" r=".78"><stop offset=".62" stop-color="#2a1e10" stop-opacity="0"/><stop offset="1" stop-color="#2a1e10" stop-opacity=".34"/></radialGradient>
+    <linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2d9c8"/><stop offset="1" stop-color="#cbbfa8"/></linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b8573"/><stop offset="1" stop-color="#41594a"/></linearGradient>
+    <linearGradient id="org" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55585b"/><stop offset="1" stop-color="#303234"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f2f1"/><stop offset="1" stop-color="#93b5b6"/></linearGradient>
+    <linearGradient id="dglass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d7f84"/><stop offset="1" stop-color="#3b474b"/></linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde8b8"/><stop offset="1" stop-color="#e0a752"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6a86e"/><stop offset="1" stop-color="#a5743f"/></linearGradient>
+    <linearGradient id="cem" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3eee5"/><stop offset="1" stop-color="#dcd3c4"/></linearGradient>
+    <linearGradient id="dcem" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8cfbf"/><stop offset="1" stop-color="#b9ad98"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc2aa"/><stop offset="1" stop-color="#a99a7e"/></linearGradient>
+    <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d786f"/><stop offset="1" stop-color="#9c968b"/></linearGradient>
+    <linearGradient id="tang" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb05a"/><stop offset="1" stop-color="#e5731c"/></linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b867" stop-opacity=".9"/><stop offset="1" stop-color="#d9771f" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="bokeh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c98e"/><stop offset="1" stop-color="#d9e4c0"/></linearGradient>
+  </defs>
+</svg>
+<h1>15번 「가져가는 것」에 넣을 이미지 시안</h1>
+<p class="s">마음에 드는 시안의 알파벳을 알려 주세요. 두 장을 섞어 고르셔도 됩니다. 지붕과 소품 색은 발표자료 팔레트(돌담과 동백)로 맞췄습니다.</p>
+<div class="grid" id="grid"></div>
+<script>
+{
+  let sd = 20261216;
+  const rnd = () => (sd = sd * 16807 % 2147483647) / 2147483647;
+  const R = (a, b) => a + rnd() * (b - a);
+  const P = n => n.toFixed(0);
+  const F = 'Malgun Gothic, Apple SD Gothic Neo, sans-serif';
+  const W = 1200, H = 900;
+
+  const photo = () => `<rect width="${W}" height="${H}" fill="#ffcf8a" opacity=".06"/><rect width="${W}" height="${H}" fill="url(#vign)"/>`;
+  const sky = (g = 'sky') => `<rect width="${W}" height="${H}" fill="url(#${g})"/>`;
+  const sun = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#sun)"/>`;
+  const rays = (x, y, n, a0 = .35, a1 = 1.1, op = .16) => {
+    let o = '';
+    for (let i = 0; i < n; i++) {
+      const a = R(a0, a1), w = R(.02, .06), L = 1700;
+      o += `<polygon points="${x},${y} ${P(x + L * Math.cos(a - w))},${P(y + L * Math.sin(a - w))} ${P(x + L * Math.cos(a + w))},${P(y + L * Math.sin(a + w))}" fill="#fff8e0" opacity="${R(op * .5, op).toFixed(2)}"/>`;
+    }
+    return o;
+  };
+  const canopy = (cx, cy, r, n = 18, cols = ['#3f6636', '#5d8a4c', '#8db46a']) => {
+    let o = '';
+    const lay = (c, k, sx, sy, s0, s1, ox, oy) => {
+      for (let i = 0; i < k; i++) o += `<circle cx="${P(cx + ox + R(-r * sx, r * sx))}" cy="${P(cy + oy + R(-r * sy, r * sy))}" r="${P(R(r * s0, r * s1))}" fill="${c}"/>`;
+    };
+    lay(cols[0], n, .85, .5, .28, .48, 0, 0);
+    lay(cols[1], Math.round(n * .7), .7, .4, .22, .4, -r * .08, -r * .1);
+    lay(cols[2], Math.round(n * .45), .5, .3, .1, .22, -r * .2, -r * .22);
+    return o;
+  };
+  const trunk = (x1, y1, cx, cy, x2, y2, w, c = '#6b5440') =>
+    `<path d="M${x1} ${y1} Q${cx} ${cy} ${x2} ${y2}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round"/><path d="M${x1 - w * .25} ${y1} Q${cx - w * .25} ${cy} ${x2 - w * .2} ${y2}" stroke="#8d745a" stroke-width="${w * .25}" fill="none" stroke-linecap="round" opacity=".6"/>`;
+  const stones = (x, y, w, h, n, s0, s1) => {
+    let o = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#3a3c40"/>`;
+    const cs = ['#55585d', '#4a4d52', '#63666a', '#5b5e62', '#6d6a66'];
+    for (let i = 0; i < n; i++) {
+      const cx = R(x, x + w), cy = R(y, y + h), rx = R(s0, s1), ry = rx * R(.55, .8);
+      o += `<ellipse cx="${P(cx)}" cy="${P(cy)}" rx="${P(rx)}" ry="${P(ry)}" fill="${cs[Math.floor(R(0, cs.length))]}"/>`;
+      o += `<ellipse cx="${P(cx - rx * .25)}" cy="${P(cy - ry * .35)}" rx="${P(rx * .5)}" ry="${P(ry * .3)}" fill="#9a9ca0" opacity=".28"/>`;
+      if (rnd() < .5) o += `<circle cx="${P(cx + R(-rx * .4, rx * .4))}" cy="${P(cy + R(-ry * .3, ry * .3))}" r="${P(R(1.5, rx * .12 + 2))}" fill="#2c2e31"/>`;
+    }
+    return o;
+  };
+  let cid = 0;
+  const clipWall = (pts, n, s0, s1) => {
+    const id = 'c' + (++cid), xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    const x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+    const pp = pts.map(p => p.join(',')).join(' ');
+    return `<clipPath id="${id}"><polygon points="${pp}"/></clipPath><g clip-path="url(#${id})">${stones(x, y, w, h, n, s0, s1)}</g><polyline points="${pts[0].join(',')} ${pts[1].join(',')}" stroke="#a7a9ad" stroke-width="3" opacity=".35" fill="none"/>`;
+  };
+  const dapple = (x, y, w, h, n, c = '#fff4d6', op = .38, s = 1) => {
+    let o = '';
+    for (let i = 0; i < n; i++) o += `<ellipse cx="${P(R(x, x + w))}" cy="${P(R(y, y + h))}" rx="${P(R(8, 30) * s)}" ry="${P(R(4, 12) * s)}" fill="${c}" opacity="${R(op * .5, op).toFixed(2)}"/>`;
+    return o;
+  };
+  const leafShade = (x, y, w, h, n) => dapple(x, y, w, h, n, '#2c3a22', .16, 1.6);
+  const clouds = (x, y, s) => `<g fill="#ffffff" opacity=".85"><ellipse cx="${x}" cy="${y}" rx="${90 * s}" ry="${34 * s}"/><ellipse cx="${x + 60 * s}" cy="${y - 22 * s}" rx="${60 * s}" ry="${36 * s}"/><ellipse cx="${x - 55 * s}" cy="${y - 12 * s}" rx="${50 * s}" ry="${28 * s}"/></g>`;
+  const t = (x, y, s, size, fill = '#3b2a1a', anchor = 'middle', rot = 0, w = 700) =>
+    `<text x="${x}" y="${y}" font-family="${F}" font-size="${size}" font-weight="${w}" fill="${fill}" text-anchor="${anchor}"${rot ? ` transform="rotate(${rot} ${x} ${y})"` : ''}>${s}</text>`;
+  const sign = (x, y, w, h, s, size, rot = 0) =>
+    `<g${rot ? ` transform="rotate(${rot} ${x + w / 2} ${y + h / 2})"` : ''}><rect x="${x + 5}" y="${y + 7}" width="${w}" height="${h}" rx="4" fill="#000" opacity=".18"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="url(#wood)"/><rect x="${x}" y="${y}" width="${w}" height="${h * .18}" rx="4" fill="#fff" opacity=".12"/>${t(x + w / 2, y + h * .68, s, size)}</g>`;
+  const corr = (x, y, w, h, gap, c, op = .5) => {
+    let o = '';
+    for (let xx = x + gap / 2; xx < x + w; xx += gap) o += `<line x1="${P(xx)}" y1="${y}" x2="${P(xx)}" y2="${y + h}" stroke="${c}" stroke-width="2" opacity="${op}"/>`;
+    return o;
+  };
+  const roof = (x, y, w, h, g, line, inset = 30) => {
+    let o = `<polygon points="${x - 20},${y + h} ${x + w + 20},${y + h} ${x + w - inset},${y} ${x + inset},${y}" fill="url(#${g})"/>`;
+    const n = Math.round(w / 26);
+    for (let i = 0; i <= n; i++) {
+      const f = i / n, xt = x + inset + (w - inset * 2) * f, xb = x - 20 + (w + 40) * f;
+      o += `<line x1="${P(xt)}" y1="${y}" x2="${P(xb)}" y2="${y + h}" stroke="${line}" stroke-width="2.5" opacity=".7"/>`;
+    }
+    return o + `<rect x="${x - 22}" y="${y + h - 4}" width="${w + 44}" height="8" fill="#000" opacity=".12"/>`;
+  };
+  const stains = (x, y, w, h, n) => {
+    let o = '';
+    for (let i = 0; i < n; i++) o += `<ellipse cx="${P(R(x, x + w))}" cy="${P(R(y + h * .3, y + h))}" rx="${P(R(20, 70))}" ry="${P(R(10, 40))}" fill="#8a7d66" opacity="${R(.04, .12).toFixed(2)}"/>`;
+    return o;
+  };
+  const win = (x, y, w, h, g = 'glass', cols = 2, rows = 1, frame = '#e9e4da') => {
+    let o = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${g})"/>`;
+    o += `<polygon points="${x + w * .15},${y} ${x + w * .35},${y} ${x + w * .1},${y + h} ${x - w * .1 > x ? x : x},${y + h}" fill="#fff" opacity=".18"/>`;
+    for (let i = 1; i < cols; i++) o += `<rect x="${P(x + w * i / cols - 3)}" y="${y}" width="6" height="${h}" fill="${frame}"/>`;
+    for (let i = 1; i < rows; i++) o += `<rect x="${x}" y="${P(y + h * i / rows - 3)}" width="${w}" height="6" fill="${frame}"/>`;
+    return o + `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${frame}" stroke-width="7"/>`;
+  };
+  const person = (x, y, s, top = '#3d5a6b', bot = '#2b2d31', hair = '#2a2522') =>
+    `<ellipse cx="${x + 14 * s}" cy="${y}" rx="${30 * s}" ry="${6 * s}" fill="#000" opacity=".18"/><rect x="${x - 11 * s}" y="${y - 62 * s}" width="${9 * s}" height="${62 * s}" rx="${3 * s}" fill="${bot}"/><rect x="${x + 2 * s}" y="${y - 62 * s}" width="${9 * s}" height="${62 * s}" rx="${3 * s}" fill="${bot}"/><rect x="${x - 19 * s}" y="${y - 124 * s}" width="${38 * s}" height="${68 * s}" rx="${14 * s}" fill="${top}"/><rect x="${x - 19 * s}" y="${y - 124 * s}" width="${12 * s}" height="${60 * s}" rx="${6 * s}" fill="#fff" opacity=".15"/><circle cx="${x}" cy="${y - 138 * s}" r="${15 * s}" fill="${hair}"/>`;
+  const posts = (x, y, w, h) => {
+    let o = `<rect x="${x + 8}" y="${y + 10}" width="${w}" height="${h}" rx="${w * .2}" fill="#000" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w * .2}" fill="#56595e"/><rect x="${x}" y="${y}" width="${w * .3}" height="${h}" rx="${w * .15}" fill="#8b8e92" opacity=".45"/>`;
+    for (let i = 0; i < 26; i++) o += `<circle cx="${P(R(x + 4, x + w - 4))}" cy="${P(R(y + 4, y + h - 4))}" r="${P(R(1.5, w * .06 + 1))}" fill="#33353a"/>`;
+    for (let i = 0; i < 3; i++) o += `<ellipse cx="${x + w / 2}" cy="${P(y + h * (.18 + i * .2))}" rx="${w * .22}" ry="${w * .16}" fill="#1f2023"/>`;
+    return o;
+  };
+  const bar = (x1, y1, x2, y2, w) =>
+    `<line x1="${x1 + 4}" y1="${y1 + 8}" x2="${x2 + 4}" y2="${y2 + 8}" stroke="#000" stroke-width="${w}" opacity=".18" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#a5743f" stroke-width="${w}" stroke-linecap="round"/><line x1="${x1}" y1="${y1 - w * .25}" x2="${x2}" y2="${y2 - w * .25}" stroke="#d9b07a" stroke-width="${w * .3}" stroke-linecap="round"/>`;
+  const fruits = (cx, cy, r, n) => {
+    let o = '';
+    for (let i = 0; i < n; i++) {
+      const x = cx + R(-r, r), y = cy + R(-r * .6, r * .6), s = R(9, 14);
+      o += `<circle cx="${P(x)}" cy="${P(y)}" r="${P(s)}" fill="url(#tang)"/><circle cx="${P(x - s * .35)}" cy="${P(y - s * .35)}" r="${P(s * .3)}" fill="#fff1c9" opacity=".7"/>`;
+    }
+    return o;
+  };
+  const tangerine = (x, y, r) =>
+    `<ellipse cx="${x + r * .5}" cy="${y + r * .9}" rx="${r * 1.1}" ry="${r * .25}" fill="#000" opacity=".2"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#tang)"/><circle cx="${x - r * .35}" cy="${y - r * .35}" r="${r * .32}" fill="#fff1c9" opacity=".65"/><path d="M${x} ${y - r} q${r * .5} ${-r * .5} ${r * 1.1} ${-r * .2} q${-r * .5} ${r * .4} ${-r * 1.1} ${r * .2}" fill="#4f7a42"/>`;
+  const woodTable = (y) => {
+    let o = `<rect x="0" y="${y}" width="${W}" height="${H - y}" fill="url(#wood)"/>`;
+    for (let i = 0; i < 26; i++) {
+      const yy = R(y, H);
+      o += `<path d="M0 ${P(yy)} Q${P(R(300, 900))} ${P(yy + R(-14, 14))} ${W} ${P(yy + R(-8, 8))}" stroke="#8d6136" stroke-width="${R(1, 3).toFixed(1)}" fill="none" opacity=".35"/>`;
+    }
+    return o;
+  };
+  const bokehBg = () => {
+    let o = `<rect width="${W}" height="${H}" fill="url(#bokeh)"/>`;
+    for (let i = 0; i < 30; i++) o += `<circle cx="${P(R(0, W))}" cy="${P(R(0, H * .7))}" r="${P(R(40, 140))}" fill="${['#6f9a5c', '#8db46a', '#4f7a42'][i % 3]}" opacity="${R(.25, .5).toFixed(2)}"/>`;
+    for (let i = 0; i < 18; i++) o += `<circle cx="${P(R(0, W))}" cy="${P(R(0, H * .6))}" r="${P(R(14, 46))}" fill="#fff6d8" opacity="${R(.25, .55).toFixed(2)}"/>`;
+    return o;
+  };
+  const truss = () => {
+    let o = `<rect x="0" y="0" width="${W}" height="250" fill="url(#ceil)"/>${corr(0, 0, W, 250, 22, '#5d5850', .5)}`;
+    o += `<rect x="0" y="236" width="${W}" height="22" fill="#8d6136"/>`;
+    o += `<line x1="120" y1="246" x2="600" y2="30" stroke="#9b6c3c" stroke-width="18"/><line x1="1080" y1="246" x2="600" y2="30" stroke="#9b6c3c" stroke-width="18"/><line x1="600" y1="30" x2="600" y2="246" stroke="#9b6c3c" stroke-width="14"/><line x1="360" y1="140" x2="600" y2="246" stroke="#9b6c3c" stroke-width="10"/><line x1="840" y1="140" x2="600" y2="246" stroke="#9b6c3c" stroke-width="10"/>`;
+    return o;
+  };
+  const bulb = (x, y, len) =>
+    `<line x1="${x}" y1="0" x2="${x}" y2="${y - 18}" stroke="#2b2d31" stroke-width="2"/><circle cx="${x}" cy="${y}" r="60" fill="url(#sun)" opacity=".8"/><circle cx="${x}" cy="${y}" r="14" fill="#ffe7a8"/><rect x="${x - 6}" y="${y - 24}" width="12" height="10" fill="#2b2d31"/>`;
+  const qr = (x, y, s) => {
+    let o = `<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="#fff"/>`;
+    const c = s / 11;
+    for (let i = 0; i < 9; i++) for (let j = 0; j < 9; j++) {
+      const corner = (i < 3 && j < 3) || (i > 5 && j < 3) || (i < 3 && j > 5);
+      if (corner ? !(i % 6 === 1 && j % 6 === 1) : rnd() < .5) o += `<rect x="${P(x + c + i * c)}" y="${P(y + c + j * c)}" width="${P(c + .5)}" height="${P(c + .5)}" fill="#2b2d31"/>`;
+    }
+    return o;
+  };
+  const chair = (x, y, c, leg) =>
+    `<ellipse cx="${x + 30}" cy="${y + 92}" rx="40" ry="8" fill="#000" opacity=".18"/><line x1="${x + 8}" y1="${y + 20}" x2="${x + 4}" y2="${y + 90}" stroke="${leg}" stroke-width="5"/><line x1="${x + 54}" y1="${y + 20}" x2="${x + 58}" y2="${y + 90}" stroke="${leg}" stroke-width="5"/><rect x="${x}" y="${y}" width="62" height="22" rx="9" fill="${c}"/><rect x="${x + 4}" y="${y - 50}" width="54" height="48" rx="12" fill="${c}"/><rect x="${x + 8}" y="${y - 46}" width="16" height="40" rx="6" fill="#fff" opacity=".22"/>`;
+  const crate = (x, y, w, h) =>
+    `<rect x="${x + 6}" y="${y + 8}" width="${w}" height="${h}" fill="#000" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#d43a2f"/><rect x="${x}" y="${y}" width="${w * .22}" height="${h}" fill="#ef6a55" opacity=".6"/>${[.3, .55, .8].map(f => `<rect x="${P(x + w * .12)}" y="${P(y + h * f - 3)}" width="${P(w * .76)}" height="6" rx="3" fill="#8f2219"/>`).join('')}`;
+  const bench = (x, y, w) =>
+    `<ellipse cx="${x + w / 2 + 20}" cy="${y + 74}" rx="${w / 2 + 10}" ry="12" fill="#000" opacity=".18"/><rect x="${x + 10}" y="${y + 16}" width="12" height="58" fill="#8d6136"/><rect x="${x + w - 22}" y="${y + 16}" width="12" height="58" fill="#8d6136"/><rect x="${x}" y="${y}" width="${w}" height="20" rx="4" fill="url(#wood)"/><rect x="${x + 8}" y="${y - 70}" width="${w - 16}" height="26" rx="5" fill="url(#wood)"/><rect x="${x + 20}" y="${y - 46}" width="10" height="48" fill="#8d6136"/><rect x="${x + w - 30}" y="${y - 46}" width="10" height="48" fill="#8d6136"/>`;
+  const svg = body => `<svg class="sc" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${body}${photo()}</svg>`;
+
+  const scenes = [
+    ['올레 입구', '나무 그늘이 드리운 돌담 골목. 골목 끝에 함석지붕이 살짝 보이는 입구에서 관람이 시작됩니다.', () =>
+      sky() + sun(220, 80, 620) +
+      `<rect x="520" y="385" width="170" height="85" fill="url(#cem)"/>` + roof(520, 345, 170, 42, 'tin', '#364b3e', 14) + `<rect x="588" y="405" width="34" height="65" fill="url(#glass)"/>` +
+      canopy(470, 330, 100, 12) + canopy(760, 320, 120, 14) +
+      `<polygon points="0,900 1200,900 760,470 450,470" fill="#cdb995"/><polygon points="300,900 920,900 670,470 545,470" fill="url(#gnd)"/>` +
+      clipWall([[0, 400], [505, 448], [505, 482], [330, 900], [0, 900]], 420, 8, 34) +
+      clipWall([[1200, 380], [715, 445], [715, 480], [900, 900], [1200, 900]], 420, 8, 34) +
+      leafShade(320, 560, 560, 320, 22) + dapple(340, 560, 520, 330, 40) +
+      trunk(120, 900, 160, 520, 250, 120, 46) + trunk(1100, 900, 1040, 520, 960, 130, 50) +
+      canopy(220, 90, 320, 30) + canopy(990, 80, 320, 30) + canopy(600, -60, 220, 14) +
+      rays(260, 0, 6) + sign(395, 470, 96, 42, '눌굽', 24, -2) + person(610, 600, .8, '#c9744a', '#3b4652')],
+    ['정낭, 들어가는 문', '정주석 사이 막대를 내려 둔 정낭. 제주에서 "집에 사람이 있다"는 뜻으로, 방문객을 집 안으로 맞습니다.', () =>
+      sky() + sun(180, 70, 560) + clouds(900, 120, 1) +
+      canopy(200, 330, 200, 18) + canopy(1050, 280, 230, 20) + trunk(1040, 560, 1050, 420, 1000, 300, 30) +
+      `<rect x="0" y="520" width="${W}" height="380" fill="url(#gnd)"/>` +
+      `<rect x="380" y="390" width="460" height="140" fill="url(#cem)"/>` + roof(380, 320, 460, 72, 'org', '#222326') + win(420, 415, 230, 90, 'warm', 3) + `<rect x="700" y="420" width="70" height="110" fill="url(#wood)"/>` +
+      `<polygon points="470,900 730,900 690,560 510,560" fill="#efe7d8"/>` + dapple(480, 600, 240, 280, 18) +
+      stones(0, 470, 470, 430, 260, 14, 40) + stones(730, 470, 470, 430, 260, 14, 40) +
+      posts(430, 400, 52, 330) + posts(718, 400, 52, 330) +
+      bar(400, 880, 455, 560, 18) + bar(372, 890, 440, 600, 18) + bar(344, 895, 425, 640, 18) +
+      sign(860, 520, 130, 50, '눌굽', 28, 2) + leafShade(0, 470, 1200, 200, 20) + rays(200, 0, 5)],
+    ['웰컴티', '돌담 위에 놓인 귤차 한 잔과 제주 귤. 올레에서 받는 첫 번째 환영입니다.', () =>
+      bokehBg() +
+      clipWall([[0, 600], [1200, 540], [1200, 900], [0, 900]], 300, 20, 60) +
+      `<polygon points="0,600 1200,540 1200,610 0,680" fill="#6d7074" opacity=".7"/>` +
+      `<ellipse cx="640" cy="640" rx="150" ry="20" fill="#000" opacity=".3"/>` +
+      `<path d="M515 370 L685 370 L668 630 L532 630 Z" fill="url(#tea)"/><path d="M515 370 L685 370 L683 400 L517 400 Z" fill="#fcd9a0" opacity=".7"/><path d="M515 370 L685 370 L668 630 L532 630 Z" fill="none" stroke="#fff" stroke-width="5" opacity=".6"/><path d="M540 395 L552 610" stroke="#fff" stroke-width="12" opacity=".35" stroke-linecap="round"/>` +
+      `<circle cx="600" cy="385" r="30" fill="#ffd27a" opacity=".6"/><path d="M590 360 q20 -30 50 -10 q-25 5 -50 10" fill="#4f7a42"/>` +
+      tangerine(800, 600, 46) + tangerine(900, 625, 40) + tangerine(380, 620, 38) + dapple(0, 560, 1200, 340, 30, '#fff4d6', .3)],
+    ['번호 코스 팸플릿', '입장할 때 받는 팸플릿. 1부터 7까지 번호를 따라 이야기 순서대로 집을 걷습니다.', () =>
+      woodTable(0) + leafShade(0, 0, 1200, 900, 24) +
+      `<g transform="rotate(-6 600 450)"><rect x="318" y="168" width="580" height="600" fill="#000" opacity=".22"/><rect x="300" y="150" width="580" height="600" fill="#fbf6ea"/><line x1="590" y1="150" x2="590" y2="750" stroke="#e0d6c2" stroke-width="3"/>` +
+      t(445, 220, '눌굽', 40, '#b85712') + t(445, 258, '제주가 쌓이는 집', 18, '#5d5f63', 'middle', 0, 400) +
+      `<rect x="330" y="300" width="230" height="400" rx="10" fill="#efe7d6"/><rect x="350" y="360" width="80" height="50" fill="#93c8c0"/><rect x="460" y="350" width="85" height="60" fill="#f7a25a"/><circle cx="450" cy="500" r="40" fill="#cfe0c2"/><path d="M445 690 L445 600 Q445 560 400 540 L390 420 M445 600 Q480 560 500 430 M500 430 L520 600 L470 660" stroke="#a8343c" stroke-width="4" fill="none" stroke-dasharray="10 8"/>` +
+      [[445, 680], [445, 630], [395, 420], [500, 430], [450, 510], [520, 600], [470, 660]].map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="#2b2d31"/>${t(p[0], p[1] + 6, i + 1, 16, '#fff')}`).join('') +
+      ['1 올레', '2 정낭', '3 안거리·밖거리', '4 정지', '5 눌굽', '6 고팡', '7 정낭'].map((s, i) => t(620, 330 + i * 52, s, 22, '#2b2d31', 'start', 0, 500)).join('') + `</g>` +
+      `<ellipse cx="1010" cy="760" rx="110" ry="30" fill="#000" opacity=".25"/><ellipse cx="1000" cy="740" rx="100" ry="34" fill="#f3eee5"/><ellipse cx="1000" cy="736" rx="70" ry="22" fill="#e08a35"/>` + dapple(0, 0, 1200, 900, 26)],
+    ['눌굽 마당 전경', '청록 함석지붕 밖거리와 주황 지붕 안거리가 큰 나무를 사이에 두고 마주 봅니다. 그 한가운데가 눌굽입니다.', () =>
+      sky() + sun(160, 60, 600) + clouds(300, 110, .9) + clouds(980, 80, 1.1) +
+      canopy(150, 330, 160, 14) + canopy(1050, 320, 180, 16) +
+      stones(0, 420, W, 70, 160, 10, 24) +
+      `<rect x="0" y="480" width="${W}" height="420" fill="url(#gnd)"/>` +
+      `<rect x="60" y="360" width="380" height="175" fill="url(#cem)"/>` + stains(60, 360, 380, 175, 6) + roof(60, 290, 380, 74, 'tin', '#364b3e') + win(180, 410, 64, 125, 'glass') + win(300, 400, 100, 56, 'dglass', 2) + sign(255, 470, 70, 30, '밖거리', 15) +
+      `<rect x="740" y="340" width="420" height="195" fill="url(#cem)"/>` + stains(740, 340, 420, 195, 6) + roof(740, 262, 420, 82, 'org', '#222326') + win(770, 380, 250, 115, 'warm', 3) + `<rect x="1065" y="410" width="62" height="125" fill="url(#wood)"/>` + sign(1040, 360, 86, 32, '안거리', 16) +
+      canopy(1130, 560, 70, 10) + fruits(1130, 560, 55, 9) +
+      `<ellipse cx="650" cy="660" rx="300" ry="62" fill="#3a3a2a" opacity=".18"/>` + leafShade(380, 590, 520, 140, 22) +
+      trunk(600, 640, 575, 470, 590, 300, 34) + canopy(600, 230, 240, 26) +
+      bench(510, 600, 150) + crate(470, 610, 36, 34) + crate(690, 614, 36, 30) + chair(740, 580, '#f2994a', '#4a6fa5') +
+      person(300, 640, .9, '#e5e0d4', '#3b4652') + person(860, 640, .95, '#5b7d6a', '#2b2d31') + person(900, 640, .9, '#c9744a', '#3b4652', '#4a3426') +
+      dapple(0, 560, 1200, 340, 34) + rays(160, 0, 6)],
+    ['눌굽 쉼터', '나무 그늘 아래 벤치와 빨간 상자. QR 코드로 AI 여행 추천을 받아 볼 수 있는 쉼터입니다.', () =>
+      sky() + canopy(600, 200, 420, 30) +
+      stones(0, 330, W, 190, 280, 14, 36) +
+      `<rect x="0" y="500" width="${W}" height="400" fill="url(#gnd)"/>` + leafShade(0, 520, 1200, 380, 34) + dapple(0, 520, 1200, 380, 46) +
+      trunk(1080, 900, 1100, 600, 960, 300, 60) + canopy(900, 60, 360, 26) + canopy(250, 40, 340, 24) +
+      bench(650, 600, 420) + crate(560, 640, 92, 82) +
+      `<ellipse cx="590" cy="636" rx="22" ry="7" fill="#e08a35"/><rect x="574" y="606" width="32" height="30" rx="4" fill="#f6efe0"/>` +
+      chair(250, 600, '#f2994a', '#4a6fa5') + chair(320, 600, '#f2994a', '#4a6fa5') + chair(390, 600, '#f2994a', '#4a6fa5') + chair(470, 610, '#4f84c9', '#4f84c9') +
+      `<rect x="120" y="640" width="12" height="160" fill="#8d6136"/><rect x="60" y="460" width="150" height="190" rx="6" fill="url(#wood)"/><rect x="72" y="472" width="126" height="166" rx="4" fill="#fbf6ea"/>` + qr(95, 488, 80) + t(135, 600, 'AI 여행 추천', 17, '#2b2d31') + t(135, 625, 'QR로 접속', 14, '#5d5f63', 'middle', 0, 400) +
+      rays(500, 0, 5, .6, 1.6, .12)],
+    ['밖거리 외관', '시멘트 벽에 나뭇잎 그림자가 드리운 밖거리. 문 옆 손글씨 사인이 공간의 이름을 알려 줍니다.', () =>
+      sky() + sun(100, 40, 500) +
+      `<rect x="80" y="250" width="1040" height="580" fill="url(#cem)"/>` + stains(80, 250, 1040, 580, 14) + `<rect x="80" y="790" width="1040" height="40" fill="#bdb4a4"/>` +
+      roof(80, 130, 1040, 125, 'tin', '#364b3e', 40) +
+      win(480, 420, 160, 410, 'glass', 1, 1, '#9aa3a6') + `<rect x="610" y="600" width="10" height="40" rx="4" fill="#5d5f63"/>` +
+      win(760, 400, 240, 150, 'dglass', 2, 1, '#e9e4da') + sign(315, 470, 120, 50, '밖거리', 26, -2) +
+      `<path d="M190 830 L210 730 L270 730 L290 830 Z" fill="#e9e4da"/><path d="M200 735 q-40 -80 10 -120 q10 60 30 110 q10 -80 60 -100 q-10 70 -40 110z" fill="#5d8a4c"/>` +
+      leafShade(80, 250, 700, 520, 30) + dapple(80, 300, 800, 500, 26) +
+      `<rect x="0" y="830" width="${W}" height="70" fill="url(#gnd)"/>` + canopy(80, 90, 230, 20) + rays(40, 0, 5)],
+    ['밖거리 공방', '서까래가 드러난 천장 아래 긴 작업대. 창으로 들어온 햇살 속에서 정낭 키링과 방향제 공방 체험이 열립니다.', () =>
+      `<rect width="${W}" height="${H}" fill="url(#cem)"/>` + stains(0, 250, 1200, 420, 10) +
+      `<rect x="330" y="290" width="540" height="300" fill="#bcd6b0"/>` + `<g opacity=".9">${canopy(500, 380, 160, 16)}${canopy(760, 360, 150, 14)}</g>` + win(330, 290, 540, 300, 'glass', 3, 1, '#d9d2c4') +
+      truss() +
+      `<rect x="0" y="660" width="${W}" height="240" fill="url(#floor)"/>` +
+      `<polygon points="330,590 870,590 1020,900 260,900" fill="#fff1cf" opacity=".28"/>` +
+      `<polygon points="150,640 1050,640 1120,720 80,720" fill="url(#wood)"/><rect x="80" y="720" width="1040" height="16" fill="#8d6136"/><rect x="120" y="736" width="20" height="150" fill="#8d6136"/><rect x="1060" y="736" width="20" height="150" fill="#8d6136"/>` +
+      [260, 420, 600, 780, 940].map((x, i) => `<rect x="${x}" y="652" width="70" height="44" rx="4" fill="#f6efe0" opacity=".9"/><rect x="${x + 10}" y="660" width="12" height="30" rx="3" fill="#56595e"/><rect x="${x + 48}" y="660" width="12" height="30" rx="3" fill="#56595e"/><rect x="${x + 6}" y="668" width="58" height="7" rx="3" fill="${i % 2 ? '#a8343c' : '#c9a26a'}"/>`).join('') +
+      `<rect x="200" y="760" width="70" height="120" rx="6" fill="#c9a26a"/><rect x="900" y="760" width="70" height="120" rx="6" fill="#c9a26a"/>` +
+      bulb(300, 300) + bulb(900, 300)],
+    ['정낭 키링', '두 기둥에 막대 하나를 끼운 정낭 키링. "곧 돌아온다"는 약속을 손에 쥐고 돌아갑니다.', () =>
+      woodTable(0) + dapple(0, 0, 1200, 900, 20) +
+      `<rect x="490" y="290" width="70" height="300" rx="18" fill="#000" opacity=".25" transform="translate(16 18)"/><rect x="720" y="290" width="70" height="300" rx="18" fill="#000" opacity=".25" transform="translate(16 18)"/>` +
+      posts(490, 290, 70, 300) + posts(720, 290, 70, 300) +
+      bar(470, 352, 810, 352, 26) +
+      `<circle cx="525" cy="240" r="44" fill="none" stroke="#c9ccd0" stroke-width="10"/><circle cx="520" cy="236" r="44" fill="none" stroke="#f2f4f6" stroke-width="4" opacity=".7"/><line x1="525" y1="284" x2="525" y2="292" stroke="#c9ccd0" stroke-width="8"/>` +
+      `<g transform="rotate(8 980 600)"><rect x="900" y="520" width="170" height="70" rx="6" fill="#fbf6ea"/><circle cx="918" cy="555" r="7" fill="#c9a26a"/>${t(995, 565, '곧 돌아올게요', 20, '#5d5f63', 'middle', 0, 500)}</g>` +
+      bar(180, 700, 400, 760, 22) + bar(200, 760, 420, 800, 22) + `<rect x="120" y="560" width="50" height="200" rx="14" fill="#56595e" transform="rotate(-20 145 660)"/>`],
+    ['돌담 현무암 방향제', '구멍 숭숭한 현무암 조각을 돌담처럼 쌓아 만드는 방향제. 1만 원 유료 체험입니다.', () =>
+      `<rect width="${W}" height="${H}" fill="url(#cem)"/>` + win(700, 60, 420, 260, 'glass', 2) + woodTable(420) + dapple(0, 420, 1200, 480, 20) +
+      (() => { let o = ''; for (let i = 0; i < 60; i++) { const x = R(90, 400), y = R(600, 820), r = R(10, 24); o += `<ellipse cx="${P(x + 4)}" cy="${P(y + 6)}" rx="${P(r)}" ry="${P(r * .7)}" fill="#000" opacity=".2"/><ellipse cx="${P(x)}" cy="${P(y)}" rx="${P(r)}" ry="${P(r * .7)}" fill="${['#4a4d52', '#5b5e62', '#3f4145'][i % 3]}"/><circle cx="${P(x - 3)}" cy="${P(y - 2)}" r="2.5" fill="#25272a"/>`; } return o; })() +
+      `<ellipse cx="640" cy="770" rx="160" ry="26" fill="#000" opacity=".25"/><rect x="500" y="720" width="270" height="44" rx="8" fill="#8d6136"/>` +
+      [[635, 690, 110], [640, 620, 90], [632, 556, 72], [638, 500, 52]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * .42}" fill="#4f5257"/><ellipse cx="${x - r * .3}" cy="${y - r * .15}" rx="${r * .45}" ry="${r * .13}" fill="#9a9ca0" opacity=".3"/>${[0, 1, 2, 3].map(() => `<circle cx="${P(x + R(-r * .7, r * .7))}" cy="${P(y + R(-r * .2, r * .2))}" r="${P(R(2, 5))}" fill="#25272a"/>`).join('')}`).join('') +
+      `<rect x="830" y="580" width="64" height="150" rx="10" fill="#b0641c" opacity=".9"/><rect x="842" y="545" width="40" height="40" rx="6" fill="#2b2d31"/><rect x="838" y="600" width="14" height="110" rx="6" fill="#fff" opacity=".25"/>` +
+      `<g transform="rotate(-4 1010 690)"><polygon points="920,650 1100,650 1110,760 910,760" fill="#fbf6ea"/>${t(1010, 692, '돌담 방향제', 22, '#2b2d31')}${t(1010, 730, '10,000원', 24, '#b85712')}</g>`],
+    ['안거리 외관', '주황 지붕 아래 넓은 유리창으로 따뜻한 실내가 비칩니다. 마당에는 귤나무가 서 있습니다.', () =>
+      sky() + sun(180, 50, 600) + clouds(960, 110, 1) + canopy(700, 250, 300, 20) +
+      `<rect x="160" y="330" width="920" height="420" fill="url(#cem)"/>` + stains(160, 330, 920, 420, 10) + `<rect x="160" y="720" width="920" height="30" fill="#bdb4a4"/>` +
+      roof(160, 190, 920, 145, 'org', '#222326', 40) +
+      win(220, 400, 520, 260, 'warm', 3) + `<line x1="230" y1="440" x2="480" y2="410" stroke="#8d6a32" stroke-width="6"/><line x1="480" y1="410" x2="730" y2="440" stroke="#8d6a32" stroke-width="6"/>` +
+      person(330, 660, .8, '#6d5a4a', '#4a3a2e', '#3a2a20') + person(560, 660, .85, '#7a6a52', '#4a3a2e', '#3a2a20') +
+      `<rect x="830" y="430" width="120" height="290" fill="url(#wood)"/><circle cx="930" cy="580" r="6" fill="#f6dfb0"/>` + sign(960, 450, 100, 44, '안거리', 22, 2) +
+      `<rect x="0" y="750" width="${W}" height="150" fill="url(#gnd)"/>` + dapple(0, 760, 1200, 140, 20) +
+      trunk(120, 800, 130, 680, 110, 560, 26) + canopy(110, 520, 170, 18) + fruits(110, 520, 140, 22) + rays(180, 0, 5)],
+    ['안거리 실내', '창살 모양 햇살이 콘크리트 바닥에 내려앉은 오후. 창 너머로 마당과 밖거리가 보입니다.', () =>
+      `<rect width="${W}" height="${H}" fill="url(#dcem)"/>` +
+      `<rect x="150" y="270" width="900" height="380" fill="url(#sky)"/><rect x="150" y="520" width="900" height="130" fill="url(#gnd)"/>${canopy(780, 360, 130, 14)}<rect x="230" y="440" width="260" height="90" fill="url(#cem)"/>${roof(230, 400, 260, 44, 'tin', '#364b3e', 16)}` + win(150, 270, 900, 380, 'glass', 4, 1, '#d9d2c4') +
+      truss() +
+      `<rect x="0" y="650" width="${W}" height="250" fill="url(#floor)"/>` +
+      [0, 1, 2, 3].map(i => `<polygon points="${210 + i * 225},680 ${410 + i * 225},680 ${520 + i * 260},890 ${260 + i * 260},890" fill="#fff1cf" opacity=".42"/>`).join('') +
+      `<polygon points="150,650 1050,650 1150,900 50,900" fill="#fff6d8" opacity=".1"/>` +
+      `<rect x="300" y="640" width="90" height="110" rx="4" fill="url(#wood)"/><rect x="420" y="650" width="90" height="100" rx="4" fill="url(#wood)"/><rect x="760" y="700" width="260" height="40" rx="6" fill="#8d6136"/><rect x="780" y="740" width="16" height="70" fill="#6b4a28"/><rect x="984" y="740" width="16" height="70" fill="#6b4a28"/>` + bulb(600, 300)],
+    ['정지', '제주의 부엌, 정지의 카운터. 과즐, 오메기떡, 귤주스를 맛봅니다.', () =>
+      `<rect width="${W}" height="${H}" fill="url(#cem)"/>` + stains(0, 0, 1200, 500, 8) + win(860, 120, 280, 260, 'glass', 2) +
+      `<rect x="80" y="200" width="620" height="12" fill="#8d6136"/>` + [120, 200, 280, 360].map(x => `<rect x="${x}" y="150" width="50" height="50" rx="8" fill="#efe7d6"/><rect x="${x}" y="150" width="16" height="50" rx="6" fill="#fff" opacity=".4"/>`).join('') +
+      `<g transform="rotate(-3 300 330)"><rect x="200" y="250" width="200" height="150" rx="6" fill="url(#wood)"/>${t(300, 295, '정지', 30)}${t(300, 335, '과즐 · 오메기떡', 18, '#3b2a1a', 'middle', 0, 500)}${t(300, 365, '귤주스', 18, '#3b2a1a', 'middle', 0, 500)}</g>` +
+      `<rect x="40" y="520" width="1120" height="380" fill="#6b6e72"/>` + stones(40, 540, 1120, 360, 160, 16, 40) + `<rect x="20" y="490" width="1160" height="40" rx="4" fill="#d7d0c2"/><rect x="20" y="490" width="1160" height="10" fill="#fff" opacity=".4"/>` +
+      `<ellipse cx="290" cy="490" rx="150" ry="22" fill="#000" opacity=".2"/><rect x="150" y="450" width="280" height="40" rx="10" fill="#f6efe0"/>` + (() => { let o = ''; for (let i = 0; i < 9; i++) { const x = 170 + (i % 5) * 50, y = 405 + Math.floor(i / 5) * 28; o += `<rect x="${x}" y="${y}" width="44" height="30" rx="12" fill="#f3d9a6"/><rect x="${x + 4}" y="${y + 3}" width="20" height="8" rx="4" fill="#fff" opacity=".5"/>${[0, 1, 2].map(k => `<circle cx="${x + 10 + k * 12}" cy="${y + 18}" r="2" fill="#7a5a32"/>`).join('')}`; } return o; })() +
+      `<ellipse cx="600" cy="492" rx="120" ry="20" fill="#000" opacity=".2"/><ellipse cx="600" cy="478" rx="120" ry="24" fill="#f6efe0"/>` + [[550, 455], [600, 445], [650, 455], [575, 430], [625, 430]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="24" fill="#5b5a2e"/><circle cx="${x}" cy="${y - 8}" r="12" fill="#6b2f2a"/><circle cx="${x - 8}" cy="${y - 10}" r="7" fill="#fff" opacity=".2"/>`).join('') +
+      [820, 890, 960, 1030].map(x => `<rect x="${x + 6}" y="380" width="48" height="110" rx="10" fill="#000" opacity=".15"/><rect x="${x}" y="370" width="48" height="120" rx="10" fill="#f6f2ea" opacity=".6"/><rect x="${x + 4}" y="400" width="40" height="86" rx="8" fill="url(#tang)"/><rect x="${x + 12}" y="350" width="24" height="24" rx="4" fill="#4f7a42"/><rect x="${x + 8}" y="405" width="10" height="70" rx="5" fill="#fff" opacity=".35"/>`).join('') +
+      bulb(450, 120) + rays(1000, 140, 4, 2.2, 2.7, .14)],
+    ['고팡', '옛 곳간을 닮은 선반에 제주 농작물로 만든 협업 상품이 놓여 있습니다.', () =>
+      `<rect width="${W}" height="${H}" fill="url(#dcem)"/>` + stains(0, 0, 1200, 700, 12) +
+      `<rect x="900" y="70" width="200" height="140" fill="url(#glass)"/><polygon points="900,210 1100,210 760,900 360,900" fill="#fff4d6" opacity=".22"/>` +
+      sign(120, 70, 190, 70, '고팡', 36, -2) + t(215, 175, '제주 맛집 협업', 18, '#5d5f63', 'middle', 0, 500) +
+      [250, 450, 650].map(y => `<rect x="80" y="${y}" width="760" height="18" fill="url(#wood)"/><rect x="80" y="${y + 18}" width="760" height="6" fill="#000" opacity=".15"/>`).join('') +
+      `<rect x="80" y="250" width="16" height="560" fill="#8d6136"/><rect x="824" y="250" width="16" height="560" fill="#8d6136"/>` +
+      [120, 230, 340, 450, 560, 670].map((x, i) => `<rect x="${x}" y="170" width="80" height="80" rx="10" fill="#f8efe0" opacity=".75"/><rect x="${x + 6}" y="190" width="68" height="56" rx="8" fill="${i % 2 ? '#a8343c' : '#e5a03a'}" opacity=".85"/><rect x="${x + 10}" y="160" width="60" height="16" rx="4" fill="#8d6136"/><rect x="${x + 12}" y="195" width="12" height="46" rx="5" fill="#fff" opacity=".35"/>`).join('') +
+      [120, 300, 480, 660].map((x, i) => `<rect x="${x}" y="360" width="150" height="90" rx="4" fill="${['#efe4cf', '#e2d3b5', '#efe4cf', '#e2d3b5'][i]}"/><rect x="${x + 25}" y="390" width="100" height="30" rx="3" fill="#a8343c"/>${t(x + 75, 412, '제주 귤', 16, '#fff')}`).join('') +
+      [170, 360, 560, 740].map(x => `<ellipse cx="${x}" cy="580" rx="70" ry="90" fill="#7a4a26"/><ellipse cx="${x}" cy="500" rx="46" ry="12" fill="#5a3418"/><ellipse cx="${x - 24}" cy="560" rx="14" ry="50" fill="#fff" opacity=".15"/>`).join('') +
+      `<rect x="0" y="810" width="${W}" height="90" fill="url(#floor)"/>` +
+      `<ellipse cx="1000" cy="830" rx="140" ry="24" fill="#000" opacity=".25"/><path d="M880 700 L1120 700 L1090 830 L910 830 Z" fill="#b48a45"/>` + fruits(1000, 690, 100, 20)],
+    ['손글씨 이름 사인', '벗겨진 시멘트 벽에 걸린 "고팡" 나무 사인. 흔한 개조 카페와 구분되는 구옥의 이야기를 전합니다.', () =>
+      `<rect width="${W}" height="${H}" fill="url(#cem)"/>` + stains(0, 0, 1200, 900, 30) +
+      (() => { let o = ''; for (let i = 0; i < 8; i++) { const x = R(0, 1100), y = R(0, 800); o += `<path d="M${P(x)} ${P(y)} l${P(R(60, 160))} ${P(R(-20, 30))} l${P(R(-20, 40))} ${P(R(40, 110))} l${P(R(-120, -40))} ${P(R(0, 30))}z" fill="#c9bea9" opacity=".5"/>`; } return o; })() +
+      `<path d="M120 120 l60 40 l20 70 l50 30" stroke="#8a7d66" stroke-width="2" fill="none" opacity=".5"/><path d="M980 600 l-40 60 l10 80" stroke="#8a7d66" stroke-width="2" fill="none" opacity=".5"/>` +
+      `<line x1="600" y1="230" x2="450" y2="330" stroke="#6b5440" stroke-width="3"/><line x1="600" y1="230" x2="750" y2="330" stroke="#6b5440" stroke-width="3"/><circle cx="600" cy="228" r="8" fill="#5d5f63"/>` +
+      sign(400, 320, 400, 200, '고팡', 110, -2) +
+      (() => { let o = ''; for (let i = 0; i < 26; i++) { const x = R(820, 1200), y = R(0, 420), r = R(18, 34), a = R(0, 360); o += `<ellipse cx="${P(x)}" cy="${P(y)}" rx="${P(r)}" ry="${P(r * .6)}" transform="rotate(${P(a)} ${P(x)} ${P(y)})" fill="${['#4f7a42', '#6f9a5c', '#3f6636'][i % 3]}"/>`; } return o; })() +
+      leafShade(0, 0, 900, 900, 30) + dapple(100, 200, 900, 600, 24)],
+    ['약속 쓰는 자리', '나가기 전, 엽서 같은 종이 막대에 다음 제주 여행의 약속을 적습니다.', () =>
+      bokehBg() + posts(90, 80, 60, 420) + bar(60, 220, 420, 220, 18) +
+      woodTable(480) + dapple(0, 480, 1200, 420, 22) +
+      [0, 1, 2, 3, 4].map(i => `<rect x="${170 + i * 14}" y="${560 - i * 8}" width="360" height="90" rx="6" fill="${['#f3e6cf', '#fbf6ea', '#f8e1c8', '#e3efe9', '#fbf6ea'][i]}" stroke="#d9cdb6" stroke-width="2"/>`).join('') +
+      `<g transform="rotate(-5 760 660)"><rect x="560" y="600" width="430" height="120" rx="8" fill="#000" opacity=".2" transform="translate(10 12)"/><rect x="560" y="600" width="430" height="120" rx="8" fill="#fffaf0"/><circle cx="590" cy="660" r="10" fill="#d9cdb6"/><path d="M590 650 Q560 590 600 560" stroke="#c9a26a" stroke-width="3" fill="none"/>${t(790, 672, '내년 봄, 다시 올게요', 34, '#3b4652', 'middle', 0, 500)}</g>` +
+      `<g transform="rotate(28 900 790)"><rect x="760" y="780" width="300" height="20" rx="6" fill="#f2c94c"/><polygon points="1060,780 1100,790 1060,800" fill="#f3d9a6"/><polygon points="1086,786 1100,790 1086,794" fill="#2b2d31"/><rect x="760" y="780" width="30" height="20" fill="#e08a8a"/></g>` +
+      `<rect x="1040" y="520" width="90" height="120" rx="10" fill="#e9e4da"/>${[0, 1, 2].map(i => `<line x1="${1060 + i * 22}" y1="530" x2="${1050 + i * 28}" y2="440" stroke="${['#a8343c', '#41594a', '#2b2d31'][i]}" stroke-width="10" stroke-linecap="round"/>`).join('')}`],
+    ['정낭, 나가는 문', '정낭 막대에 하나둘 걸린 종이 약속. 쌓여 가는 약속이 행사의 마지막 장면이 됩니다.', () =>
+      sky('gold') + sun(1000, 120, 520) + canopy(150, 330, 220, 18, ['#3f6636', '#6f8a3c', '#b4b85a']) + canopy(1050, 360, 200, 16, ['#3f6636', '#6f8a3c', '#b4b85a']) +
+      `<rect x="0" y="560" width="${W}" height="340" fill="url(#gnd)"/>` + `<rect x="420" y="420" width="360" height="140" fill="url(#cem)"/>` + roof(420, 360, 360, 64, 'org', '#222326') +
+      `<polygon points="200,840 330,840 -200,900 -300,900" fill="#000" opacity=".15"/><polygon points="880,840 1010,840 600,900 480,900" fill="#000" opacity=".15"/>` +
+      posts(200, 280, 80, 560) + posts(920, 280, 80, 560) +
+      bar(170, 390, 1030, 390, 26) + bar(170, 500, 1030, 500, 26) + bar(170, 610, 1030, 610, 26) +
+      (() => { let o = ''; const cs = ['#fbf6ea', '#f8e1c8', '#e3efe9', '#f3e6cf', '#fff']; [390, 500, 610].forEach(by => { for (let x = 300; x < 900; x += R(26, 46)) { const h = R(60, 90), a = R(-8, 8); o += `<line x1="${P(x)}" y1="${by}" x2="${P(x)}" y2="${by + 18}" stroke="#a5743f" stroke-width="2"/><g transform="rotate(${a.toFixed(1)} ${P(x)} ${by + 18})"><rect x="${P(x - 12)}" y="${by + 18}" width="24" height="${P(h)}" rx="3" fill="${cs[Math.floor(R(0, 5))]}" stroke="#d9cdb6"/><line x1="${P(x - 6)}" y1="${P(by + 36)}" x2="${P(x + 6)}" y2="${P(by + 36)}" stroke="#7d8a99" stroke-width="2"/><line x1="${P(x - 6)}" y1="${P(by + 48)}" x2="${P(x + 4)}" y2="${P(by + 48)}" stroke="#7d8a99" stroke-width="2"/></g>`; } }); return o; })() +
+      person(1080, 860, 1.15, '#e5e0d4', '#3b4652', '#3a2a20') + rays(1000, 120, 6, 2.0, 2.9, .2) + `<rect width="${W}" height="${H}" fill="#ffb060" opacity=".08"/>`],
+    ['돌담 위 귤나무', '오후 햇살 아래 돌담 너머로 늘어진 귤나무. 돌아가는 길의 마지막 풍경입니다.', () =>
+      sky() + sun(140, 80, 600) + clouds(820, 120, 1.2) +
+      `<rect x="0" y="560" width="${W}" height="340" fill="url(#gnd)"/><polygon points="760,900 1200,900 1200,620 980,560" fill="#cdb995"/>` + dapple(600, 600, 600, 300, 26) +
+      trunk(350, 520, 360, 420, 300, 300, 30) + trunk(560, 520, 600, 400, 660, 300, 24) +
+      canopy(460, 260, 330, 34, ['#355a2e', '#4f7a42', '#7fa95a']) + fruits(460, 280, 300, 46) +
+      clipWall([[0, 480], [1000, 540], [1000, 600], [0, 760]], 380, 14, 40) +
+      leafShade(0, 470, 1000, 150, 20) + person(1040, 760, .9, '#c9744a', '#3b4652') + rays(140, 0, 6)]
+  ];
+
+  const pores = (x, y, w, h, n, c = '#1f2022') => { let o = ''; for (let i = 0; i < n; i++) { const cx = R(x, x + w), cy = R(y, y + h), r = R(2.5, 7); o += `<ellipse cx="${P(cx)}" cy="${P(cy)}" rx="${r.toFixed(1)}" ry="${(r * R(.55, .9)).toFixed(1)}" transform="rotate(${P(R(0, 180))} ${P(cx)} ${P(cy)})" fill="${c}"/>`; } return o; };
+  const rock = (cx, cy, r) => {
+    const n = Math.floor(R(7, 10)), pts = [];
+    for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2 + R(-.25, .25), k = R(.72, 1.08); pts.push([cx + Math.cos(a) * r * k, cy + Math.sin(a) * r * k * .78]); }
+    const pp = pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
+    const base = ['#5b5e62', '#6b6e72', '#55585c', '#62656a'][Math.floor(R(0, 4))];
+    const lit = pts.slice(Math.floor(n * .55)).concat([[cx, cy]]).map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
+    return `<polygon points="${pp}" fill="${base}" stroke="#2b2d30" stroke-width="2" stroke-linejoin="bevel"/><polygon points="${lit}" fill="#fff" opacity=".09"/>` + pores(cx - r * .6, cy - r * .45, r * 1.2, r * .9, Math.floor(r / 6));
+  };
+  const moss = (x, y, s) => { let o = ''; for (let i = 0; i < 14; i++) o += `<circle cx="${P(x + R(-30, 30) * s)}" cy="${P(y + R(-12, 10) * s)}" r="${P(R(6, 13) * s)}" fill="${['#41594a', '#5f7a4e', '#7f9a5a', '#93ad66'][i % 4]}"/>`; return o; };
+  const ballChain = (pts) => pts.map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="url(#ball)" stroke="#6b7076" stroke-width="1"/>`).join('');
+  const custom = {
+    '정낭 키링': () => {
+      let chain = []; const cx = 470, cy = 165, rx = 105, ry = 135;
+      for (let i = 0; i < 46; i++) { const a = Math.PI / 2 + i / 46 * Math.PI * 2; chain.push([cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]); }
+      return `<defs><radialGradient id="ball" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#b9bec3"/><stop offset="1" stop-color="#6b7076"/></radialGradient><linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9935a"/><stop offset="1" stop-color="#8d6136"/></linearGradient><linearGradient id="acr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".12"/><stop offset="1" stop-color="#e8f2f4" stop-opacity=".3"/></linearGradient></defs>` +
+        woodTable(0) + dapple(0, 0, 1200, 900, 18) +
+        `<g transform="rotate(-6 600 470)">` +
+        `<rect x="436" y="282" width="360" height="430" rx="42" fill="#3b2a1a" opacity=".16"/>` +
+        `<rect x="420" y="262" width="360" height="430" rx="42" fill="url(#acr)" stroke="#fff" stroke-opacity=".9" stroke-width="4"/>` +
+        `<circle cx="470" cy="300" r="16" fill="#a5743f" opacity=".5" stroke="#fff" stroke-width="3"/>` +
+        `<rect x="482" y="352" width="62" height="300" rx="10" fill="#5b5e62"/>${pores(488, 362, 50, 280, 16)}` +
+        `<rect x="656" y="352" width="62" height="300" rx="10" fill="#5b5e62"/>${pores(662, 362, 50, 280, 16)}` +
+        `<polygon points="430,600 560,272 610,272 480,690" fill="#fff" opacity=".16"/>` +
+        `<g transform="rotate(-3 600 450)"><rect x="412" y="430" width="400" height="66" rx="20" fill="#3b2a1a" opacity=".14"/><rect x="398" y="416" width="400" height="66" rx="20" fill="url(#acr)" stroke="#fff" stroke-opacity=".95" stroke-width="4"/><rect x="420" y="436" width="356" height="26" rx="9" fill="url(#wd)"/><line x1="430" y1="444" x2="760" y2="444" stroke="#e3bb84" stroke-width="2" opacity=".6"/><polygon points="420,482 470,416 500,416 450,482" fill="#fff" opacity=".2"/></g>` +
+        `</g>` +
+        ballChain(chain) + `<rect x="456" y="14" width="30" height="16" rx="6" fill="url(#ball)" stroke="#6b7076"/>` +
+        `<g transform="rotate(14 960 700)"><rect x="880" y="610" width="150" height="190" rx="24" fill="url(#acr)" stroke="#fff" stroke-opacity=".8" stroke-width="3"/><rect x="905" y="650" width="26" height="130" rx="5" fill="#5b5e62" opacity=".9"/><rect x="980" y="650" width="26" height="130" rx="5" fill="#5b5e62" opacity=".9"/></g>` +
+        `<g transform="rotate(-20 220 720)"><rect x="110" y="690" width="230" height="40" rx="13" fill="url(#acr)" stroke="#fff" stroke-opacity=".8" stroke-width="3"/><rect x="124" y="702" width="202" height="16" rx="6" fill="url(#wd)"/></g>`;
+    },
+    '돌담 현무암 방향제': () => {
+      let rocks = '';
+      [[600, 250, 58], [520, 290, 56], [685, 295, 58], [450, 350, 60], [575, 345, 66], [710, 355, 62], [785, 395, 50], [420, 410, 52], [520, 405, 62], [645, 410, 66], [760, 430, 56]].forEach(([x, y, r]) => rocks += rock(x, y, r));
+      let veins = '';
+      for (let i = 0; i < 7; i++) { const y = R(460, 760); veins += `<path d="M360 ${P(y)} C${P(R(450, 520))} ${P(y + R(-60, 60))} ${P(R(620, 720))} ${P(y + R(-70, 70))} 840 ${P(y + R(-50, 50))}" stroke="${i % 2 ? '#ffffff' : '#303234'}" stroke-width="${R(1.5, 4).toFixed(1)}" fill="none" opacity="${i % 2 ? .55 : .18}"/>`; }
+      return `<defs><linearGradient id="marb" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#f4f0e8"/><stop offset=".25" stop-color="#d3dbd2"/><stop offset=".6" stop-color="#7f958a"/><stop offset="1" stop-color="#41594a"/></linearGradient><clipPath id="potc"><path d="M380 450 L820 450 L770 770 Q600 792 430 770 Z"/></clipPath></defs>` +
+        bokehBg() + woodTable(600) + dapple(0, 600, 1200, 300, 18) +
+        `<ellipse cx="610" cy="785" rx="250" ry="26" fill="#000" opacity=".22"/>` +
+        rocks + moss(500, 330, 2) + moss(700, 320, 1.6) + moss(790, 385, 1.4) + moss(430, 385, 1.3) + moss(610, 395, 1.2) +
+        `<path d="M380 450 L820 450 L770 770 Q600 792 430 770 Z" fill="url(#marb)"/>` +
+        `<g clip-path="url(#potc)">${veins}<rect x="380" y="450" width="70" height="340" fill="#fff" opacity=".16"/><rect x="740" y="450" width="80" height="340" fill="#000" opacity=".08"/></g>` +
+        `<rect x="368" y="438" width="464" height="26" rx="10" fill="#eceee8"/><rect x="368" y="438" width="464" height="8" rx="4" fill="#fff" opacity=".7"/>` +
+        moss(815, 452, 1.3) + moss(395, 450, 1.1) +
+        rock(930, 760, 26) + rock(990, 790, 18) + rock(250, 780, 22) + moss(250, 760, .45);
+    }
+  };
+  const by = n => custom[n] ? [n, '', custom[n]] : scenes.find(s => s[0] === n);
+  const picks = [
+    ['A', ['정낭 키링'], '정낭 키링', '무료 제공이라 저예산 <em>투명 아크릴</em>. 기둥과 막대를 아크릴에 인쇄하고, 군번줄로 마무리.'],
+    ['B', ['돌담 현무암 방향제'], '돌담 현무암 방향제', '<em>그라데이션 마블 화분</em>에 뜯은 듯한 현무암을 쌓고, 사이사이 데코 이끼.'],
+    ['C', ['정낭 키링', '돌담 현무암 방향제'], '키링 + 방향제 두 장', '<em>손에 남는 두 가지</em>를 나란히. 슬라이드 왼쪽 목록과 1:1로 맞습니다.'],
+    ['D', ['밖거리 공방'], '밖거리 공방', '직접 만드는 장면. "사지 않아도 남는다"를 만드는 과정으로 보여 줍니다.'],
+    ['E', ['안거리 실내'], '안거리 실내', '<em>기억에 남는 것</em> 쪽. 구옥 안에 머문 오후의 분위기.'],
+    ['F', ['돌담 위 귤나무'], '돌담 위 귤나무', '돌아가는 길의 마지막 풍경. 기억에 남는 제주를 한 장으로.']
+  ];
+  document.getElementById('grid').innerHTML = picks.map(([k, names, title, desc]) =>
+    `<div class="c"><div class="${names.length > 1 ? 'im' : ''}">${names.map(n => svg(by(n)[2]())).join('')}</div><div class="cap"><b>${k}</b><h2>${title}</h2><p>${desc}</p></div></div>`).join('');
+}
+</script>
+</body>
+</html>
