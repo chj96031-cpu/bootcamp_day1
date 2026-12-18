@@ -20,7 +20,8 @@ body{margin:0;background:#fff;color:#1d1e20;font-family:"Malgun Gothic","Apple S
 .cover .s{font-size:13pt;color:#b85712;margin:0 0 10mm}
 .cover ol{columns:3;column-gap:10mm;margin:0;padding-left:6mm;font-size:11pt;line-height:1.9}
 .cover small{display:block;margin-top:10mm;font-size:9.5pt;color:#5d5f63}
-@media screen{body{background:#ddd}.pg{background:#fff;width:277mm;margin:8mm auto;box-shadow:0 2px 10px #0002}}
+body.only{background:none!important}body.only .cover{display:none}body.only svg.sc{position:fixed;inset:0;width:100vw;height:100vh;max-width:none;border-radius:0}
+@media screen{body:not(.only){background:#ddd}.pg{background:#fff;width:277mm;margin:8mm auto;box-shadow:0 2px 10px #0002}}
 </style>
 </head>
 <body>
@@ -365,9 +366,16 @@ body{margin:0;background:#fff;color:#1d1e20;font-family:"Malgun Gothic","Apple S
       leafShade(0, 470, 1000, 150, 20) + person(1040, 760, .9, '#c9744a', '#3b4652') + rays(140, 0, 6)]
   ];
 
-  document.getElementById('toc').innerHTML = scenes.map(s => `<li>${s[0]}</li>`).join('');
-  document.getElementById('pages').innerHTML = scenes.map(([name, desc, draw], i) =>
-    `<section class="pg">${svg(draw())}<div class="cap"><b>컷 ${String(i + 1).padStart(2, '0')}</b><h2>${name}</h2><p>${desc}</p></div></section>`).join('');
+  // ?only=번호 : 그 컷 하나만 화면에 꽉 차게 (인스타그램 시안 등에서 불러 씀)
+  const only = new URLSearchParams(location.search).get('only');
+  if (only && scenes[+only - 1]) {
+    document.body.className = 'only';
+    document.getElementById('pages').innerHTML = svg(scenes[+only - 1][2]()).replace('<svg class="sc"', '<svg class="sc" preserveAspectRatio="xMidYMid slice"');
+  } else {
+    document.getElementById('toc').innerHTML = scenes.map(s => `<li>${s[0]}</li>`).join('');
+    document.getElementById('pages').innerHTML = scenes.map(([name, desc, draw], i) =>
+      `<section class="pg">${svg(draw())}<div class="cap"><b>컷 ${String(i + 1).padStart(2, '0')}</b><h2>${name}</h2><p>${desc}</p></div></section>`).join('');
+  }
 }
 </script>
 </body>

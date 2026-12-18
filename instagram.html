@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 인스타그램 피드·스토리</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Diphylleia&family=Gowun+Dodum&display=swap">
+<style>
+:root{--ink:#303234;--deep:#232527;--leaf:#41594a;--red:#a8343c;--rose:#e8868b;--paper:#f4f0e8;--mute:#5d6064;--line:#ddd6c9;--panel:#ece7dd}
+*{box-sizing:border-box}
+body{margin:0;background:#dcd6cb;color:var(--ink);font-family:"Gowun Dodum","Malgun Gothic",sans-serif;word-break:keep-all}
+h1,h2,h3,p{margin:0}
+/* 안내 화면 */
+.doc{max-width:1240px;margin:0 auto;padding:28px 22px 60px}
+.doc > header h1{font:800 26px "Hahmlet",serif}
+.doc > header p{color:var(--mute);margin-top:6px;line-height:1.6}
+.doc h2.sec{font:700 20px "Hahmlet",serif;margin:34px 0 4px}
+.doc p.sec{color:var(--mute);font-size:14px;margin-bottom:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:540px;background:#fff;padding:4px;border-radius:10px}
+.grid3 .fr{width:100%;--w:100%}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:22px}
+.item{display:flex;flex-direction:column;gap:10px}
+.item .no{font:700 14px "Hahmlet",serif;color:var(--red)}
+.cap{background:#fff;border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.65;white-space:pre-line}
+.cap .tags{color:#3b6aa0;display:block;margin-top:6px}
+.stories{display:flex;flex-wrap:wrap;gap:22px}
+.stories .item{width:min(100%,330px)}
+/* 실제 크기 캔버스를 줄여서 보여 주기 */
+.fr{--w:370px;width:var(--w);aspect-ratio:var(--ar);overflow:hidden;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.12);position:relative}
+.item .fr{width:100%;--w:100%}
+.cv{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden}
+.post{--ar:1080/1350;}.post .cv{width:1080px;height:1350px}
+.story{--ar:1080/1920;}.story .cv{width:1080px;height:1920px}
+iframe.scene{position:absolute;border:0;pointer-events:none}
+
+/* ───── 공통 디자인 요소 (1080px 기준) ───── */
+.ttl{font-size:25px;letter-spacing:.02em}
+.sl{font-family:"Diphylleia","Hahmlet",serif;-webkit-text-stroke:1.5px currentColor;paint-order:stroke fill;letter-spacing:.01em}
+.hb{font-family:"Hahmlet",serif;font-weight:800}
+.chip{display:inline-block;border-radius:999px;padding:10px 26px;font-size:30px;font-weight:700}
+.dark{background:var(--deep);color:var(--paper)}
+.light{background:var(--paper);color:var(--ink)}
+.tex{position:absolute;inset:0;width:100%;height:100%;opacity:.07}
+.stem{display:inline-block;width:6px;height:46px;background:var(--red);vertical-align:middle}
+
+/* 1 오픈 공지 */
+.p1{display:flex;flex-direction:column;align-items:center;text-align:center;padding:78px 90px 86px}
+.p1 .ttl{color:#a9aca6}
+.p1 .lg{width:560px;margin-top:150px}
+.p1 .sl{font-size:104px;margin-top:40px}
+.p1 .rule{width:90px;height:6px;background:var(--red);margin:58px 0 52px}
+.p1 .date{font:800 64px "Hahmlet",serif;letter-spacing:.01em}
+.p1 .info{font-size:32px;color:#c9c5bc;margin-top:18px;line-height:1.6}
+.p1 .chip{margin-top:auto;background:var(--red);color:#fff}
+
+/* 2 눌굽의 뜻 */
+.p2 iframe.scene{left:0;top:0;width:1080px;height:770px}
+.p2 .panel{position:absolute;left:0;right:0;bottom:0;height:580px;padding:60px 86px 0;background:var(--paper)}
+.p2 .k{font-size:30px;color:var(--red);font-weight:700;letter-spacing:.06em}
+.p2 h2{font:800 76px/1.25 "Hahmlet",serif;margin-top:18px}
+.p2 p{font-size:34px;line-height:1.65;color:var(--mute);margin-top:26px}
+.p2 .tag{position:absolute;left:60px;top:56px;background:rgba(35,37,39,.82);color:var(--paper);border-radius:999px;padding:12px 28px;font-size:27px}
+
+/* 3 공간 지도 */
+.p3{padding:84px 70px 0}
+.p3 .k{font-size:30px;color:var(--red);font-weight:700;letter-spacing:.06em;text-align:center}
+.p3 h2{font:800 70px/1.25 "Hahmlet",serif;text-align:center;margin-top:14px}
+.p3 .map{position:relative;width:940px;margin:46px auto 0;aspect-ratio:800/470;border-radius:26px;overflow:hidden;background:#fff}
+.p3 .map svg{width:100%;height:100%;display:block}
+.p3 .b{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--ink);color:#fff;font:800 28px/56px "Hahmlet",serif;text-align:center;box-shadow:0 0 0 5px #fff}
+.p3 .b.first{background:var(--red)}
+.p3 ol{list-style:none;padding:0;margin:44px 30px 0;display:grid;grid-template-columns:1fr 1fr;gap:16px 40px;font-size:32px}
+.p3 ol li{display:flex;gap:16px;align-items:center}
+.p3 ol b{flex:none;width:46px;height:46px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font:800 24px "Hahmlet",serif}
+
+/* 4·5 체험 사진 */
+.pp img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pp .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,22,.35) 0%,rgba(20,21,22,0) 22%,rgba(20,21,22,0) 45%,rgba(20,21,22,.88) 80%)}
+.pp .top{position:absolute;left:66px;right:66px;top:58px;display:flex;justify-content:space-between;align-items:center;color:var(--paper)}
+.pp .top .lg{width:150px}
+.pp .top span{font-size:28px;opacity:.9}
+.pp .txt{position:absolute;left:70px;right:70px;bottom:84px;color:var(--paper)}
+.pp .chip{background:var(--paper);color:var(--ink)}
+.pp .chip em{font-style:normal;color:var(--red)}
+.pp h2{font:800 96px/1.15 "Hahmlet",serif;margin-top:30px}
+.pp p{font-size:36px;line-height:1.6;margin-top:22px;color:#e6e2d9}
+
+/* 6 정지·고팡·정낭 */
+.p6{padding:76px 70px 0}
+.p6 .k{font-size:30px;color:var(--rose);font-weight:700;letter-spacing:.06em;text-align:center}
+.p6 h2{font:800 74px/1.2 "Hahmlet",serif;text-align:center;margin-top:12px}
+.p6 .rows{display:flex;flex-direction:column;gap:26px;margin-top:46px}
+.p6 .row{display:grid;grid-template-columns:400px 1fr;gap:38px;align-items:center}
+.p6 .pic{position:relative;width:400px;height:300px;border-radius:22px;overflow:hidden;background:#3a3c3f}
+.p6 .pic iframe.scene{left:0;top:0;width:400px;height:300px}
+.p6 .n{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;border:3px solid var(--paper);font:800 26px "Hahmlet",serif;margin-right:16px;vertical-align:middle}
+.p6 h3{font:800 46px "Hahmlet",serif;display:flex;align-items:center}
+.p6 h3 small{font:400 28px "Gowun Dodum",sans-serif;color:#a9aca6;margin-left:14px}
+.p6 .row p{font-size:31px;line-height:1.55;color:#d6d2c9;margin-top:16px}
+.p6 .row.last h3 .n{border-color:var(--rose);color:var(--rose)}
+/* 스토리 */
+.s1 iframe.scene{left:0;top:0;width:1080px;height:1920px}
+.s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,22,.55) 0%,rgba(20,21,22,0) 18%,rgba(20,21,22,0) 42%,rgba(20,21,22,.92) 78%)}
+.s1 .top{position:absolute;top:150px;left:0;right:0;text-align:center;color:var(--paper)}
+.s1 .top .lg{width:230px;margin:0 auto}
+.s1 .top p{font-size:26px;opacity:.85;margin-top:16px}
+.s1 .txt{position:absolute;left:80px;right:80px;bottom:300px;color:var(--paper);text-align:center}
+.s1 .sl{font-size:66px;color:#e6e2d9}
+.s1 h2{font:800 118px/1.15 "Hahmlet",serif;margin-top:18px}
+.s1 p.i{font-size:36px;margin-top:26px;color:#d6d2c9;line-height:1.6}
+.link{display:inline-flex;align-items:center;gap:18px;background:#fff;color:#1d4ed8;border-radius:22px;padding:24px 40px;font:700 38px "Gowun Dodum",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.25);margin-top:56px}
+.link svg{width:42px;height:42px}
+.s2{padding:230px 80px 0;text-align:center}
+.s2 .k{font-size:32px;color:var(--red);font-weight:700;letter-spacing:.06em}
+.s2 h2{font:800 96px/1.2 "Hahmlet",serif;margin-top:20px}
+.s2 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:70px}
+.s2 .two figure{margin:0;background:#fff;border-radius:34px;overflow:hidden;text-align:left}
+.s2 .two img{width:100%;height:520px;object-fit:cover;display:block}
+.s2 .two figcaption{padding:24px 28px 30px;font-size:30px;color:var(--mute);line-height:1.45}
+.s2 .two figcaption b{display:block;font:800 40px "Hahmlet",serif;color:var(--ink)}
+.poll{margin:54px auto 0;width:820px;background:#fff;border-radius:34px;padding:34px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.poll p{font:800 40px "Hahmlet",serif;margin-bottom:24px}
+.poll div{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.poll span{border:3px solid var(--line);border-radius:999px;padding:22px 0;font-size:34px;font-weight:700}
+.poll span:first-child{border-color:var(--red);color:var(--red)}
+.s2 .link{margin-top:50px}
+.s2 .note{font-size:28px;color:var(--mute);margin-top:30px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>  <pattern id="bsD" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#5b5e62"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#1b1c1e"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#1b1c1e"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#1b1c1e"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#1b1c1e"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#1b1c1e"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#1b1c1e"/><circle cx="12" cy="8" r=".6" fill="#7a7d82"/><circle cx="21" cy="17" r=".5" fill="#7a7d82"/><circle cx="7" cy="20" r=".6" fill="#7a7d82"/></pattern>
+  <pattern id="bsL" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#9a9c9f"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#5d5f62"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#5d5f62"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#5d5f62"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#5d5f62"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#5d5f62"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#5d5f62"/><circle cx="12" cy="8" r=".6" fill="#d0d1d3"/><circle cx="21" cy="17" r=".5" fill="#d0d1d3"/></pattern></defs></svg>
+<div class="doc">
+  <header>
+    <h1>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 인스타그램 시안</h1>
+    <p>피드 6장(1080×1350, 4:5)과 스토리 2장(1080×1920, 9:16). 공간은 일러스트, 체험 상품은 실사 사진으로 섞었어요(AI 사진 없음).<br>먹빛(어두운)·한지(밝은)·사진 칸이 번갈아 놓이도록 순서를 짰어요. 제주어 말투는 쓰지 않았어요.</p>
+  </header>
+
+  <h2 class="sec">프로필에서 보이는 모습</h2>
+  <p class="sec">올린 순서는 1 → 6. 프로필에는 최근 글이 왼쪽 위에 와요.</p>
+  <div class="grid3" id="grid"></div>
+
+  <h2 class="sec">피드 6장과 글</h2>
+  <p class="sec">각 장 아래 글은 게시글 본문 초안이에요.</p>
+  <div class="posts" id="posts"></div>
+
+  <h2 class="sec">스토리 2장</h2>
+  <p class="sec">링크 스티커와 설문 스티커 자리는 모양만 그려 둔 거예요. 실제로는 인스타그램 앱에서 스티커를 붙여요. 위아래 250px은 프로필·답장 칸에 가려지니 비워 뒀어요.</p>
+  <div class="stories" id="stories"></div>
+</div>
+
+<!-- 피드 원본들 -->
+<template id="t1"><div class="cv dark p1"><svg class="tex"><rect width="100%" height="100%" fill="url(#bsD)"/></svg>
+  <p class="ttl" style="position:relative">[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업</p>
+  <div class="lg" style="position:relative"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 196 136" aria-hidden="true">
+  
+  <g transform="translate(3 0)">
+  <g stroke="#e8868b" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M128 46 V58"/></g>
+  <g fill="none" stroke="#f4f0e8" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M22 4 V30 H78"/>
+    <path d="M18 70 H82 V92 H18 V114 H82"/>
+    <path d="M100 6 H156 V32"/>
+    <path d="M96 70 V114 H160 V70 M96 92 H160"/>
+    <path d="M4 46 H174"/>
+  </g>
+  </g>
+</svg>
+</div>
+  <p class="sl" style="position:relative">제주가 쌓이는 집</p>
+  <div class="rule" style="position:relative"></div>
+  <p class="date" style="position:relative">2027. 3. 6 — 3. 29</p>
+  <p class="info" style="position:relative">매일 오전 10시 – 오후 6시 · 제주시 원도심 구옥<br>입장 무료 · 공방 체험은 사전 접수</p>
+  <span class="chip" style="position:relative">곧 문을 엽니다</span>
+</div></template>
+
+<template id="t2"><div class="cv light p2"><iframe class="scene" src="popup-scenes.html?only=5" tabindex="-1" title="눌굽 마당 일러스트"></iframe>
+  <span class="tag">눌굽 마당 · 일러스트</span>
+  <div class="panel"><p class="k">눌굽 · 낟가리를 쌓던 자리</p><h2>곡식을 쌓던 마당에<br>이번엔 제주가 쌓여요</h2>
+  <p>거둔 곡식(눌)을 쌓아 두려고 돌을 깔아 둔 자리, 눌굽. 구옥 한 채를 걸으며 만들고, 맛보고, 다음 제주를 약속하는 팝업이에요.</p></div>
+</div></template>
+
+<template id="t3"><div class="cv light p3">
+  <p class="k">구옥 한 채를 번호대로</p><h2>1부터 7까지,<br>집을 걷는 순서</h2>
+  <div class="map"><svg class="house" viewBox="0 0 800 470" role="img" aria-label="나무 그늘 아래 돌담 올레로 들어와 정낭을 지나, 청록 함석지붕 밖거리와 주황 지붕 안거리가 마주 보는 눌굽 마당, 정지와 고팡을 거쳐 다시 정낭으로 나가는 구옥 팝업 동선">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6df"/><stop offset="1" stop-color="#f4f0e8"/></linearGradient>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe6cf"/><stop offset="1" stop-color="#d6c29a"/></linearGradient>
+        <linearGradient id="tin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b8573"/><stop offset="1" stop-color="#41594a"/></linearGradient>
+        <linearGradient id="org" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55585b"/><stop offset="1" stop-color="#303234"/></linearGradient>
+      </defs>
+      <rect width="800" height="470" fill="url(#sky)"/>
+      <path d="M0 150 Q190 70 400 64 Q610 70 800 150 L800 190 L0 190Z" fill="#c9d8c4"/>
+      <path d="M0 190 L800 190 L800 470 L0 470Z" fill="#e8e1d2"/>
+      <g fill="#7fa06a"><circle cx="760" cy="130" r="62"/><circle cx="700" cy="105" r="46"/></g>
+      <path d="M70 175 Q400 150 730 175 L745 405 Q400 425 55 405Z" fill="none" stroke="#7a7d82" stroke-width="16" stroke-linecap="round" stroke-dasharray="20 7"/>
+      <ellipse cx="400" cy="320" rx="178" ry="64" fill="#d6cfbf"/>
+      <ellipse cx="372" cy="322" rx="70" ry="18" fill="#bfb7a6" opacity=".7"/>
+      <rect x="120" y="225" width="185" height="62" fill="#f6f2ea"/>
+      <rect x="120" y="279" width="185" height="8" fill="#c9c2b4"/>
+      <rect x="192" y="243" width="38" height="44" fill="#c9d3c8" stroke="#8a9795" stroke-width="3"/>
+      <rect x="248" y="242" width="40" height="22" fill="#5b6168" stroke="#ffffff" stroke-width="3"/>
+      <path d="M106 230 L320 230 L302 196 L124 196Z" fill="url(#tin)"/>
+      <path d="M136 198 L132 229 M154 198 L152 229 M172 198 L171 229 M190 198 L190 229 M208 198 L208 229 M226 198 L226 229 M244 198 L245 229 M262 198 L264 229 M280 198 L283 229 M296 198 L301 229" stroke="#364b3e" stroke-width="2"/>
+      <rect x="485" y="212" width="230" height="76" fill="#efe9de"/>
+      <rect x="485" y="280" width="230" height="8" fill="#c9c2b4"/>
+      <rect x="500" y="228" width="136" height="52" fill="url(#glow)"/>
+      <path d="M500 240 L536 228 L572 240 L608 228 L636 238" stroke="#8d6a32" stroke-width="3" fill="none"/>
+      <path d="M545 228 L545 280 M590 228 L590 280" stroke="#ffffff" stroke-width="4"/>
+      <rect x="652" y="244" width="40" height="44" fill="#8d6a32"/>
+      <circle cx="684" cy="267" r="2.5" fill="#f6dfb0"/>
+      <path d="M466 216 L734 216 L712 176 L488 176Z" fill="url(#org)"/>
+      <path d="M512 178 L508 215 M536 178 L534 215 M560 178 L559 215 M584 178 L584 215 M608 178 L608 215 M632 178 L633 215 M656 178 L658 215 M680 178 L683 215 M702 178 L707 215" stroke="#222326" stroke-width="2"/>
+      <path d="M455 272 C445 230 440 200 430 180" stroke="#7a6146" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <g fill="#6f9a5c"><circle cx="420" cy="170" r="44"/><circle cx="380" cy="190" r="34"/><circle cx="462" cy="186" r="32"/></g>
+      <g fill="#9cbf7f"><circle cx="404" cy="160" r="20"/><circle cx="446" cy="172" r="14"/></g>
+      <rect x="350" y="328" width="66" height="8" rx="2" fill="#c9a26a"/>
+      <rect x="354" y="336" width="5" height="10" fill="#8d6a32"/><rect x="407" y="336" width="5" height="10" fill="#8d6a32"/>
+      <rect x="330" y="328" width="18" height="18" fill="#a8343c"/><rect x="420" y="330" width="18" height="16" fill="#a8343c"/>
+      <circle cx="702" cy="362" r="26" fill="#7fa06a" opacity=".7"/>
+      <g fill="#a8343c"><circle cx="700" cy="352" r="7"/><circle cx="716" cy="366" r="6"/><circle cx="688" cy="372" r="6"/></g>
+      <rect x="360" y="380" width="13" height="58" rx="3" fill="#6c6f75"/>
+      <rect x="427" y="380" width="13" height="58" rx="3" fill="#6c6f75"/>
+      <line x1="373" y1="394" x2="427" y2="394" stroke="#a8343c" stroke-width="6" stroke-linecap="round"/>
+      <line x1="373" y1="409" x2="427" y2="409" stroke="#a88a55" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+      <line x1="373" y1="424" x2="427" y2="424" stroke="#a88a55" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+      <path d="M400 440 C392 455 330 452 250 470" fill="none" stroke="#d6cfbf" stroke-width="20" stroke-linecap="round"/>
+      <g fill="#5f8a4f" opacity=".95"><circle cx="190" cy="470" r="48"/><circle cx="130" cy="448" r="40"/><circle cx="80" cy="470" r="36"/></g>
+      <g font-family="Noto Sans KR,sans-serif" font-size="17" font-weight="700" fill="#303234">
+        <text x="212" y="316" text-anchor="middle">밖거리</text>
+        <text x="600" y="316" text-anchor="middle">안거리</text>
+        <text x="568" y="270" text-anchor="middle" font-size="14">정지</text>
+        <text x="400" y="312" text-anchor="middle">눌굽</text>
+        <text x="672" y="238" text-anchor="middle" font-size="14">고팡</text>
+        <text x="460" y="420">정낭</text>
+        <text x="460" y="438" font-size="13" font-weight="400" fill="#5d5f63">들어오고 나가는 문</text>
+        <text x="262" y="456">돌담 올레</text>
+      </g>
+    </svg><span class="b first" style="left:29%;top:92%">1</span><span class="b" style="left:45%;top:84%">2</span><span class="b" style="left:55%;top:84%">7</span><span class="b" style="left:72%;top:38%">3</span><span class="b" style="left:26%;top:40%">3</span><span class="b" style="left:71%;top:53%">4</span><span class="b" style="left:47%;top:62%">5</span><span class="b" style="left:88%;top:56%">6</span></div>
+  <ol><li><b>1</b>올레 · 돌담 골목</li><li><b>5</b>눌굽 · 마당 쉼터</li><li><b>2</b>정낭 · 들어가는 문</li><li><b>6</b>고팡 · 제주 먹거리</li><li><b>3</b>안거리·밖거리 · 공방</li><li><b>7</b>정낭 · 약속 걸고 나가기</li><li><b>4</b>정지 · 과즐과 귤주스</li></ol>
+</div></template>
+
+<template id="t4"><div class="cv pp"><img class="ph" src="images/jeongnang-keyring.webp" alt="정낭 키링 실사 사진"><div class="shade"></div>
+  <div class="top"><div class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 196 136" aria-hidden="true">
+  
+  <g transform="translate(3 0)">
+  <g stroke="#e8868b" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M128 46 V58"/></g>
+  <g fill="none" stroke="#f4f0e8" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M22 4 V30 H78"/>
+    <path d="M18 70 H82 V92 H18 V114 H82"/>
+    <path d="M100 6 H156 V32"/>
+    <path d="M96 70 V114 H160 V70 M96 92 H160"/>
+    <path d="M4 46 H174"/>
+  </g>
+  </g>
+</svg>
+</div><span>공방 체험 1 · 안거리</span></div>
+  <div class="txt"><span class="chip"><em>무료</em> · 약 20분</span><h2>정낭 키링</h2>
+  <p>투명 아크릴에 현무암 기둥을 담고, 막대를 끼웠다 뺐다 해요. 막대 하나는 "곧 돌아올게요".</p></div>
+</div></template>
+
+<template id="t5"><div class="cv pp"><img class="ph" src="images/basalt-diffuser.webp" alt="돌담 현무암 방향제 실사 사진"><div class="shade"></div>
+  <div class="top"><div class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 196 136" aria-hidden="true">
+  
+  <g transform="translate(3 0)">
+  <g stroke="#e8868b" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M128 46 V58"/></g>
+  <g fill="none" stroke="#f4f0e8" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M22 4 V30 H78"/>
+    <path d="M18 70 H82 V92 H18 V114 H82"/>
+    <path d="M100 6 H156 V32"/>
+    <path d="M96 70 V114 H160 V70 M96 92 H160"/>
+    <path d="M4 46 H174"/>
+  </g>
+  </g>
+</svg>
+</div><span>공방 체험 2 · 밖거리</span></div>
+  <div class="txt"><span class="chip"><em>2만 원</em> · 약 40분</span><h2>돌담 현무암 방향제</h2>
+  <p>마블 화분에 현무암을 쌓아 작은 돌담을 만들어요. 이끼와 향 오일까지 재료비에 모두 포함이에요.</p></div>
+</div></template>
+
+<template id="t6"><div class="cv dark p6"><svg class="tex"><rect width="100%" height="100%" fill="url(#bsD)"/></svg>
+  <div style="position:relative"><p class="k">공방 다음 이야기</p><h2>맛보고, 담아 가고,<br>약속을 걸고</h2>
+  <div class="rows"><div class="row"><div class="pic"><iframe class="scene" src="popup-scenes.html?only=13" tabindex="-1" title="정지 일러스트"></iframe></div><div><h3><span class="n">4</span>정지<small>제주의 부엌</small></h3><p>과즐, 오메기떡, 귤주스를 맛보며 잠시 쉬어 가요.</p></div></div><div class="row"><div class="pic"><iframe class="scene" src="popup-scenes.html?only=14" tabindex="-1" title="고팡 일러스트"></iframe></div><div><h3><span class="n">6</span>고팡<small>옛 곳간</small></h3><p>제주 농작물로 만든 먹거리 협업 상품을 골라 담아요.</p></div></div><div class="row last"><div class="pic"><iframe class="scene" src="popup-scenes.html?only=17" tabindex="-1" title="정낭 일러스트"></iframe></div><div><h3><span class="n">7</span>정낭<small>나가는 문</small></h3><p>종이 막대에 다음 제주의 약속을 적어 걸어요. 약속은 다음 회차에 다시 전시돼요.</p></div></div></div></div>
+</div></template>
+
+<!-- 스토리 원본들 -->
+<template id="s1"><div class="cv dark s1"><iframe class="scene" src="popup-scenes.html?only=2" tabindex="-1" title="정낭 들어가는 문 일러스트"></iframe><div class="shade"></div>
+  <div class="top"><div class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 196 136" aria-hidden="true">
+  
+  <g transform="translate(3 0)">
+  <g stroke="#e8868b" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M128 46 V58"/></g>
+  <g fill="none" stroke="#f4f0e8" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M22 4 V30 H78"/>
+    <path d="M18 70 H82 V92 H18 V114 H82"/>
+    <path d="M100 6 H156 V32"/>
+    <path d="M96 70 V114 H160 V70 M96 92 H160"/>
+    <path d="M4 46 H174"/>
+  </g>
+  </g>
+</svg>
+</div><p>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업</p></div>
+  <div class="txt"><p class="sl">제주가 쌓이는 집</p><h2>3월 6일,<br>문을 엽니다</h2><p class="i">2027. 3. 6 – 3. 29 · 매일 10–18시<br>제주시 원도심 구옥 · 입장 무료</p>
+  <span class="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>체험 접수하기</span></div>
+</div></template>
+
+<template id="s2"><div class="cv light s2">
+  <p class="k">공방 체험 두 가지</p><h2>어떤 체험이<br>더 끌려요?</h2>
+  <div class="two"><figure><img src="images/jeongnang-keyring.webp" alt="정낭 키링"><figcaption><b>정낭 키링</b>안거리 · 무료 · 약 20분</figcaption></figure>
+  <figure><img src="images/basalt-diffuser.webp" alt="돌담 현무암 방향제"><figcaption><b>돌담 방향제</b>밖거리 · 2만 원 · 약 40분</figcaption></figure></div>
+  <div class="poll"><p>내가 해 보고 싶은 건?</p><div><span>정낭 키링</span><span>돌담 방향제</span></div></div>
+  <span class="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>체험 접수하기</span>
+  <p class="note">회차마다 자리가 정해져 있어요 · 현장 대기도 가능</p>
+</div></template>
+
+<script>
+const FEED = [
+  ['t1', '오픈 공지', `제주 구옥 한 채가 3월에 문을 엽니다.\n곡식을 쌓던 자리 '눌굽'에, 이번엔 당신의 제주가 쌓여요.\n\n📍 제주시 원도심 구옥 (주소는 곧 안내)\n🗓 2027. 3. 6 – 3. 29 · 매일 10:00 – 18:00\n입장 무료 · 공방 체험은 프로필 링크에서 접수`],
+  ['t2', '눌굽의 뜻', `눌굽은 제주 집 울타리 안, 거둔 곡식(눌)을 쌓아 두려고 돌을 깔아 둔 자리예요.\n제주 사람들이 한 해를 쌓던 자리에서, 이번엔 걷고 만들고 약속하며 당신의 제주를 쌓아 가요.`],
+  ['t3', '공간과 동선', `입장할 때 받는 번호 팸플릿을 따라 1부터 7까지 걸어요.\n올레 골목 → 정낭 → 두 채의 공방 → 정지 → 눌굽 마당 → 고팡 → 나가는 정낭에서 약속 걸기.\n제주 집의 구조 그대로 한 바퀴 돌고 나면, 구옥 한 채를 다 알게 돼요.`],
+  ['t4', '체험 1 · 정낭 키링', `정낭은 대문 대신 돌기둥에 걸쳐 둔 나무 막대예요. 막대 수로 집주인이 어디 있는지 알렸죠.\n투명 아크릴 키링에 막대를 하나 걸어 '곧 돌아올게요'를 손에 쥐고 가세요.\n\n안거리 · 무료 · 약 20분 · 회차별 사전 접수`],
+  ['t5', '체험 2 · 돌담 현무암 방향제', `구멍 숭숭한 현무암을 쌓아 내 책상 위에 작은 돌담을.\n마블 화분, 현무암, 데코 이끼, 향 오일까지 재료비에 모두 들어 있어요.\n\n밖거리 · 2만 원(현장 결제) · 약 40분 · 회차별 사전 접수`],
+  ['t6', '정지 · 고팡 · 정낭', `공방에서 손을 움직였다면, 이제 맛보고 담아 갈 차례예요.\n4 정지: 제주의 부엌에서 과즐, 오메기떡, 귤주스를 맛봐요.\n6 고팡: 옛 곳간에서 제주 농작물로 만든 협업 먹거리를 골라요.\n7 정낭: 나가는 문에 다음 제주의 약속을 적어 걸어요. 걸어 둔 약속은 보관했다가 다음 회차에 다시 전시해요.\n회차가 거듭될수록 약속이 쌓이는 집, 눌굽이에요.`]
+];
+const TAGS = '#눌굽 #제주가쌓이는집 #제주팝업 #제주원도심 #제주구옥 #제주공방체험 #정낭 #제주여행 #제주와의약속';
+const STORIES = [['s1', '오픈 알림 · 링크 스티커'], ['s2', '체험 투표 · 설문 + 링크 스티커']];
+
+const tpl = id => document.getElementById(id).innerHTML;
+
+// ?export=t1 : 그 장 하나만 실제 크기(1080px)로 보여 줌 (이미지로 뽑을 때 씀)
+const EXP = new URLSearchParams(location.search).get('export');
+if (EXP && document.getElementById(EXP)) {
+  document.body.innerHTML = document.querySelector('body > svg').outerHTML + tpl(EXP);
+  document.body.style.cssText = 'margin:0;background:none;overflow:hidden';
+  const cv = document.querySelector('.cv'); cv.style.position = 'relative'; cv.style.width = '1080px'; cv.style.height = EXP[0] === 's' ? '1920px' : '1350px';
+} else {
+const frame = (id, kind) => `<div class="fr ${kind}">${tpl(id)}</div>`;
+document.getElementById('posts').innerHTML = FEED.map(([id, name, cap], i) =>
+  `<div class="item"><span class="no">${i + 1} · ${name}</span>${frame(id, 'post')}<div class="cap">${cap.replace(/</g, '&lt;')}<span class="tags">${TAGS}</span></div></div>`).join('');
+document.getElementById('grid').innerHTML = [...FEED].reverse().map(([id]) => frame(id, 'post')).join('');
+document.getElementById('stories').innerHTML = STORIES.map(([id, name], i) =>
+  `<div class="item"><span class="no">스토리 ${i + 1} · ${name}</span>${frame(id, 'story')}</div>`).join('');
+
+// 실제 크기(1080px) 캔버스를 칸 너비에 맞게 줄임
+const fit = () => document.querySelectorAll('.fr').forEach(f => { f.querySelector('.cv').style.transform = `scale(${f.clientWidth / 1080})`; });
+new ResizeObserver(fit).observe(document.body); fit();
+}
+</script>
+</body>
+</html>
