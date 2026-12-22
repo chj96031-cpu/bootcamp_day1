@@ -120,6 +120,7 @@ class Page:
         return base64.b64decode(self('Page.captureScreenshot', format=fmt, optimizeForSpeed=True, **kw)['data'])
 
     def close(self):
+        self.s.settimeout(3)
         try:
             self('Browser.close')
         except Exception:
