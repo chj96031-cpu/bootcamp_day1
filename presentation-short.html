@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 2분 30초 압축 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800;900&family=Noto+Sans+KR:wght@400;500;700&family=Diphylleia&family=Hahmlet:wght@700;800&family=Gowun+Dodum&display=swap">
+<style>
+:root{--ink:#303234;--mute:#5d5f63;--line:#ddd6c9;--panel:#ece7dd;--warm:#f4f0e8;--tang:#41594a;--point:#a8343c;--tangink:#41594a;--teal:#41594a;--basalt:#303234;--straw:#e3d9c6;--s:1}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#303234;color:var(--ink);font:28px/1.55 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif;overflow:hidden}
+h1,h2,h3{font-family:"Gothic A1","Noto Sans KR","Malgun Gothic",sans-serif;margin:0;line-height:1.15}
+.slide{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform:translate(-50%,-50%) scale(var(--s));background:#fff;padding:84px 110px;overflow:hidden;opacity:0;visibility:hidden;display:flex;flex-direction:column}
+.slide.on{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:no-preference){.slide{transition:opacity .35s ease,visibility .35s}}
+.k{font-size:24px;font-weight:700;color:var(--tangink);margin-bottom:18px;display:block}
+.slide h2{font-size:60px;font-weight:800;margin-bottom:22px;letter-spacing:-.5px}
+.lead{font-size:30px;color:var(--mute);margin:0 0 40px;max-width:1200px}
+.sky{background:linear-gradient(180deg,#e8ebe5,#f4f0e8)}
+.warm{background:var(--warm)}
+.orange{background:var(--tang);color:#fff}
+.orange .k{color:#cfd9d1}
+.grow{flex:1;display:flex;flex-direction:column;justify-content:center}
+.row{display:grid;gap:28px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--panel);border-radius:24px;padding:36px}
+.warm .card,.sky .card{background:#fff}
+.card small{display:block;font-size:22px;color:var(--mute);margin-bottom:8px}
+.card h3{font-size:36px;margin-bottom:14px}
+.card p{margin:0;font-size:25px;color:var(--mute)}
+.card.hot{outline:4px solid var(--point);background:var(--warm)}
+.num{font:900 110px/1 "Gothic A1",sans-serif;color:var(--tangink);letter-spacing:-2px}
+.num.sm{font-size:76px}
+.src{font-size:19px;color:var(--mute);margin-top:auto}
+.cover{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:50px;align-items:center;padding:70px 90px}
+.cover h1{font-size:82px;font-weight:900;letter-spacing:-2px}
+.cover .tag{display:inline-block;font-size:21px;color:#fff;background:var(--tang);border-radius:999px;padding:6px 22px;margin-bottom:30px}
+.cover .mean{font-size:34px;color:var(--tangink);font-weight:700;margin:22px 0 26px}
+.cover p{font-size:27px;color:var(--mute);margin:0}
+.house{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 24px 60px #5a4a2a26}
+.toc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 60px;counter-reset:t}
+.toc li{counter-increment:t;display:flex;gap:22px;align-items:baseline;font-size:34px;font-weight:700;padding:18px 0;border-bottom:2px solid var(--line)}
+.toc li::before{content:counter(t);font:900 30px "Gothic A1",sans-serif;color:var(--tang);width:44px}
+.toc li span{font-size:23px;color:var(--mute);font-weight:400;margin-left:auto}
+.statement{font:800 76px/1.3 "Gothic A1",sans-serif;letter-spacing:-1px;max-width:1300px}
+.statement em{font-style:normal;color:var(--tangink)}
+.orange .statement em{color:#f4f0e8;text-decoration:underline;text-decoration-color:var(--point);text-decoration-thickness:6px;text-underline-offset:12px}
+.flowline{display:flex;align-items:center;gap:26px;margin-top:20px}
+.flowline div{flex:1;border-radius:26px;padding:40px 34px;background:#ffffff22;border:3px solid #ffffff66}
+.flowline div.now{background:#fff;color:var(--ink);border-color:#fff}
+.flowline small{display:block;font-size:22px;opacity:.85;margin-bottom:8px}
+.flowline b{font:800 44px "Gothic A1",sans-serif}
+.flowline i{font-style:normal;font-size:50px;font-weight:800}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.steps li{background:var(--panel);border-radius:24px;padding:34px 30px;position:relative}
+.steps li:last-child{background:var(--warm);outline:4px solid var(--point)}
+.steps b{display:block;font:900 24px "Gothic A1",sans-serif;color:var(--tangink);margin-bottom:10px}
+.steps h3{font-size:34px;margin-bottom:12px}
+.steps p{margin:0;font-size:23px;color:var(--mute)}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.vs>div{border-radius:26px;padding:44px}
+.vs .no{background:var(--panel)}
+.vs .yes{background:var(--warm);outline:4px solid var(--point)}
+.vs h3{font-size:38px;margin-bottom:24px}
+.vs ul{margin:0;padding:0;list-style:none;display:grid;gap:16px}
+.vs li{font-size:28px;padding-left:40px;position:relative}
+.vs .no li{color:var(--mute);text-decoration:line-through;text-decoration-color:#c6c0b4}
+.vs li::before{content:"";position:absolute;left:0;top:.45em;width:20px;height:20px;border-radius:50%;background:var(--tang)}
+.vs .no li::before{background:#c6c0b4}
+.hero-num{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:70px;align-items:center}
+.hero-num .num{font-size:220px}
+.hero-num p{font-size:34px;margin:0}
+.bars{display:grid;gap:26px;margin-top:10px}
+.bar{display:grid;grid-template-columns:280px minmax(0,1fr) 190px;gap:24px;align-items:center;font-size:28px}
+.bar i{height:44px;border-radius:22px;background:#efe9de;display:block;overflow:hidden}
+.bar i em{display:block;height:100%;border-radius:22px;background:var(--tang)}
+.bar i em.t{background:var(--teal)}
+.bar b{font:800 36px "Gothic A1",sans-serif;text-align:right}
+.two-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.two-list>div{background:var(--panel);border-radius:26px;padding:38px}
+.two-list h3{font-size:34px;margin-bottom:20px}
+.two-list ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.two-list li{background:#fff;border-radius:16px;padding:16px 22px;font-size:24px}
+.two-list li b{display:block;font-size:27px}
+.two-list li span{color:var(--mute)}
+.map{position:relative;width:930px;margin:0 auto}
+.badge{position:absolute;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--basalt);color:#fff;display:grid;place-items:center;font:900 26px "Gothic A1",sans-serif;border:4px solid #fff;box-shadow:0 6px 14px #0003}
+.badge.w{width:auto;padding:0 16px;border-radius:27px}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px;position:relative}
+.route::before{content:"";position:absolute;left:5%;right:5%;top:40px;height:6px;background:repeating-linear-gradient(90deg,var(--tang) 0 22px,transparent 22px 36px)}
+.route li{position:relative;text-align:center}
+.route .dot{width:86px;height:86px;border-radius:50%;margin:0 auto 18px;background:#fff;border:5px solid var(--tang);display:grid;place-items:center;font:900 36px "Gothic A1",sans-serif;color:var(--tangink)}
+.route li.last .dot{background:var(--tang);color:#fff}
+.route h3{font-size:30px;margin-bottom:8px}
+.route p{margin:0;font-size:20px;color:var(--mute);line-height:1.45}
+.zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;flex:1;align-items:stretch}
+.zone>div{border-radius:26px;padding:42px;background:var(--panel);display:flex;flex-direction:column}
+.zone .n{font:900 26px "Gothic A1",sans-serif;color:#fff;background:var(--tang);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px}
+.zone h3{font-size:46px;margin-bottom:6px}
+.zone small{font-size:24px;color:var(--mute);margin-bottom:22px;display:block}
+.zone p{font-size:27px;margin:0 0 18px}
+.zone .price{margin-top:auto;align-self:flex-start;font-size:22px;font-weight:700;padding:8px 20px;border-radius:999px;background:#fff}
+.zone .price.paid{background:var(--straw)}
+.money{display:grid;gap:12px}
+.money div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--panel);border-radius:18px;padding:16px 28px;font-size:28px}
+.money div span{font-weight:800;font-family:"Gothic A1",sans-serif}
+.money div.free span{color:var(--teal)}
+.money div.paid span{color:var(--tangink)}
+.kv{width:100%;border-collapse:collapse;font-size:28px}
+.kv td{padding:20px 0;border-bottom:2px solid var(--line);vertical-align:top}
+.kv td:first-child{width:260px;color:var(--mute)}
+.jn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.jn figure{margin:0;background:#fff;border-radius:26px;padding:34px;text-align:center}
+.jn svg{width:100%;max-width:270px;height:auto}
+.jn figcaption{font-size:30px;font-weight:700;margin-top:12px}
+.jn figcaption span{display:block;font-size:23px;color:var(--mute);font-weight:400}
+.jn.mini{gap:12px}
+.jn.mini figure{display:flex;align-items:center;gap:14px;padding:10px 18px;text-align:left;border-radius:20px}
+.jn.mini svg{width:72px;flex:none}
+.jn.mini figcaption{font-size:23px;margin:0}
+.jn.mini figcaption span{font-size:17px}
+.refs{margin:0;padding-left:1.2em;font-size:22px;color:var(--mute);display:grid;gap:10px}
+.end{align-items:center;justify-content:center;text-align:center}
+.end h2{font-size:92px}
+.end p{font-size:32px;color:var(--mute);margin:20px 0 0}
+.why{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center}
+.why .card{padding:24px 32px}.brand .card{padding:28px 34px}.brand .card p{font-size:24px}.brand .card h3{font-size:34px}.why .card h3{font-size:32px;margin-bottom:10px}.why .card p{font-size:24px}
+.why .house{width:100%;height:auto}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--warm);border-radius:999px;padding:8px 20px;font-size:23px;font-weight:700}
+.brand{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-content:center}
+.brand figure{margin:0;background:var(--warm);border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.brand figure svg{width:100%;max-width:320px;height:auto}
+.explore{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:34px;flex:1;min-height:0}
+.explore .map{width:100%}
+button.badge{cursor:pointer;padding:0}
+button.badge.on,button.badge:hover,button.badge:focus-visible{background:var(--tang);outline:none;transform:translate(-50%,-50%) scale(1.15)}
+.zchips{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:16px}
+.zchips button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 4px;font:700 18px "Noto Sans KR",sans-serif;cursor:pointer;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zchips button.on,.zchips button:hover{background:var(--tang);color:#fff;border-color:var(--tang)}
+.zpanel{background:var(--panel);border-radius:26px;padding:40px;display:flex;flex-direction:column}
+.zpanel .n{font:900 26px "Gothic A1",sans-serif;color:#fff;background:var(--tang);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px}
+.zpanel h3{font-size:46px;margin-bottom:6px}
+.zpanel small{font-size:24px;color:var(--mute);margin-bottom:22px;display:block}
+.zpanel p{font-size:27px;margin:0 0 18px}
+.zpanel .price{margin-top:auto;align-self:flex-start;font-size:22px;font-weight:700;padding:8px 20px;border-radius:999px;background:#fff}
+.zpanel .price.paid{background:var(--straw)}
+[data-logo] svg{width:100%;height:auto;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mark{position:absolute;right:110px;top:74px;width:96px;opacity:.92}
+.logo-slide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.logo-slide figure{margin:0;background:var(--warm);border-radius:28px;height:100%;max-height:600px;display:grid;place-items:center}
+.logo-parts{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.logo-parts li{display:flex;gap:22px;align-items:flex-start;background:var(--panel);border-radius:22px;padding:26px 30px}
+.logo-parts b{flex:none;width:50px;height:50px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font:900 24px "Gothic A1",sans-serif}
+.logo-parts h3{font-size:32px;margin-bottom:6px}
+.logo-parts p{margin:0;font-size:24px;color:var(--mute)}
+.brand-id{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.swatches div{display:flex;flex-direction:column;gap:4px;font-size:21px}
+.swatches i{display:block;height:150px;border-radius:18px;margin-bottom:8px}
+.swatches b{font-size:26px}
+.swatches span{color:var(--mute)}
+.kwt{font-size:28px;margin:38px 0 14px}
+.kws{display:flex;flex-wrap:wrap;gap:12px}
+.kws span{background:#fff;border-radius:999px;padding:10px 24px;font-size:24px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tiles>div{border-radius:22px;aspect-ratio:4/3;display:grid;place-items:center}
+.tiles [data-logo]{width:58%}
+.steps.short li{padding:40px 34px}
+.steps.short h3{font-size:46px;margin-bottom:10px}
+.steps.short p{font-size:25px}
+.notthis{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:27px}
+.notthis span{border-radius:999px;padding:10px 26px}
+.notthis .x{background:var(--panel);color:var(--mute);text-decoration:line-through;text-decoration-color:#b9b2a5}
+.notthis .to{font-weight:700;color:var(--mute);padding:0 4px}
+.notthis .o{background:var(--tang);color:#fff;font-weight:700}
+.pact{display:grid;grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr);align-items:center;gap:20px}
+.pact .side{background:#fff;border-radius:26px;padding:34px 36px;display:flex;flex-direction:column;gap:6px}
+.pact .side.us{outline:4px solid var(--point)}
+.pact small{font-size:21px;color:var(--mute)}
+.pact b{font:800 40px "Gothic A1",sans-serif}
+.pact .side span{font-size:23px;color:var(--mute);line-height:1.5}
+.pact .link{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;color:var(--point);font-size:22px}
+.pact .link svg{width:120px}
+.coop-t{font-size:24px;font-weight:700;margin:0 0 14px}
+.coop-t em{font-style:normal;font-size:18px;color:#fff;background:var(--tang);border-radius:999px;padding:3px 14px;margin-left:8px;vertical-align:middle}
+.coop{background:#fff;border-radius:22px;padding:24px 26px;display:flex;gap:16px;align-items:flex-start}
+.coop>b{flex:none;width:42px;height:42px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font:900 20px "Gothic A1",sans-serif}
+.coop h3{font-size:27px;margin-bottom:4px}
+.coop p{margin:0;font-size:21px;color:var(--mute);line-height:1.45}
+.money b small{display:block;font:400 20px "Noto Sans KR",sans-serif;color:var(--mute);margin-top:2px}
+.vflow{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:v}
+.vflow li{counter-increment:v;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;align-items:start}
+.vflow li::before{content:counter(v);grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font:900 20px "Gothic A1",sans-serif}
+.vflow b{font-size:26px}
+.vflow span{font-size:21px;color:var(--mute);line-height:1.45}
+.eff>div{background:rgba(244,240,232,.1);border:1px solid rgba(244,240,232,.22);border-radius:24px;padding:30px 32px}
+.eff small{font-size:21px;opacity:.75}
+.eff h3{font-size:34px;margin:6px 0 12px;color:#f4f0e8}
+.eff p{margin:0;font-size:22px;line-height:1.55;opacity:.85}
+.profit{display:flex;align-items:center;gap:18px;background:#f4f0e8;color:var(--ink);border-radius:24px;padding:26px 32px}
+.profit .pt{display:flex;flex-direction:column;gap:2px;padding-right:22px;border-right:2px solid var(--line)}
+.profit .pt small{font-size:19px;color:var(--point);font-weight:700}
+.profit .pt b{font:800 28px "Gothic A1",sans-serif}
+.profit .pi{display:flex;flex-direction:column;align-items:center;gap:2px}
+.profit .pi b{font-size:26px}
+.profit .pi span{font-size:19px;color:var(--mute)}
+.profit .plus{font:900 32px "Gothic A1",sans-serif;color:var(--point)}
+.profit .pn{margin-left:auto;font-size:20px;color:var(--mute);line-height:1.5;text-align:right}
+[data-scene] svg{width:100%;height:100%;display:block}
+.takes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.takes figure{margin:0;background:var(--panel);border-radius:18px;overflow:hidden}
+.takes img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.takes figcaption{padding:14px 18px 16px}
+.takes b{display:block;font-size:25px}
+.takes span{display:block;font-size:19px;color:var(--mute);line-height:1.45;margin-top:4px}
+.takes em{font-style:normal;color:var(--point);font-weight:700}
+.promise{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:stretch}
+.promise .pic{margin:0;position:relative;border-radius:26px;overflow:hidden;min-height:0}
+.promise .pic>div{position:absolute;inset:0}
+.promise .pic figcaption{position:absolute;left:18px;bottom:16px;background:rgba(48,50,52,.78);color:#f4f0e8;font-size:19px;padding:6px 16px;border-radius:999px}
+.pr-side{display:flex;flex-direction:column;gap:16px;justify-content:center}
+.pr-why{margin:0;font-size:23px;line-height:1.55;color:var(--ink)}
+.pr-steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pr-steps li{display:flex;gap:18px;align-items:center;background:#fff;border-radius:20px;padding:10px 20px 10px 10px}
+.pr-steps .th{flex:none;width:92px;height:64px;border-radius:12px;overflow:hidden}
+.pr-steps i{flex:none;width:92px;height:64px;border-radius:12px;background:var(--panel);display:grid;place-items:center;font:900 28px "Gothic A1",sans-serif;font-style:normal;color:var(--tang)}
+.pr-steps b{display:block;font:800 30px "Gothic A1",sans-serif}
+.pr-steps span{font-size:21px;color:var(--mute)}
+.pr-steps em{font-style:normal;color:var(--point);font-weight:700}
+.pr-cards{position:absolute;top:18px;left:18px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.pr-cards span{background:#fffaf0;border:2px solid #ddd2bf;border-radius:8px;padding:8px 14px;font-size:19px;transform:rotate(-2deg);box-shadow:0 4px 0 rgba(0,0,0,.06)}
+.pr-cards span:nth-child(2){transform:rotate(1.5deg)}
+.trend{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:28px;align-items:stretch}
+.trend .card{padding:28px 32px;display:flex;flex-direction:column}
+.trend p{margin:auto 0 0;font-size:21px;color:var(--mute);line-height:1.5}
+.trend p em{font-style:normal;font:800 30px "Gothic A1",sans-serif;color:var(--point);margin-right:6px}
+.vbars{display:flex;gap:30px;align-items:flex-end;height:200px;margin:10px 0 16px;padding:0 20px}
+.vbars>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+.vbars i{width:100%;border-radius:12px 12px 4px 4px;background:#cfd6cf;display:block}
+.vbars i.on{background:var(--tang)}
+.vbars b{font:800 26px "Gothic A1",sans-serif}
+.vbars span{font-size:20px;color:var(--mute)}
+.hb{display:grid;grid-template-columns:290px minmax(0,1fr) 50px;gap:16px;align-items:center;font-size:21px;margin-top:12px}
+.hb i{height:26px;border-radius:13px;background:#fff;display:block;overflow:hidden}
+.hb i em{display:block;height:100%;border-radius:13px;background:var(--tang)}
+.hb b{font:800 26px "Gothic A1",sans-serif;text-align:right}
+.tj p{margin-top:18px;color:var(--ink);font-weight:700}
+.dir{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px;font-size:23px}
+.dir span{background:var(--panel);border-radius:999px;padding:10px 22px}
+.dir span.t{background:none;padding:0 6px 0 0;font-weight:700;color:var(--mute)}
+.dir span.on{background:var(--tang);color:#fff}
+#bar{position:fixed;left:0;top:0;height:5px;background:var(--tang);z-index:5;width:0}
+@media(prefers-reduced-motion:no-preference){#bar{transition:width .3s}}
+.nav{position:fixed;right:18px;bottom:16px;z-index:5;display:flex;gap:8px;align-items:center;font:600 15px "Noto Sans KR",sans-serif;color:#fff}
+.nav button{width:46px;height:46px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:20px;cursor:pointer}
+.nav button:hover,.nav button:focus-visible{background:var(--tang);outline:none}
+.nav span{min-width:64px;text-align:center;background:#00000055;border-radius:999px;padding:6px 10px}
+@media print{
+  @page{size:1600px 900px;margin:0}
+  body{overflow:visible;background:#fff}
+  .slide{position:relative;left:auto;top:auto;transform:none;opacity:1;visibility:visible;break-after:page;page-break-after:always}
+  .nav,#bar{display:none}
+}
+.insta{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:34px;align-items:center}
+.insta figure{margin:0;text-align:center}
+.insta figure img{height:560px;width:auto;display:block}
+.insta figcaption{font-size:19px;color:var(--mute);margin-top:10px}
+.insta .plan h3{font-size:26px;margin:0 0 12px;display:flex;align-items:baseline;gap:12px}
+.insta .plan h3 small{font-size:18px;color:var(--mute);font-weight:400}
+.insta .plan ol{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:9px;font-size:21px;line-height:1.35}
+.insta .plan ol li{display:flex;gap:12px;align-items:baseline}
+.insta .plan ol b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:15px}
+.insta .plan ol.st b{background:var(--point)}
+.insta .plan ol span{color:var(--mute);font-size:18px}
+.insta .rule{font-size:19px;color:var(--mute);border-top:2px solid var(--line);padding-top:14px;line-height:1.6}
+.insta .rule b{color:var(--ink)}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.four article{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.four .ph{position:relative;height:172px;overflow:hidden;background:var(--panel)}
+.four .ph iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.four .tx{padding:16px 20px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.four .v{font-size:32px;font-weight:800;letter-spacing:-.5px}
+.four .where{font-size:18px;color:var(--mute);display:flex;align-items:center;gap:6px}
+.four .where i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:inline-grid;place-items:center;font-size:13px;font-weight:700}
+.four p{font-size:19px;line-height:1.45;margin:0;flex:1;word-break:keep-all}
+.four .tag{align-self:flex-start;font-size:17px;font-weight:700;border-radius:999px;padding:4px 14px;background:var(--panel)}
+.four .tag.pay{background:var(--ink);color:#fff}
+.collab{margin-top:18px;background:#fff;border-radius:20px;padding:16px 24px;display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:18px;align-items:center}
+.collab h3{font-size:21px;margin:0;line-height:1.3}
+.collab h3 small{display:block;font-size:15px;color:var(--mute);font-weight:400;margin-top:4px}
+.collab ol{display:contents;list-style:none}
+.collab li{font-size:17px;line-height:1.4;display:flex;gap:10px;align-items:flex-start}
+.collab li b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font-size:14px}
+.collab li em{font-style:normal;font-size:14px;color:var(--mute);display:block}
+.agent{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center}
+.agent .shots{display:flex;gap:18px}
+.agent .shots figure{margin:0;text-align:center}
+.agent .shots img{height:470px;width:auto;display:block;border-radius:20px;box-shadow:0 10px 28px rgba(0,0,0,.14)}
+.agent figcaption{font-size:18px;color:var(--mute);margin-top:10px}
+.agent .ag-why{font-size:22px;line-height:1.55;margin:0 0 18px;word-break:keep-all}
+.agent .ag-why b{color:var(--point)}
+.agent .ag-flow{list-style:none;margin:0 0 20px;padding:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.agent ol.ag-flow li{background:var(--panel);border-radius:999px;padding:7px 15px;font-size:18px;font-weight:700;line-height:1.3;margin:0}
+.agent ol.ag-flow li.arr{background:none;padding:0;color:var(--mute);font-weight:400}
+.agent .ag-admin{margin:0}
+.agent .ag-admin img{width:100%;display:block;border-radius:14px;border:2px solid var(--line)}
+.agent .ag-admin figcaption{text-align:left}
+.agent .ag-fall{margin:16px 0 0;font-size:18px;color:var(--mute);border-top:2px solid var(--line);padding-top:12px;word-break:keep-all}
+.agent .ag-fall b{color:var(--ink)}
+.why7 .card{padding:18px 28px}.why7 .card h3{font-size:28px!important;margin-bottom:6px}.why7 .card p{font-size:21px!important}.why7 .card small{font-size:17px}
+.why7 .chips span{font-size:19px;padding:5px 16px}.why7 .simple{max-width:600px}
+.goalband{background:#fff;border-radius:22px;padding:16px 28px;display:grid;grid-template-columns:auto auto;gap:8px 36px;align-items:center;outline:3px solid var(--point)}
+.goalband .gl small{display:block;font-size:16px;color:var(--tangink);font-weight:700}
+.goalband .gl b{font-size:27px}
+.gsteps{list-style:none;margin:0;padding:0;display:flex;gap:8px;align-items:center;justify-self:end}
+.gsteps li{background:var(--panel);border-radius:999px;padding:6px 14px;font-size:20px}
+.gsteps li:last-child{background:var(--tang);color:#fff}
+.gsteps li b{font-size:15px;margin-right:6px;opacity:.75}
+.gnot{grid-column:1/-1;margin:0;font-size:19px;color:var(--mute)}
+.gnot s{text-decoration-color:#b9b2a5}.gnot b{color:var(--ink)}
+.four .ph.duo{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.four .ph.duo img{width:100%;height:100%;object-fit:cover;display:block}
+.takeline{margin:-6px 0 14px;font-size:21px;color:var(--mute)}.takeline b{color:var(--ink)}
+.four .v small{font-size:15px;font-weight:700;color:var(--tangink);margin-left:10px;letter-spacing:0;vertical-align:middle}
+.ls11{gap:32px}.ls11 figure{height:330px;max-height:none}
+.ls11 .logo-parts{gap:10px}.ls11 .logo-parts li{padding:14px 22px;gap:16px}.ls11 .logo-parts b{width:38px;height:38px;font-size:19px}
+.ls11 .logo-parts h3{font-size:24px;margin-bottom:2px}.ls11 .logo-parts p{font-size:19px;line-height:1.45}
+.bguide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px}
+.bg-col{background:var(--panel);border-radius:20px;padding:16px 24px}
+.bg-col h3{font-size:19px;color:var(--mute);margin:0 0 10px}
+.sw{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sw li{display:flex;flex-direction:column;gap:2px;font-size:17px}
+.sw i{display:block;height:58px;border-radius:12px;margin-bottom:6px}
+.sw span{font-size:15px;color:var(--mute);font-family:monospace}
+.fs{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.fs li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.fs li:last-child{border:0}
+.fs span{font-size:26px}.fs small{font-size:15px;color:var(--mute);white-space:nowrap}
+.posters{display:grid;grid-template-columns:834px minmax(0,1fr);gap:48px;align-items:center}
+.posters .pair{display:flex;gap:24px}
+.posters figure{margin:0;text-align:center}
+.posters img{height:540px;width:405px;display:block;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.posters figcaption{font-size:20px;margin-top:12px;font-weight:700}
+.posters dl{margin:0;display:grid;gap:18px}
+.posters dt{font-size:24px;font-weight:800;margin-bottom:4px}
+.posters dd{margin:0;font-size:21px;color:var(--mute);line-height:1.5;word-break:keep-all}
+.promo{display:flex;gap:22px;align-items:center;justify-content:center;flex-direction:row}
+.promo figure{margin:0;text-align:center}
+.promo img{height:470px;width:auto;display:block;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.promo figcaption{font-size:20px;font-weight:700;margin-top:12px}
+.promo .todo>div{height:470px;width:250px;border:3px dashed #b9b2a5;border-radius:18px;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:20px;color:var(--mute);font-size:22px}
+.promo .todo b{color:var(--point);font-size:24px}
+.nav .t{background:var(--point)}
+.promo2{gap:18px;justify-content:center}
+.pr-row{display:flex;gap:22px;justify-content:center;align-items:flex-end}
+.pr-row figure{margin:0;text-align:center}
+.pr-row img{height:300px;width:auto;display:block;box-shadow:0 8px 22px rgba(0,0,0,.15)}
+.pr-row.sm img{height:190px;border-radius:8px}
+.pr-row figcaption{font-size:18px;font-weight:700;margin-top:8px}
+.vs2{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:26px;align-items:center}
+.vs2>div{background:var(--panel);border-radius:26px;padding:26px 34px;display:flex;flex-direction:column;gap:6px}
+.vs2>div.us{background:var(--warm);outline:4px solid var(--point)}
+.vs2 small{font-size:22px;color:var(--mute);font-weight:700}
+.vs2 b{font:800 36px "Gothic A1",sans-serif}
+.vs2 span{font-size:24px;color:var(--mute)}
+.vs2 i,.flow2 i{font-style:normal;font:800 44px "Gothic A1",sans-serif;color:var(--tang)}
+.flow2{display:flex;align-items:center;gap:20px}
+
+.ic{width:64px;height:64px;flex:none;color:var(--ink)}
+.vs2>div,.flow2>div{flex-direction:row!important;align-items:center;gap:22px!important}
+.vs2 p,.flow2 p{margin:0;display:flex;flex-direction:column;gap:4px}
+.flow2 .ic{width:46px;height:46px}
+.flow2 div.now .ic{color:#fff}.flow2 div.now .ic path[stroke]{stroke:#f4c7ca}
+.vs2 .us .ic{color:var(--point)}
+.gb{position:absolute;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--point);color:#fff;display:grid;place-items:center;font:900 19px/1 "Gothic A1",sans-serif;border:3px solid #fff;box-shadow:0 4px 10px #0003}
+.rt{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.rt li{display:flex;flex-direction:column;align-items:center;text-align:center;font-size:20px;font-weight:700;line-height:1.25}
+.rt li b{width:32px;height:32px;border-radius:50%;background:var(--point);color:#fff;display:grid;place-items:center;font:900 16px "Gothic A1",sans-serif;margin-bottom:4px}
+.rt li span{font-size:14px;font-weight:400;color:var(--mute);margin-top:2px}
+.plan{position:relative;width:1380px;height:600px;margin:0 auto}
+.plan .wall{position:absolute;left:230px;top:0;right:0;bottom:0;border:12px dashed #6c6f75;border-radius:20px;background:#e8e1d2}
+.plan .gate{position:absolute;left:218px;top:440px;width:36px;height:110px;background:#f4f0e8}
+.plan .gate i{position:absolute;left:8px;width:20px;height:22px;border-radius:5px;background:#56595e}.plan .gate i:first-child{top:0}.plan .gate i:nth-child(2){bottom:0}
+.plan .gate s{position:absolute;left:15px;top:22px;width:6px;height:66px;background:#a5743f;border-radius:3px}.plan .gate s:last-child{left:16px;background:#a8343c;transform:rotate(-12deg)}
+.plan .tag-h{position:absolute;font-size:16px;font-weight:700;color:var(--mute);background:#e8e1d2;padding:0 8px}
+.plan .tag-h.a{left:268px;top:10px}.plan .tag-h.b{left:830px;top:276px}
+.rm{position:absolute;background:#fff;border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 6px 16px rgba(48,50,52,.1)}
+.rm.ra{border-top:12px solid #303234}.rm.rb2{border-top:12px solid #41594a}
+.rm.yard{background:#ddd3bf;border-radius:120px/80px;padding:30px 70px;justify-content:center;box-shadow:none}
+.rm.out{background:#fffdf8;border:2px dashed #b9b2a5;box-shadow:none}
+.rh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rh b{min-width:38px;height:38px;padding:0 8px;border-radius:19px;background:var(--point);color:#fff;display:grid;place-items:center;font:900 18px "Gothic A1",sans-serif}
+.rh h3{font-size:28px;margin:0}.rh small{font-size:16px;color:var(--mute);width:100%}
+.rb{display:flex;gap:14px;align-items:center;flex:1}
+.rb img{width:118px;height:88px;object-fit:cover;border-radius:10px;flex:none}
+.rb p{margin:0;display:flex;flex-direction:column;gap:2px;font-size:20px;line-height:1.35}
+.rm em{font-style:normal;align-self:flex-start;font-size:17px;font-weight:700;padding:3px 14px;border-radius:999px;background:#f4f0e8}
+.rm.ra .rb img{width:86px;height:64px}
+.rm em.paid{background:var(--ink);color:#fff}
+.stat2{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.stat2>div{display:flex;align-items:center;gap:22px;border-top:3px solid var(--line);padding-top:16px}
+.stat2 b{font:900 64px/1 "Gothic A1",sans-serif;color:var(--tangink);letter-spacing:-1px}
+.stat2 span{font-size:22px;line-height:1.4}
+.stat2 em{font-style:normal;font-size:18px;color:var(--mute)}
+.flow2 div{flex:1;display:flex;border-radius:22px;padding:20px 26px;border:3px solid var(--line)}
+.flow2 div.now{background:var(--tang);border-color:var(--tang);color:#fff}
+.flow2 small{display:block;font-size:20px;opacity:.75;margin-bottom:4px}
+.flow2 b{font:800 32px "Gothic A1",sans-serif}
+.camp{margin-top:28px;background:#fff;border-radius:22px;padding:22px 30px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 28px;align-items:center;outline:3px solid var(--point)}
+.camp small{grid-column:1/-1;font-size:19px;color:var(--tangink);font-weight:700}
+.camp b{font:800 32px "Gothic A1",sans-serif}
+.camp span{font-size:21px;color:var(--mute);line-height:1.45}
+.camp em{font-style:normal;font-size:22px;font-weight:700;text-align:right;line-height:1.45}
+
+.stp{opacity:0;translate:0 26px;transition:opacity .55s ease var(--d,0s),translate .55s ease var(--d,0s),scale .45s ease var(--d,0s)}
+.stp.shown{opacity:1;translate:0 0}
+.stp.pop{translate:none;scale:.3}.stp.pop.shown{scale:1}
+.stp.bar{translate:none;scale:0 1;transform-origin:left}.stp.bar.shown{scale:1 1}
+.stp.fade{translate:none}
+.stp.keep{opacity:1;translate:none}
+.agent2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:90px;align-items:center;justify-content:center}
+.agent2 figure{margin:0;text-align:center}
+.agent2 img{height:600px;width:400px;display:block;border-radius:24px;box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.agent2 figcaption{font-size:18px;color:var(--mute);margin-top:10px}
+.agent2 .ag-why{font-size:32px;line-height:1.5;margin:0 0 30px;word-break:keep-all}
+.agent2 .ag-why b{color:var(--point)}
+.agent2 .ag-flow{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.agent2 .ag-flow li{display:flex;align-items:center;gap:20px;background:var(--panel);border-radius:20px;padding:16px 24px;font-size:32px;font-weight:700;margin:0}
+.agent2 .ag-flow li b{flex:none;width:48px;height:48px;border-radius:50%;background:var(--tang);color:#fff;display:grid;place-items:center;font-size:24px}
+.pr-home{position:absolute;inset:0;background:var(--basalt);color:#f4f0e8;display:flex;align-items:center;justify-content:center;gap:120px;z-index:2}
+.pr-home video{height:800px;width:400px;border-radius:36px;border:8px solid #111;background:#f4f0e8;object-fit:cover}
+.pr-home h3{font-size:56px;line-height:1.3;font-weight:800;margin:0 0 44px;color:inherit}
+.pr-home .qr{display:flex;align-items:center;gap:36px}
+.pr-home .qr img{width:300px;height:300px;border-radius:18px;display:block}
+.pr-home .qr p{margin:0;display:flex;flex-direction:column;gap:8px}
+.pr-home .qr b{font-size:32px}.pr-home .qr span{font-size:26px;color:#d8d4cb}
+.stp.drop{translate:0 -70px;transition-timing-function:cubic-bezier(.34,1.7,.6,1)}.stp.drop.shown{translate:0 0}
+.jbar{width:240px;height:12px;border-radius:6px;background:#a8343c;margin:6px auto 18px}
+.pr-steps li em{background:linear-gradient(#f4c7ca,#f4c7ca) no-repeat 0 92%/0% 34%;transition:background-size .7s ease 1.1s}
+.pr-steps li.shown em{background-size:100% 34%}
+@media(prefers-reduced-motion:reduce){.stp{transition:opacity .2s;translate:none;scale:none}}
+@media print{.stp{opacity:1;translate:none;scale:none}.pr-home{display:none}}
+
+:root{--band:0px}
+body.subs{background:#111}
+body.subs .slide{top:calc((100% - var(--band)) / 2)}
+#subs{position:fixed;left:0;right:0;bottom:0;height:var(--band);display:none;align-items:center;justify-content:center;pointer-events:none;z-index:6}
+body.subs #subs{display:flex}
+#subs p{margin:0;text-align:center;color:#fff;font:500 calc(var(--band) * .3)/1.3 "Malgun Gothic",Gulim,sans-serif;text-shadow:0 0 3px #000,0 2px 6px #000}
+body.subs .nav{bottom:calc(var(--band) + 8px)}
+@media print{#subs{display:none!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <pattern id="bsD" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#5b5e62"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#1b1c1e"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#1b1c1e"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#1b1c1e"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#1b1c1e"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#1b1c1e"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#1b1c1e"/><circle cx="12" cy="8" r=".6" fill="#7a7d82"/><circle cx="21" cy="17" r=".5" fill="#7a7d82"/><circle cx="7" cy="20" r=".6" fill="#7a7d82"/></pattern>
+  <pattern id="bsL" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#9a9c9f"/><ellipse cx="4" cy="5" rx="1.9" ry="1.3" fill="#5d5f62"/><ellipse cx="16" cy="3" rx="1.1" ry=".8" fill="#5d5f62"/><ellipse cx="23" cy="12" rx="2.1" ry="1.5" fill="#5d5f62"/><ellipse cx="9" cy="14" rx="1.3" ry="1" fill="#5d5f62"/><ellipse cx="18" cy="21" rx="1.7" ry="1.2" fill="#5d5f62"/><ellipse cx="4" cy="24" rx="1" ry=".8" fill="#5d5f62"/><circle cx="12" cy="8" r=".6" fill="#d0d1d3"/><circle cx="21" cy="17" r=".5" fill="#d0d1d3"/></pattern>
+</defs></svg>
+<template id="houseT">
+    <svg class="house" viewBox="0 0 800 470" role="img" aria-label="나무 그늘 아래 돌담 올레로 들어와 정낭을 지나, 청록 함석지붕 밖거리와 주황 지붕 안거리가 마주 보는 눌굽 마당, 정지와 고팡을 거쳐 다시 정낭으로 나가는 구옥 팝업 동선">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6df"/><stop offset="1" stop-color="#f4f0e8"/></linearGradient>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe6cf"/><stop offset="1" stop-color="#d6c29a"/></linearGradient>
+        <linearGradient id="tin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b8573"/><stop offset="1" stop-color="#41594a"/></linearGradient>
+        <linearGradient id="org" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55585b"/><stop offset="1" stop-color="#303234"/></linearGradient>
+      </defs>
+      <rect width="800" height="470" fill="url(#sky)"/>
+      <path d="M0 150 Q190 70 400 64 Q610 70 800 150 L800 190 L0 190Z" fill="#c9d8c4"/>
+      <path d="M0 190 L800 190 L800 470 L0 470Z" fill="#e8e1d2"/>
+      <g fill="#7fa06a"><circle cx="760" cy="130" r="62"/><circle cx="700" cy="105" r="46"/></g>
+      <path d="M70 175 Q400 150 730 175 L745 405 Q400 425 55 405Z" fill="none" stroke="#7a7d82" stroke-width="16" stroke-linecap="round" stroke-dasharray="20 7"/>
+      <ellipse cx="400" cy="320" rx="178" ry="64" fill="#d6cfbf"/>
+      <ellipse cx="372" cy="322" rx="70" ry="18" fill="#bfb7a6" opacity=".7"/>
+      <rect x="120" y="225" width="185" height="62" fill="#f6f2ea"/>
+      <rect x="120" y="279" width="185" height="8" fill="#c9c2b4"/>
+      <rect x="192" y="243" width="38" height="44" fill="#c9d3c8" stroke="#8a9795" stroke-width="3"/>
+      <rect x="248" y="242" width="40" height="22" fill="#5b6168" stroke="#ffffff" stroke-width="3"/>
+      <path d="M106 230 L320 230 L302 196 L124 196Z" fill="url(#tin)"/>
+      <path d="M136 198 L132 229 M154 198 L152 229 M172 198 L171 229 M190 198 L190 229 M208 198 L208 229 M226 198 L226 229 M244 198 L245 229 M262 198 L264 229 M280 198 L283 229 M296 198 L301 229" stroke="#364b3e" stroke-width="2"/>
+      <rect x="485" y="212" width="230" height="76" fill="#efe9de"/>
+      <rect x="485" y="280" width="230" height="8" fill="#c9c2b4"/>
+      <rect x="500" y="228" width="136" height="52" fill="url(#glow)"/>
+      <path d="M500 240 L536 228 L572 240 L608 228 L636 238" stroke="#8d6a32" stroke-width="3" fill="none"/>
+      <path d="M545 228 L545 280 M590 228 L590 280" stroke="#ffffff" stroke-width="4"/>
+      <rect x="652" y="244" width="40" height="44" fill="#8d6a32"/>
+      <circle cx="684" cy="267" r="2.5" fill="#f6dfb0"/>
+      <path d="M466 216 L734 216 L712 176 L488 176Z" fill="url(#org)"/>
+      <path d="M512 178 L508 215 M536 178 L534 215 M560 178 L559 215 M584 178 L584 215 M608 178 L608 215 M632 178 L633 215 M656 178 L658 215 M680 178 L683 215 M702 178 L707 215" stroke="#222326" stroke-width="2"/>
+      <path d="M455 272 C445 230 440 200 430 180" stroke="#7a6146" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <g fill="#6f9a5c"><circle cx="420" cy="170" r="44"/><circle cx="380" cy="190" r="34"/><circle cx="462" cy="186" r="32"/></g>
+      <g fill="#9cbf7f"><circle cx="404" cy="160" r="20"/><circle cx="446" cy="172" r="14"/></g>
+      <rect x="350" y="328" width="66" height="8" rx="2" fill="#c9a26a"/>
+      <rect x="354" y="336" width="5" height="10" fill="#8d6a32"/><rect x="407" y="336" width="5" height="10" fill="#8d6a32"/>
+      <rect x="330" y="328" width="18" height="18" fill="#a8343c"/><rect x="420" y="330" width="18" height="16" fill="#a8343c"/>
+      <circle cx="702" cy="362" r="26" fill="#7fa06a" opacity=".7"/>
+      <g fill="#a8343c"><circle cx="700" cy="352" r="7"/><circle cx="716" cy="366" r="6"/><circle cx="688" cy="372" r="6"/></g>
+      <rect x="360" y="380" width="13" height="58" rx="3" fill="#6c6f75"/>
+      <rect x="427" y="380" width="13" height="58" rx="3" fill="#6c6f75"/>
+      <line x1="373" y1="394" x2="427" y2="394" stroke="#a8343c" stroke-width="6" stroke-linecap="round"/>
+      <line x1="373" y1="409" x2="427" y2="409" stroke="#a88a55" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+      <line x1="373" y1="424" x2="427" y2="424" stroke="#a88a55" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+      <path d="M400 440 C392 455 330 452 250 470" fill="none" stroke="#d6cfbf" stroke-width="20" stroke-linecap="round"/>
+      <g fill="#5f8a4f" opacity=".95"><circle cx="190" cy="470" r="48"/><circle cx="130" cy="448" r="40"/><circle cx="80" cy="470" r="36"/></g>
+      <g font-family="Noto Sans KR,sans-serif" font-size="17" font-weight="700" fill="#303234">
+        <text x="212" y="316" text-anchor="middle">밖거리</text>
+        <text x="600" y="316" text-anchor="middle">안거리</text>
+        <text x="568" y="270" text-anchor="middle" font-size="14">정지</text>
+        <text x="400" y="312" text-anchor="middle">눌굽</text>
+        <text x="672" y="238" text-anchor="middle" font-size="14">고팡</text>
+        <text x="460" y="420">정낭</text>
+        <text x="460" y="438" font-size="13" font-weight="400" fill="#5d5f63">들어오고 나가는 문</text>
+        <text x="262" y="456">돌담 올레</text>
+      </g>
+    </svg>
+</template>
+
+<main id="deck">
+
+<section data-sec="5" class="slide sky nomark" aria-label="표지">
+  <div class="cover" style="flex:1;padding:0">
+    <div>
+      <span class="tag">제주 콘텐츠 AI 부트캠프 3기 · DDA 기업 과제</span>
+      <div data-logo role="img" aria-label="눌굽" style="width:330px;margin:6px 0 30px"></div>
+      <h1><span class="sr">눌굽, </span><span style="white-space:nowrap">제주가 쌓이는 집</span></h1>
+      <p class="mean">제주 구옥 복합 문화 팝업</p>
+      <p>제주 구옥 한 채를 걸으며 만들고, 맛보고, 약속을 걸고,<br>다시 제주에 오겠다는 마음을 품고 돌아가는 행사</p>
+    </div>
+    <div data-house></div>
+  </div>
+</section>
+
+<section data-sec="20" class="slide" aria-label="기획 배경">
+  <span class="k">1 · 기획 배경</span>
+  <h2>사지 않으면 남는 게 없던 박람회</h2>
+  <div class="grow" style="justify-content:center;gap:30px">
+    <div class="vs2">
+      <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h30l-2.5 25h-25z"/><path d="M17 17v-4a7 7 0 0 1 14 0v4"/><circle cx="19" cy="27" r="2"/><circle cx="29" cy="35" r="2"/><path d="M30 25 18 37"/></svg><p><small>기대하고 간 제주 박람회</small><b>보고, 비교하고, 사는 곳</b><span>사지 않으면 손에도 기억에도 남는 게 없음</span></p></div>
+      <i>→</i>
+      <div class="us"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22 24 8l19 14"/><path d="M10 19v22h28V19"/><path d="M20 41V30h8v11"/><path d="M14 30h4M30 30h4" stroke="#a8343c"/></svg><p><small>이번 기획</small><b>겪고, 만들고, 약속하는 곳</b><span>사지 않아도 손에 하나, 기억에 하나</span></p></div>
+    </div>
+    <div class="flow2">
+      <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h30l-2.5 25h-25z"/><path d="M17 17v-4a7 7 0 0 1 14 0v4"/><circle cx="19" cy="27" r="2"/><circle cx="29" cy="35" r="2"/><path d="M30 25 18 37"/></svg><p><small>예전</small><b>사서 가져가기</b></p></div><i>→</i>
+      <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38 28 20"/><path d="M24 12l12 12 5-5-12-12z"/><path d="M8 40l4 0 0-4"/></svg><p><small>지금</small><b>만들어 가져가기</b></p></div><i>→</i>
+      <div class="now"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10v32M42 10v32"/><path d="M6 18h36" stroke="#a8343c" stroke-width="4"/><rect x="18" y="20" width="12" height="17" rx="2"/><path d="M24 25.5c-1.5-2.5-5 0-2.5 2.5L24 30l2.5-2c2.5-2.5-1-5-2.5-2.5z" fill="currentColor" stroke="none"/></svg><p><small>앞으로</small><b>나를 넣어 가져가기</b></p></div>
+    </div>
+    <div class="stat2">
+      <div><b>70곳</b><span>제주 로컬브랜드가 팝업으로<br><em>2026 하반기 넉 달 동안 5번</em></span></div>
+    </div>
+  </div>
+  <p class="src">출처: 제주 로컬브랜드 팝업 보도(제민일보 외, 2026.8~10). 자세한 수치는 부록</p>
+</section>
+
+<section data-sec="15" class="slide warm" aria-label="구옥을 고른 이유">
+  <span class="k">2 · 기획 목표</span>
+  <h2>제주 이야기를 담을 그릇으로 구옥을 골랐습니다</h2>
+  <div class="grow" style="justify-content:center;gap:22px">
+    <div class="why why7">
+      <div class="simple" style="position:relative"><div data-house></div><span class="gb" style="left:29%;top:92%">1</span><span class="gb" style="left:45%;top:84%">2</span><span class="gb" style="left:55%;top:84%">7</span><span class="gb" style="left:72%;top:38%">3</span><span class="gb" style="left:26%;top:40%">3</span><span class="gb" style="left:71%;top:53%">4</span><span class="gb" style="left:47%;top:62%">5</span><span class="gb" style="left:88%;top:56%">6</span></div>
+      <div style="display:grid;gap:16px">
+        <div class="card" style="background:#fff"><small>생각 1</small><h3>구조가 곧 동선</h3><p style="margin-bottom:12px">집 한 채가 그대로 관람 순서. 번호를 따라 걷습니다.</p><ol class="rt"><li><b>1</b>올레<span>돌담 골목</span></li><li><b>2</b>정낭<span>들어가는 문</span></li><li><b>3</b>두 채<span>안거리·밖거리 공방</span></li><li><b>4</b>정지<span>맛보는 부엌</span></li><li><b>5</b>눌굽<span>쉬는 마당</span></li><li><b>6</b>고팡<span>담아 가는 곳간</span></li><li><b>7</b>정낭<span>약속 걸고 나감</span></li></ol></div>
+        <div class="card" style="background:#fff"><small>생각 2</small><h3>공간마다 이야기 소재</h3><p>이름과 쓰임이 분명한 공간마다 체험과 프로그램을 하나씩 둡니다.</p></div>
+      </div>
+    </div>
+    <div class="goalband">
+      <div class="gl"><small>목표</small><b>구옥을 걸어 본 기억이, 다시 올 마음이 되게</b></div>
+      <ol class="gsteps"><li><b>방문</b>들어가고</li><li><b>체험</b>겪고</li><li><b>기억</b>남기고</li><li><b>재방문</b>다시 오기로</li></ol>
+      <p class="gnot"><s>여행 코스 제안</s> · <s>할인 판매 부스</s> 대신 <b>구옥 한 채를 직접 겪는 행사</b></p>
+    </div>
+  </div>
+</section>
+
+<section data-sec="10" class="slide warm" aria-label="재방문 근거">
+  <span class="k">3 · 재방문 근거</span>
+  <h2>제주는 다시 오는 여행지입니다</h2>
+  <div class="row c2 grow" style="align-content:center;gap:40px">
+    <div class="card" style="padding:44px"><div class="num">90.1%</div><h3 style="margin-top:14px">최근 3년 안에 다시 찾음</h3><p>내국인 관광객 10명 중 9명. 전년보다 3.6%p 올랐습니다.</p></div>
+    <div class="card" style="padding:44px"><div class="num">95.2%</div><h3 style="margin-top:14px">다시 오고 싶음</h3><p>재방문 의향. 다시 올 마음은 이미 충분합니다.</p></div>
+  </div>
+  <div class="camp"><small>제주도도 같은 방향</small><b>「제주와의 약속」</b><span>제주특별자치도 · 제주관광공사가 2024년부터 운영하는, 관광객이 제주와 약속을 맺는 캠페인</span><em>눌굽은 그 약속을 정낭에 직접 걸고,<br>"구옥의 기억"이라는 다시 올 이유를 더합니다</em></div>
+  <p class="src" style="margin-top:18px">출처: 제주특별자치도·제주관광공사 「2025 제주 방문관광객 실태조사」(2026년 3월 발표) 언론 보도 · 「제주와의 약속」 서약 이벤트(서울신문, 2025.2)</p>
+</section>
+
+<section data-sec="15" class="slide nomark" aria-label="브랜드">
+  <span class="k">4 · 브랜드</span>
+  <h2>눌굽, 제주가 쌓이는 집</h2>
+  <div class="grow" style="gap:18px;justify-content:center">
+  <div class="logo-slide ls11">
+    <figure><div data-logo data-full style="width:270px"></div></figure>
+    <ol class="logo-parts">
+      <li><b>1</b><div><h3>이름 · 눌굽</h3><p>제주 집에서 거둔 곡식(눌)을 쌓아 두던 자리. 이번엔 제주와 여행의 기억이 쌓입니다.</p></div></li>
+      <li><b>2</b><div><h3>하나로 이은 ㅜ, 동백 빛 기둥</h3><p>두 글자를 한 지붕처럼 잇고, 짧은 기둥 두 개만 동백 빛으로 칠했습니다.</p></div></li>
+      <li><b>3</b><div><h3>마주 보는 두 채</h3><p>밖거리와 안거리, 현무암 돌담, 그 사이 동백 한 송이를 픽토그램으로.</p></div></li>
+    </ol>
+  </div>
+  <div class="bguide">
+    <div class="bg-col"><h3>컬러 · 돌담과 동백</h3><ul class="sw">
+      <li><i style="background:#303234"></i><b>현무암 먹</b><span>#303234</span></li>
+      <li><i style="background:#41594a"></i><b>동백잎</b><span>#41594a</span></li>
+      <li><i style="background:#a8343c"></i><b>동백 꽃</b><span>#a8343c</span></li>
+      <li><i style="background:#f4f0e8;outline:2px solid var(--line)"></i><b>한지</b><span>#f4f0e8</span></li>
+    </ul></div>
+    <div class="bg-col"><h3>서체 · 모두 구글 폰트</h3><ul class="fs">
+      <li><span style="font-family:'Diphylleia',serif">제주가 쌓이는 집</span><small>슬로건 · Diphylleia</small></li>
+      <li><span style="font-family:'Hahmlet',serif;font-weight:800">정낭에 거는 약속</span><small>제목 · Hahmlet</small></li>
+      <li><span style="font-family:'Gowun Dodum',sans-serif">번호를 따라 구옥 한 채를 걷습니다</span><small>본문 · Gowun Dodum</small></li>
+    </ul></div>
+  </div>
+  </div>
+</section>
+
+<section data-sec="20" class="slide warm" aria-label="공간 배치도">
+  <span class="k">5 · 동선과 프로그램</span>
+  <h2 style="margin-bottom:6px">어디서 무엇을 하나요</h2>
+  <p class="takeline"><b>번호를 따라 구옥 한 채를 걸어요</b> · 위에서 내려다본 배치도, 돌담 안이 눌굽 팝업</p>
+  <div class="grow" style="justify-content:center"><div class="plan">
+    <div class="wall"></div><div class="gate"><i></i><i></i><s></s><s></s></div>
+    <span class="tag-h a">안거리 · 정지와 고팡이 딸린 큰 채</span><span class="tag-h b">밖거리 · 마주 보는 작은 채</span>
+<div class="rm out" style="left:0;top:150px;width:205px;height:200px"><div class="rh"><b>1</b><h3>올레</h3><small>돌담 골목</small></div><div class="rb"><p><span>웰컴티</span><span>번호 팸플릿 받기</span></p></div><em class="">무료</em></div><div class="rm out" style="left:0;top:372px;width:205px;height:218px"><div class="rh"><b>2·7</b><h3>정낭</h3><small>들어가는 문 · 약속 걸고 나감</small></div><div class="rb"><p><span>나갈 때 정낭 엽서에</span><span>약속 적어 걸기</span></p></div><em class="">무료</em></div><div class="rm ra" style="left:258px;top:36px;width:300px;height:212px"><div class="rh"><b>4</b><h3>정지</h3><small>맛보는 부엌</small></div><div class="rb"><p><span>협업 가게 한정 메뉴 한 입</span><span>과즐 · 오메기떡 · 귤주스</span></p></div><em class="paid">판매</em></div><div class="rm ra" style="left:572px;top:36px;width:430px;height:212px"><div class="rh"><b>3</b><h3>안거리 공방</h3><small>두 채 공방 · 큰 채</small></div><div class="rb"><img src="images/jeongnang-keyring.webp" alt=""><p><span>정낭 키링 만들기</span><span>막대를 끼웠다 뺐다</span></p></div><em class="">무료</em></div><div class="rm ra" style="left:1016px;top:36px;width:340px;height:212px"><div class="rh"><b>6</b><h3>고팡</h3><small>담아 가는 곳간</small></div><div class="rb"><p><span>협업 가게 포장 디저트</span><span>3월 제철 밭작물 꾸러미</span></p></div><em class="paid">판매</em></div><div class="rm yard" style="left:258px;top:282px;width:540px;height:290px"><div class="rh"><b>5</b><h3>눌굽</h3><small>쉬는 마당</small></div><div class="rb"><p><span>지난 회차 약속 전시 · 내 약속 찾기</span><span>QR로 체험 접수 · 현장 대기</span></p></div><em class="">무료</em></div><div class="rm rb2" style="left:820px;top:300px;width:536px;height:272px"><div class="rh"><b>3</b><h3>밖거리 공방</h3><small>두 채 공방 · 작은 채</small></div><div class="rb"><img src="images/basalt-diffuser.webp" alt=""><p><span>돌담 현무암 방향제 만들기</span><span>마블 화분 · 이끼 · 향 오일</span></p></div><em class="paid">2만 원</em></div>
+  </div></div>
+</section>
+
+<section data-sec="15" class="slide warm" aria-label="정낭에 거는 약속">
+  <span class="k">동선과 프로그램 · 정낭에 거는 약속</span>
+  <h2>정낭으로 들어오고, 약속을 걸고 나갑니다</h2>
+  <div class="promise grow">
+    <figure class="pic"><div data-scene="1"></div><div class="pr-cards"><span>내년 봄, 다시 올게요</span><span>다음엔 엄마랑 올게요</span><span>귤 딸 때 또 올게요</span></div><figcaption>정낭, 나가는 문 · 하나둘 걸린 종이 약속</figcaption></figure>
+    <div class="pr-side">
+      <p class="pr-why"><b>정낭</b>은 막대로 집주인이 있는지 알리던 제주의 대문. 눌굽은 나가는 길의 막대 하나를 <b>방문객의 약속</b>으로 바꿉니다.</p>
+      <div class="jn mini" id="jn"></div>
+      <ol class="pr-steps">
+        <li><div class="th" data-scene="0"></div><div><b>적고</b><span>나가기 전, 정낭 엽서(종이 막대)에 <em>나만의</em> 다음 제주 여행 약속을</span></div></li>
+        <li><i>2</i><div><b>걸고</b><span>나가는 문, 정낭 막대에 직접</span></div></li>
+        <li><i>3</i><div><b>쌓이고, 다시 찾고</b><span>약속은 다음 회차 눌굽에 전시. 다시 와서 <em>내 약속을 찾아요</em>, 제주가 쌓이는 집</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section data-sec="20" class="slide" aria-label="체험 접수 에이전트">
+  <span class="k">6 · 운영 · AI 체험 접수 에이전트</span>
+  <h2>체험 접수는 AI 에이전트가 맡습니다</h2>
+  <div class="agent2 grow">
+    <figure><img class="live" src="images/agent/chat-demo-start.webp" data-still="images/agent/chat-demo-start.webp" data-gif="images/agent/chat-demo.gif" alt="체험 접수 대화: 키링 2명을 말하면 빠진 시간을 되묻고 접수 번호를 주는 모습"><figcaption>홍보 웹페이지 체험판 화면</figcaption></figure>
+    <div>
+      <p class="ag-why">체험 강사로 일할 때 가장 힘들었던<br><b>접수, 재료비, 대기 안내</b>를 맡깁니다</p>
+      <ol class="ag-flow">
+        <li><b>1</b>빠진 조건 되묻기</li>
+        <li><b>2</b>남은 자리 조회</li>
+        <li><b>3</b>접수 · 대기 번호</li>
+        <li><b>4</b>재료비 · 취소 안내</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section data-sec="15" class="slide sky" aria-label="홍보">
+  <span class="k">7 · 홍보</span>
+  <h2>포스터, 인스타그램, 웹페이지, 굿즈까지 한 얼굴로</h2>
+  <div class="grow promo2">
+    <div class="pr-row">
+      <figure><img src="images/poster/poster-dark.webp" alt="먹빛 바탕 눌굽 포스터"><figcaption>포스터 · 먹빛</figcaption></figure>
+      <figure><img src="images/poster/poster-light.webp" alt="한지 바탕 눌굽 포스터"><figcaption>포스터 · 한지</figcaption></figure>
+      <figure><img src="images/insta/feed.gif" alt="인스타그램 피드 6장을 넘기는 휴대폰 화면"><figcaption>인스타 피드 6장</figcaption></figure>
+      <figure><img src="images/insta/story.gif" alt="인스타그램 스토리 두 장이 번갈아 나오는 휴대폰 화면"><figcaption>스토리 2장 · 접수 링크</figcaption></figure>
+      <figure><img src="images/web/home.webp" alt="눌굽 홍보 웹페이지 첫 화면: 공간 지도, 날짜 안내, 체험 신청"><figcaption>홍보 웹페이지 · nulgup-web.vercel.app</figcaption></figure>
+    </div>
+    <div class="pr-row sm">
+      <figure><img src="images/goods/postcard.webp" alt="정낭 엽서 앞면과 뒷면, 떼어 가는 번호표"><figcaption>정낭 엽서 · 번호표로 내 약속 찾기</figcaption></figure>
+      <figure><img src="images/goods/keyring.webp" alt="정낭 키링 포장 카드 앞면과 뒷면"><figcaption>정낭 키링 카드</figcaption></figure>
+      <figure><img src="images/goods/diffuser.webp" alt="돌담 방향제 상자"><figcaption>돌담 방향제 상자</figcaption></figure>
+      <figure><img src="images/goods/signs.webp" alt="나무 판에 손글씨로 쓴 공간 사인 7개"><figcaption>손글씨 공간 사인 7개</figcaption></figure>
+    </div>
+  </div>
+  <div class="pr-home">
+    <video src="video/home-tour.mp4" poster="images/web/home-tour-end.jpg" muted playsinline preload="auto" aria-label="휴대폰으로 홍보 웹페이지를 처음부터 끝까지 내려 보는 영상"></video>
+    <div>
+      <h3>구옥을 둘러보고,<br>바로 신청하는 홈페이지</h3>
+      <div class="qr"><img src="images/web/home-qr.svg" alt="홍보 웹페이지로 가는 QR 코드"><p><b>휴대폰으로 찍어 보세요</b><span>nulgup-web.vercel.app</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section data-sec="10" class="slide orange" aria-label="기대효과">
+  <span class="k">8 · 기대효과</span>
+  <h2>구옥 한 채가 세 곳에 남기는 것</h2>
+  <div class="grow" style="justify-content:center;gap:30px">
+    <div class="row c3 eff" style="gap:22px">
+      <div><small>방문객</small><h3>제주를 다시 올 이유</h3><p>무료로 들어와 구옥을 겪고, 손에 든 키링과 정낭에 건 약속을 안고 돌아갑니다.</p></div>
+      <div><small>제주 카페 · 식당</small><h3>제철 메뉴를 알릴 무대</h3><p>눌굽 한정 메뉴로 방문객을 만나고, 팝업이 끝난 뒤에는 가게로 손님이 이어집니다.</p></div>
+      <div><small>제주도 · 지자체</small><h3>현장에서 지켜지는 약속</h3><p>「제주와의 약속」이 서명이 아닌 현장의 경험으로 이어지고, 쌓인 약속은 캠페인 콘텐츠가 됩니다.</p></div>
+    </div>
+    <div class="profit">
+      <div class="pt"><small>주최 수익성</small><b>세 갈래로 버는 구조</b></div>
+      <div class="pi"><b>체험비</b><span>방향제 2만 원</span></div>
+      <span class="plus">+</span>
+      <div class="pi"><b>직접 판매</b><span>정지 간식 · 음료</span></div>
+      <span class="plus">+</span>
+      <div class="pi"><b>판매 수수료</b><span>협업 카페 · 식당</span></div>
+      <div class="pn">고정비는 구옥 한 채와 체험 재료.<br>방문객이 늘수록 세 수익이 함께 늡니다.</div>
+    </div>
+  </div>
+</section>
+
+<section data-sec="5" class="slide orange end nomark" aria-label="마무리">
+  <div class="grow" style="align-items:center">
+    <div data-logo="#f4f0e8" data-stone="bsL" data-full data-roofa="#8aa293" data-roofb="#f4f0e8" style="width:280px;margin:0 auto 34px"></div>
+    <h2>곧 돌아올게요</h2>
+    <p style="color:#dde5df">정낭에 막대 하나가 걸려 있으면, 곧 돌아온다는 뜻입니다.<br>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업<br>감사합니다</p>
+  </div>
+</section>
+
+<section class="slide warm end nomark" aria-label="부록">
+  <div class="grow" style="align-items:center">
+    <span class="k">여기부터 부록</span>
+    <h2>질문이 나오면 꺼내는 장</h2>
+    <p>프로그램과 판매(사진·콜라보) · 트렌드 수치 · 제주와의 약속 협력 제안 · 공간 지도 · 운영 계획 · 출처</p>
+  </div>
+</section>
+
+<section class="slide warm" aria-label="프로그램과 판매">
+  <span class="k">5 · 동선과 프로그램</span>
+  <h2>만들고, 맛보고, 담아 가고, 약속하는 집</h2>
+  <p class="takeline"><b>사지 않아도 손에 하나, 기억에 하나</b> · 손에는 정낭 키링, 기억에는 구옥을 걸어 본 경험과 정낭에 건 약속</p>
+  <div class="grow" style="justify-content:center">
+    <div class="four">
+      <article><div class="ph duo"><img src="images/jeongnang-keyring.webp" alt="투명 아크릴에 현무암 기둥과 나무 막대를 인쇄하고 군번줄을 단 정낭 키링"><img src="images/basalt-diffuser.webp" alt="마블 화분에 현무암 조각과 이끼를 쌓은 방향제"></div><div class="tx"><span class="v">만들고<small>만들어 가져가기</small></span><span class="where"><i>3</i>안거리 · 밖거리</span><p>정낭 키링: 막대를 끼웠다 뺐다 하는 아크릴<br>돌담 방향제: 마블 화분에 현무암 · 이끼, 향 오일 포함</p><span class="tag">키링 무료 · 방향제 2만 원</span></div></article>
+      <article><div class="ph"><iframe src="popup-scenes.html?only=13" tabindex="-1" title="정지 일러스트"></iframe></div><div class="tx"><span class="v">맛보고</span><span class="where"><i>4</i>정지 · 여기서 먹는 곳</span><p>협업 카페·식당의 눌굽 한정 메뉴 한 입, 과즐 · 오메기떡 · 귤주스</p><span class="tag pay">주최 · 협업 가게 판매</span></div></article>
+      <article><div class="ph"><iframe src="popup-scenes.html?only=14" tabindex="-1" title="고팡 일러스트"></iframe></div><div class="tx"><span class="v">담아 가고</span><span class="where"><i>6</i>고팡 · 가져가는 곳</span><p>같은 가게들의 포장 디저트와 먹거리, 3월 제철 밭작물 꾸러미</p><span class="tag pay">협업 가게 판매</span></div></article>
+      <article><div class="ph"><iframe src="popup-scenes.html?only=17" tabindex="-1" title="정낭 나가는 문 일러스트"></iframe></div><div class="tx"><span class="v">약속하고<small>나를 넣어 가져가기</small></span><span class="where"><i>7</i>정낭 · 나가는 문</span><p>키링 막대는 "곧 돌아올게요", 정낭 엽서엔 다음 여행 약속. 쌓인 엽서는 다음 회차에 전시</p><span class="tag">무료</span></div></article>
+    </div>
+    <div class="collab">
+      <h3>먹거리 콜라보<small>제주밭한끼 벤치마킹</small></h3>
+      <ol>
+        <li><b>1</b><div>제주 디저트카페 · 식당 모집<em>가상 업체 · 입점료 0원</em></div></li>
+        <li><b>2</b><div>3월 제철 밭작물로 한정 메뉴<em>한라봉 · 천혜향 · 구좌 당근</em></div></li>
+        <li><b>3</b><div>정지에서 맛보고, 고팡에서 판매<em>판매 수수료 15%</em></div></li>
+        <li><b>4</b><div>팝업이 끝나도 그 가게에서 판매<em>다시 제주에 올 이유</em></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="slide" aria-label="트렌드 근거">
+  <span class="k">부록 · 트렌드 근거</span>
+  <h2>팝업은 지역으로, 제주에서도 이어지고 있습니다</h2>
+  <div class="trend grow">
+    <div class="card tw">
+      <small>전국 · 1~11월 신규 팝업</small>
+      <div class="vbars"><div><b>2,953</b><i style="height:71%"></i><span>2025</span></div><div><b>4,163</b><i class="on" style="height:100%"></i><span>2026</span></div></div>
+      <p><em>+41%</em> 성수 비중 30%→21%, 부산 3.5배.<br>팝업이 서울 밖으로 퍼지는 중</p>
+    </div>
+    <div class="card tj">
+      <small>제주 · 2026 하반기 제주 로컬브랜드 팝업 (참여 브랜드 수)</small>
+      <div class="hb"><span>8월 · 신라면세점 제주점</span><i><em style="width:41.7%"></em></i><b>10</b></div>
+      <div class="hb"><span>9월 · 서울 성수동</span><i><em style="width:58.3%"></em></i><b>14</b></div>
+      <div class="hb"><span>9월 · 제주 원도심 LPP</span><i><em style="width:70.8%"></em></i><b>17</b></div>
+      <div class="hb"><span>9월 · 애월 제주당</span><i><em style="width:20.8%"></em></i><b>5</b></div>
+      <div class="hb"><span>10~11월 · LPP 주도적 장터</span><i><em style="width:100%"></em></i><b>24</b></div>
+      <p>넉 달 동안 5번, 제주 브랜드 70곳이 팝업으로</p>
+    </div>
+  </div>
+  <div class="dir"><span class="t">그래서 눌굽은</span><span>파는 곳보다 <b>겪는 곳</b></span><span>보는 것보다 <b>만드는 것</b></span><span class="on">어디서나 같은 것보다 <b>제주의 이야기</b></span></div>
+  <p class="src" style="margin-top:14px">출처: 스위트스팟 집계(한국경제, 2026.12.16) · 제주 로컬브랜드 팝업 보도(제민일보, 헤드라인제주, 미디어제주, 세계일보, 제주팟, 2026.8~10). 제주만 따로 낸 통계가 없어 개별 행사를 모음</p>
+</section>
+
+<section class="slide sky" aria-label="제주와의 약속">
+  <span class="k">부록 · 제주와의 약속</span>
+  <h2>제주도의 약속 캠페인을, 구옥 마당에서 잇습니다</h2>
+  <div class="grow" style="justify-content:center;gap:34px">
+    <div class="pact">
+      <div class="side"><small>제주특별자치도 · 제주관광공사</small><b>「제주와의 약속」</b><span>2024년부터 운영 중인 캠페인<br>자연 보전 · 공존 · 제주문화 존중</span></div>
+      <div class="link" aria-hidden="true"><svg viewBox="0 0 120 100"><rect x="10" y="10" width="16" height="84" rx="4" fill="#56595e"/><rect x="94" y="10" width="16" height="84" rx="4" fill="#56595e"/><line x1="16" y1="34" x2="104" y2="34" stroke="#a8343c" stroke-width="8" stroke-linecap="round"/></svg><span>같은 약속</span></div>
+      <div class="side us"><small>눌굽</small><b>정낭에 거는 약속</b><span>서명하는 대신, 다음 여행의 약속을<br>직접 적어 정낭에 걸고 나옴</span></div>
+    </div>
+    <div>
+      <p class="coop-t">함께할 수 있는 것 <em>협력 제안</em></p>
+      <div class="row c3" style="gap:18px">
+        <div class="coop"><b>1</b><div><h3>캠페인 현장 이벤트</h3><p>정낭 약속을 「제주와의 약속」 참여 이벤트로 운영</p></div></div>
+        <div class="coop"><b>2</b><div><h3>함께 알리기</h3><p>제주도 · 관광공사 채널과 공동 홍보</p></div></div>
+        <div class="coop"><b>3</b><div><h3>약속 기록 나누기</h3><p>쌓인 약속 사진과 문구를 캠페인 콘텐츠로 제공</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" aria-label="공간과 동선">
+  <span class="k">부록 · 공간과 동선</span>
+  <h2 style="margin-bottom:10px">번호를 따라 구옥 한 채를 걷습니다</h2>
+  <p class="lead" style="margin-bottom:22px;font-size:25px">입장할 때 번호 코스 팸플릿을 받고 이야기 순서대로 이동합니다. 지도의 번호를 누르면 공간 설명이 바뀝니다.</p>
+  <div class="explore">
+    <div>
+      <div class="map" id="map"><div data-house></div></div>
+      <div class="zchips" id="zchips"></div>
+    </div>
+    <div class="zpanel" id="zpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="slide" aria-label="운영 계획">
+  <span class="k">부록 · 운영 계획</span>
+  <h2>문턱은 낮추고, 동선은 이야기로 묶습니다</h2>
+  <div class="grow">
+    <table class="kv">
+      <tr><td>기간</td><td>2027. 3. 6 – 3. 29 (24일, 가상)</td></tr>
+      <tr><td>장소</td><td>제주 원도심의 구옥 한 채</td></tr>
+      <tr><td>운영 시간</td><td>매일 오전 10시 ~ 오후 6시</td></tr>
+      <tr><td>입장</td><td>무료 · 공방 체험은 회차별 사전 접수 + 현장 대기 번호</td></tr>
+      <tr><td>동선</td><td>팸플릿의 번호 순서대로 이동</td></tr>
+      <tr><td>관람 시간</td><td>기본 30분 · 유료 체험 포함 60분</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="slide" aria-label="참고 자료">
+  <span class="k">부록 · 참고 자료</span>
+  <h2>출처</h2>
+  <div class="grow">
+    <ol class="refs">
+      <li>제주 자정활동 성공, 재방문율·체류일수 모두 증가 (헤럴드K, 2026.3)</li>
+      <li>제주 재방문율·만족도 높아졌지만 1인당 소비는 줄었다 (twig24, 2026.3)</li>
+      <li>1년 새 두 배, 주류 문화 된 팝업 스토어 (뉴시스, 2026.3)</li>
+      <li>스위트스팟 팝업 집계, 1~11월 신규 팝업 41% 증가 (한국경제, 2026.12.16)</li>
+      <li>제주 로컬브랜드 팝업 보도 (제민일보 · 헤드라인제주 · 미디어제주 · 세계일보 · 제주팟, 2026.8~10)</li>
+      <li>데이터로 살펴본 뷰티 브랜드의 팝업 성공 전략 (위픽)</li>
+      <li>제주와의 약속 서약 이벤트 (서울신문, 2025.2)</li>
+      <li>제철맞은 제주밭한끼…제주밭작물로 재주껏 만든 '신메뉴' 공개 (경향신문, 2024.11)</li>
+      <li>한국민족문화대백과 「눌굽지신」, 「제주도의 초가」</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<nav class="nav" aria-label="슬라이드 이동">
+  <button id="prev" aria-label="이전 슬라이드">←</button>
+  <span id="count">1 / 1</span><span id="time" class="t"></span>
+  <button id="next" aria-label="다음 슬라이드">→</button>
+  <button id="full" aria-label="전체 화면">⛶</button>
+</nav>
+
+<script>
+{
+  const WALL = ['M0 186.5 L13.5 185.6 L15 192 L13 197 L1 197.4 Z','M17 186 L31 186.8 L32 193 L30 197.2 L18.2 197 L16.4 191.5 Z','M34.5 185.2 L49.5 186.2 L50.2 196.8 L35.4 197.5 L33.8 190.6 Z','M53 186.6 L66 185.8 L67.4 191.8 L65.8 197.3 L53.6 197 Z','M70 186 L84.5 186.4 L85.2 192.4 L83.6 197.5 L70.6 197.1 L69.2 191 Z','M88 185.6 L102.4 186.5 L103 197.2 L88.6 197.5 L87.2 191.2 Z','M106 186.4 L119.4 185.8 L120.8 192.2 L119 197.3 L106.6 197 Z','M123.6 186 L138 186.6 L138.8 192.6 L137.2 197.4 L124.2 197.2 L122.8 191.4 Z','M141.8 185.4 L156.4 186.4 L157 197.1 L142.4 197.5 L141 190.8 Z','M160 186.6 L173.2 185.8 L174.6 191.9 L173 197.3 L160.6 197 Z','M177 186 L192 186.6 L192.4 197.2 L177.6 197.5 L176.2 191.2 Z'];
+  const LG = (() => {
+    const q = new URLSearchParams(location.search);
+    const gap = +(q.get('gap') ?? 14), L = +(q.get('L') ?? 26), wx = +(q.get('wx') ?? 0);
+    const dx = 20 - gap, top = 30 - L, gtop = 32 - L, nl = 22 - wx, gr = 162 - dx + wx;
+    const x0 = Math.min(4, nl - 18), x1 = 180 - dx, sh = 92 - (x0 + x1) / 2;
+    const minY = Math.min(-8, Math.min(top, gtop) - 12);
+    const letters = ink => `<g transform="translate(${sh} 0)"><g stroke="${ink === '#303234' ? '#a8343c' : '#e8868b'}" stroke-width="5.5" stroke-linecap="square"><path d="M50 46 V58"/><path d="M${134 - dx} 46 V58"/></g>
+      <g fill="none" stroke="${ink}" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M${nl} ${top} V30 H78"/><path d="M18 70 H82 V92 H18 V114 H82"/><path d="M${106 - dx} ${gtop} H${gr} V32"/><path d="M${102 - dx} 70 V114 H${166 - dx} V70 M${102 - dx} 92 H${166 - dx}"/><path d="M${x0} 46 H${x1}"/></g></g>`;
+    return { minY, letters };
+  })();
+  const logo = (ink = '#303234', stone = 'bsD', cls = '', full = false, roofA = '#41594a', roofB = ink) => `<svg ${cls ? `class="${cls}"` : ''} viewBox="-8 ${LG.minY} 196 ${(full ? 216 : 136) - 8 - LG.minY}" role="img" aria-label="눌굽 로고${full ? ': 글자 아래 마주 보는 두 채의 집과 돌담' : ''}">
+    ${LG.letters(ink)}
+    ${full ? `<g transform="scale(0.9375 1)"><path d="M10 162 L84 162 L77 148 L17 148 Z" fill="${roofA}"/><rect x="18.5" y="162" width="57" height="20" fill="none" stroke="${ink}" stroke-width="2.6"/><rect x="40" y="167" width="11" height="15" fill="${roofA}" opacity=".55"/>
+      <path d="M106 160 L184 160 L176 144 L114 144 Z" fill="${roofB}"/><rect x="113.5" y="160" width="63" height="22" fill="none" stroke="${ink}" stroke-width="2.6"/><rect x="120" y="165" width="24" height="10" fill="${roofA}" opacity=".35"/><rect x="155" y="165" width="11" height="17" fill="${roofB}"/>
+      <circle cx="95" cy="178" r="3.6" fill="#a8343c"/><circle cx="98.6" cy="175" r="1.8" fill="#a8343c"/>
+      <g fill="url(#${stone})">${WALL.map(d => `<path d="${d}"/>`).join("")}</g></g>` : ""}</svg>`;
+  document.querySelectorAll('[data-logo]').forEach(el => {
+    el.innerHTML = logo(el.dataset.logo || undefined, el.dataset.stone || undefined, '', el.hasAttribute('data-full'), el.dataset.roofa || undefined, el.dataset.roofb || undefined);
+  });
+  document.querySelectorAll('.slide:not(.nomark)').forEach(s => {
+    const dark = s.classList.contains('orange');
+    s.insertAdjacentHTML('beforeend', `<div class="mark" aria-hidden="true">${dark ? logo('#f4f0e8', 'bsL') : logo()}</div>`);
+  });
+  const houseT = document.getElementById('houseT');
+  document.querySelectorAll('[data-house]').forEach(el => el.replaceWith(houseT.content.cloneNode(true)));
+  document.querySelectorAll('.simple svg').forEach(svg => {
+    svg.querySelectorAll('g[fill="#7fa06a"],circle[fill="#7fa06a"],g[fill="#6f9a5c"],g[fill="#9cbf7f"],g[fill="#5f8a4f"],g[fill="#a8343c"],path[stroke="#7a6146"],rect[fill="#a8343c"],rect[fill="#c9a26a"],rect[width="5"],ellipse[fill="#bfb7a6"],path[stroke="#364b3e"],path[stroke="#222326"]').forEach(el => el.remove());
+    const labels = svg.querySelector('g[font-family]');
+    labels.setAttribute('font-size', '24');
+    labels.querySelectorAll('text').forEach(t => { if (t.getAttribute('font-size') === '14') t.setAttribute('font-size', '19'); if (t.getAttribute('font-size') === '13') t.remove(); });
+    svg.setAttribute('aria-label', '올레, 정낭, 밖거리, 안거리(정지·고팡), 눌굽 마당으로 이루어진 제주 구옥 구조');
+  });
+
+
+  const zones = [
+    ['올레','돌담 골목','나무 그늘이 드리운 돌담 골목으로 입장합니다. 웰컴티와 번호 코스 팸플릿을 받습니다.','무료'],
+    ['정낭','들어가는 문','나무 막대로 집주인이 있는지 알리던 제주의 대문을 지나 집 안으로 들어갑니다.','무료'],
+    ['안거리 · 밖거리','두 채의 공방','한 울타리 안에서 마주 보며 따로 살림을 하던 두 채입니다. 안거리에서는 투명 아크릴 정낭 키링을 무료로 만들고, 밖거리에서는 현무암을 돌담처럼 쌓아 방향제를 만듭니다.','키링 무료 · 방향제 2만 원'],
+    ['정지','부엌','여기서 맛보는 부엌. 협업 카페·식당의 눌굽 한정 메뉴와 과즐, 오메기떡, 귤주스를 맛봅니다.','판매'],
+    ['눌굽','집 한가운데','곡식을 쌓아 두던 마당에서 쉬어 갑니다. QR 코드로 체험 접수 에이전트에 들어가 남은 자리를 보고 현장 대기를 걸 수 있습니다.','무료'],
+    ['고팡','곳간','담아 가는 곳간. 협업 가게의 포장 디저트와 3월 제철 밭작물 꾸러미를 골라 갑니다.','판매'],
+    ['정낭','나가는 문','정낭 엽서(종이 막대)에 다음 제주 여행의 약속을 적어 정낭에 걸고 나갑니다. 쌓여 가는 약속이 행사의 마지막 장면이 됩니다.','무료']
+  ];
+  const spots = [[0,29,92],[1,45,84],[6,55,84],[2,72,38],[2,26,40],[3,71,53],[4,47,62],[5,88,56]];
+  const map = document.getElementById('map'), panel = document.getElementById('zpanel'), chips = document.getElementById('zchips');
+  map.insertAdjacentHTML('beforeend', spots.map(([z,x,y]) =>
+    `<button class="badge" data-z="${z}" style="left:${x}%;top:${y}%" aria-label="${z + 1}번 ${zones[z][0]}">${z + 1}</button>`).join(''));
+  chips.innerHTML = zones.map(([n],i) => `<button data-z="${i}">${i + 1} ${n.replace('안거리 · 밖거리', '두 채')}</button>`).join('');
+  const pick = z => {
+    const [n,s,d,p] = zones[z];
+    const free = p.includes('무료') && !p.includes('원');
+    panel.innerHTML = `<span class="n">${z + 1}</span><h3>${n}</h3><small>${s}</small><p>${d}</p><span class="price ${free ? '' : 'paid'}">${p}</span>`;
+    document.querySelectorAll('[data-z]').forEach(b => b.classList.toggle('on', +b.dataset.z === z));
+  };
+  [map, chips].forEach(el => el.addEventListener('click', e => { const b = e.target.closest('[data-z]'); if (b) pick(+b.dataset.z); }));
+  pick(0);
+
+  const jn = bars => `<svg viewBox="0 0 120 100" aria-hidden="true"><rect x="10" y="10" width="16" height="84" rx="4" fill="#56595e"/><rect x="94" y="10" width="16" height="84" rx="4" fill="#56595e"/>${[30,50,70].map(y => `<ellipse cx="18" cy="${y}" rx="4" ry="3" fill="#1f2023"/><ellipse cx="102" cy="${y}" rx="4" ry="3" fill="#1f2023"/>`).join('')}${bars}</svg>`;
+  const lowered = [0,1,2].map(i => `<line x1="${34 + i * 10}" y1="94" x2="${30 + i * 10}" y2="50" stroke="#a5743f" stroke-width="6" stroke-linecap="round"/>`).join('');
+  const one = `<line x1="16" y1="30" x2="104" y2="30" stroke="#a8343c" stroke-width="8" stroke-linecap="round"/>`;
+  document.getElementById('jn').innerHTML =
+    `<figure>${jn(lowered)}<figcaption>들어올 때<span>"집에 사람 있어요"</span></figcaption></figure>` +
+    `<figure>${jn(one)}<figcaption>나갈 때<span>"곧 돌아올게요"</span></figcaption></figure>`;
+
+  const slides = [...document.querySelectorAll('.slide')];
+  const bar = document.getElementById('bar'), count = document.getElementById('count');
+  let cur = 0;
+  const fit = () => document.documentElement.style.setProperty('--s', Math.min(innerWidth / 1600, innerHeight / 900));
+  const show = n => {
+    cur = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, i) => s.classList.toggle('on', i === cur));
+    count.textContent = `${cur + 1} / ${slides.length}`;
+    const secOf = s => +(s.dataset.sec || 0), total = slides.reduce((a, s) => a + secOf(s), 0);
+    const upto = slides.slice(0, cur + 1).reduce((a, s) => a + secOf(s), 0);
+    const mm = n => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
+    document.getElementById('time').textContent = secOf(slides[cur]) ? `${secOf(slides[cur])}초 · 누적 ${mm(upto)} / ${mm(total)}` : '부록';
+    bar.style.width = `${(cur + 1) / slides.length * 100}%`;
+    if (location.hash !== '#' + (cur + 1)) history.replaceState(null, '', '#' + (cur + 1));
+  };
+  const fromHash = () => { const n = parseInt(location.hash.slice(1), 10); show(Number.isFinite(n) ? n - 1 : 0); };
+  addEventListener('resize', fit);
+  addEventListener('hashchange', fromHash);
+  addEventListener('keydown', e => {
+    if ([' ','Enter'].includes(e.key) && e.target.closest('button')) return;
+    if (['ArrowRight','PageDown',' ','Enter'].includes(e.key)) { e.preventDefault(); show(cur + 1); }
+    else if (['ArrowLeft','PageUp','Backspace'].includes(e.key)) { e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+    else if (e.key === 'f' || e.key === 'F') toggleFull();
+  });
+  const toggleFull = () => { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); } catch (e) {} };
+  document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('next').addEventListener('click', () => show(cur + 1));
+  document.getElementById('full').addEventListener('click', toggleFull);
+  let x0 = null;
+  addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+  addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+  fit(); fromHash();
+}
+</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <linearGradient id="s-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0e8"/><stop offset="1" stop-color="#f8f0e0"/></linearGradient>
+    <linearGradient id="s-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d9a8"/><stop offset="1" stop-color="#fbeedb"/></linearGradient>
+    <radialGradient id="s-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8" stop-opacity=".95"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="s-vign" cx=".5" cy=".48" r=".78"><stop offset=".62" stop-color="#2a1e10" stop-opacity="0"/><stop offset="1" stop-color="#2a1e10" stop-opacity=".34"/></radialGradient>
+    <linearGradient id="s-gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2d9c8"/><stop offset="1" stop-color="#cbbfa8"/></linearGradient>
+    <linearGradient id="s-org" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55585b"/><stop offset="1" stop-color="#303234"/></linearGradient>
+    <linearGradient id="s-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6a86e"/><stop offset="1" stop-color="#a5743f"/></linearGradient>
+    <linearGradient id="s-cem" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3eee5"/><stop offset="1" stop-color="#dcd3c4"/></linearGradient>
+    <linearGradient id="s-bokeh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c98e"/><stop offset="1" stop-color="#d9e4c0"/></linearGradient>
+</defs></svg>
+<script>
+{
+  let sd = 20261216;
+  const rnd = () => (sd = sd * 16807 % 2147483647) / 2147483647;
+  const R = (a, b) => a + rnd() * (b - a);
+  const P = n => n.toFixed(0);
+  const F = 'Malgun Gothic, Apple SD Gothic Neo, sans-serif';
+  const W = 1200, H = 900;
+
+  const photo = () => `<rect width="${W}" height="${H}" fill="#ffcf8a" opacity=".06"/><rect width="${W}" height="${H}" fill="url(#s-vign)"/>`;
+  const sky = (g = 'sky') => `<rect width="${W}" height="${H}" fill="url(#s-${g})"/>`;
+  const sun = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#s-sun)"/>`;
+  const rays = (x, y, n, a0 = .35, a1 = 1.1, op = .16) => {
+    let o = '';
+    for (let i = 0; i < n; i++) {
+      const a = R(a0, a1), w = R(.02, .06), L = 1700;
+      o += `<polygon points="${x},${y} ${P(x + L * Math.cos(a - w))},${P(y + L * Math.sin(a - w))} ${P(x + L * Math.cos(a + w))},${P(y + L * Math.sin(a + w))}" fill="#fff8e0" opacity="${R(op * .5, op).toFixed(2)}"/>`;
+    }
+    return o;
+  };
+  const canopy = (cx, cy, r, n = 18, cols = ['#3f6636', '#5d8a4c', '#8db46a']) => {
+    let o = '';
+    const lay = (c, k, sx, sy, s0, s1, ox, oy) => {
+      for (let i = 0; i < k; i++) o += `<circle cx="${P(cx + ox + R(-r * sx, r * sx))}" cy="${P(cy + oy + R(-r * sy, r * sy))}" r="${P(R(r * s0, r * s1))}" fill="${c}"/>`;
+    };
+    lay(cols[0], n, .85, .5, .28, .48, 0, 0);
+    lay(cols[1], Math.round(n * .7), .7, .4, .22, .4, -r * .08, -r * .1);
+    lay(cols[2], Math.round(n * .45), .5, .3, .1, .22, -r * .2, -r * .22);
+    return o;
+  };
+  const trunk = (x1, y1, cx, cy, x2, y2, w, c = '#6b5440') =>
+    `<path d="M${x1} ${y1} Q${cx} ${cy} ${x2} ${y2}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round"/><path d="M${x1 - w * .25} ${y1} Q${cx - w * .25} ${cy} ${x2 - w * .2} ${y2}" stroke="#8d745a" stroke-width="${w * .25}" fill="none" stroke-linecap="round" opacity=".6"/>`;
+  const stones = (x, y, w, h, n, s0, s1) => {
+    let o = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#3a3c40"/>`;
+    const cs = ['#55585d', '#4a4d52', '#63666a', '#5b5e62', '#6d6a66'];
+    for (let i = 0; i < n; i++) {
+      const cx = R(x, x + w), cy = R(y, y + h), rx = R(s0, s1), ry = rx * R(.55, .8);
+      o += `<ellipse cx="${P(cx)}" cy="${P(cy)}" rx="${P(rx)}" ry="${P(ry)}" fill="${cs[Math.floor(R(0, cs.length))]}"/>`;
+      o += `<ellipse cx="${P(cx - rx * .25)}" cy="${P(cy - ry * .35)}" rx="${P(rx * .5)}" ry="${P(ry * .3)}" fill="#9a9ca0" opacity=".28"/>`;
+      if (rnd() < .5) o += `<circle cx="${P(cx + R(-rx * .4, rx * .4))}" cy="${P(cy + R(-ry * .3, ry * .3))}" r="${P(R(1.5, rx * .12 + 2))}" fill="#2c2e31"/>`;
+    }
+    return o;
+  };
+  let cid = 0;
+  const clipWall = (pts, n, s0, s1) => {
+    const id = 'c' + (++cid), xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    const x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+    const pp = pts.map(p => p.join(',')).join(' ');
+    return `<clipPath id="${id}"><polygon points="${pp}"/></clipPath><g clip-path="url(#${id})">${stones(x, y, w, h, n, s0, s1)}</g><polyline points="${pts[0].join(',')} ${pts[1].join(',')}" stroke="#a7a9ad" stroke-width="3" opacity=".35" fill="none"/>`;
+  };
+  const dapple = (x, y, w, h, n, c = '#fff4d6', op = .38, s = 1) => {
+    let o = '';
+    for (let i = 0; i < n; i++) o += `<ellipse cx="${P(R(x, x + w))}" cy="${P(R(y, y + h))}" rx="${P(R(8, 30) * s)}" ry="${P(R(4, 12) * s)}" fill="${c}" opacity="${R(op * .5, op).toFixed(2)}"/>`;
+    return o;
+  };
+  const leafShade = (x, y, w, h, n) => dapple(x, y, w, h, n, '#2c3a22', .16, 1.6);
+  const clouds = (x, y, s) => `<g fill="#ffffff" opacity=".85"><ellipse cx="${x}" cy="${y}" rx="${90 * s}" ry="${34 * s}"/><ellipse cx="${x + 60 * s}" cy="${y - 22 * s}" rx="${60 * s}" ry="${36 * s}"/><ellipse cx="${x - 55 * s}" cy="${y - 12 * s}" rx="${50 * s}" ry="${28 * s}"/></g>`;
+  const t = (x, y, s, size, fill = '#3b2a1a', anchor = 'middle', rot = 0, w = 700) =>
+    `<text x="${x}" y="${y}" font-family="${F}" font-size="${size}" font-weight="${w}" fill="${fill}" text-anchor="${anchor}"${rot ? ` transform="rotate(${rot} ${x} ${y})"` : ''}>${s}</text>`;
+  const sign = (x, y, w, h, s, size, rot = 0) =>
+    `<g${rot ? ` transform="rotate(${rot} ${x + w / 2} ${y + h / 2})"` : ''}><rect x="${x + 5}" y="${y + 7}" width="${w}" height="${h}" rx="4" fill="#000" opacity=".18"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="url(#s-wood)"/><rect x="${x}" y="${y}" width="${w}" height="${h * .18}" rx="4" fill="#fff" opacity=".12"/>${t(x + w / 2, y + h * .68, s, size)}</g>`;
+  const corr = (x, y, w, h, gap, c, op = .5) => {
+    let o = '';
+    for (let xx = x + gap / 2; xx < x + w; xx += gap) o += `<line x1="${P(xx)}" y1="${y}" x2="${P(xx)}" y2="${y + h}" stroke="${c}" stroke-width="2" opacity="${op}"/>`;
+    return o;
+  };
+  const roof = (x, y, w, h, g, line, inset = 30) => {
+    let o = `<polygon points="${x - 20},${y + h} ${x + w + 20},${y + h} ${x + w - inset},${y} ${x + inset},${y}" fill="url(#s-${g})"/>`;
+    const n = Math.round(w / 26);
+    for (let i = 0; i <= n; i++) {
+      const f = i / n, xt = x + inset + (w - inset * 2) * f, xb = x - 20 + (w + 40) * f;
+      o += `<line x1="${P(xt)}" y1="${y}" x2="${P(xb)}" y2="${y + h}" stroke="${line}" stroke-width="2.5" opacity=".7"/>`;
+    }
+    return o + `<rect x="${x - 22}" y="${y + h - 4}" width="${w + 44}" height="8" fill="#000" opacity=".12"/>`;
+  };
+  const stains = (x, y, w, h, n) => {
+    let o = '';
+    for (let i = 0; i < n; i++) o += `<ellipse cx="${P(R(x, x + w))}" cy="${P(R(y + h * .3, y + h))}" rx="${P(R(20, 70))}" ry="${P(R(10, 40))}" fill="#8a7d66" opacity="${R(.04, .12).toFixed(2)}"/>`;
+    return o;
+  };
+  const win = (x, y, w, h, g = 'glass', cols = 2, rows = 1, frame = '#e9e4da') => {
+    let o = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#s-${g})"/>`;
+    o += `<polygon points="${x + w * .15},${y} ${x + w * .35},${y} ${x + w * .1},${y + h} ${x - w * .1 > x ? x : x},${y + h}" fill="#fff" opacity=".18"/>`;
+    for (let i = 1; i < cols; i++) o += `<rect x="${P(x + w * i / cols - 3)}" y="${y}" width="6" height="${h}" fill="${frame}"/>`;
+    for (let i = 1; i < rows; i++) o += `<rect x="${x}" y="${P(y + h * i / rows - 3)}" width="${w}" height="6" fill="${frame}"/>`;
+    return o + `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${frame}" stroke-width="7"/>`;
+  };
+  const person = (x, y, s, top = '#3d5a6b', bot = '#2b2d31', hair = '#2a2522') =>
+    `<ellipse cx="${x + 14 * s}" cy="${y}" rx="${30 * s}" ry="${6 * s}" fill="#000" opacity=".18"/><rect x="${x - 11 * s}" y="${y - 62 * s}" width="${9 * s}" height="${62 * s}" rx="${3 * s}" fill="${bot}"/><rect x="${x + 2 * s}" y="${y - 62 * s}" width="${9 * s}" height="${62 * s}" rx="${3 * s}" fill="${bot}"/><rect x="${x - 19 * s}" y="${y - 124 * s}" width="${38 * s}" height="${68 * s}" rx="${14 * s}" fill="${top}"/><rect x="${x - 19 * s}" y="${y - 124 * s}" width="${12 * s}" height="${60 * s}" rx="${6 * s}" fill="#fff" opacity=".15"/><circle cx="${x}" cy="${y - 138 * s}" r="${15 * s}" fill="${hair}"/>`;
+  const posts = (x, y, w, h) => {
+    let o = `<rect x="${x + 8}" y="${y + 10}" width="${w}" height="${h}" rx="${w * .2}" fill="#000" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w * .2}" fill="#56595e"/><rect x="${x}" y="${y}" width="${w * .3}" height="${h}" rx="${w * .15}" fill="#8b8e92" opacity=".45"/>`;
+    for (let i = 0; i < 26; i++) o += `<circle cx="${P(R(x + 4, x + w - 4))}" cy="${P(R(y + 4, y + h - 4))}" r="${P(R(1.5, w * .06 + 1))}" fill="#33353a"/>`;
+    for (let i = 0; i < 3; i++) o += `<ellipse cx="${x + w / 2}" cy="${P(y + h * (.18 + i * .2))}" rx="${w * .22}" ry="${w * .16}" fill="#1f2023"/>`;
+    return o;
+  };
+  const bar = (x1, y1, x2, y2, w) =>
+    `<line x1="${x1 + 4}" y1="${y1 + 8}" x2="${x2 + 4}" y2="${y2 + 8}" stroke="#000" stroke-width="${w}" opacity=".18" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#a5743f" stroke-width="${w}" stroke-linecap="round"/><line x1="${x1}" y1="${y1 - w * .25}" x2="${x2}" y2="${y2 - w * .25}" stroke="#d9b07a" stroke-width="${w * .3}" stroke-linecap="round"/>`;
+  const fruits = (cx, cy, r, n) => {
+    let o = '';
+    for (let i = 0; i < n; i++) {
+      const x = cx + R(-r, r), y = cy + R(-r * .6, r * .6), s = R(9, 14);
+      o += `<circle cx="${P(x)}" cy="${P(y)}" r="${P(s)}" fill="url(#s-tang)"/><circle cx="${P(x - s * .35)}" cy="${P(y - s * .35)}" r="${P(s * .3)}" fill="#fff1c9" opacity=".7"/>`;
+    }
+    return o;
+  };
+  const tangerine = (x, y, r) =>
+    `<ellipse cx="${x + r * .5}" cy="${y + r * .9}" rx="${r * 1.1}" ry="${r * .25}" fill="#000" opacity=".2"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#s-tang)"/><circle cx="${x - r * .35}" cy="${y - r * .35}" r="${r * .32}" fill="#fff1c9" opacity=".65"/><path d="M${x} ${y - r} q${r * .5} ${-r * .5} ${r * 1.1} ${-r * .2} q${-r * .5} ${r * .4} ${-r * 1.1} ${r * .2}" fill="#4f7a42"/>`;
+  const woodTable = (y) => {
+    let o = `<rect x="0" y="${y}" width="${W}" height="${H - y}" fill="url(#s-wood)"/>`;
+    for (let i = 0; i < 26; i++) {
+      const yy = R(y, H);
+      o += `<path d="M0 ${P(yy)} Q${P(R(300, 900))} ${P(yy + R(-14, 14))} ${W} ${P(yy + R(-8, 8))}" stroke="#8d6136" stroke-width="${R(1, 3).toFixed(1)}" fill="none" opacity=".35"/>`;
+    }
+    return o;
+  };
+  const bokehBg = () => {
+    let o = `<rect width="${W}" height="${H}" fill="url(#s-bokeh)"/>`;
+    for (let i = 0; i < 30; i++) o += `<circle cx="${P(R(0, W))}" cy="${P(R(0, H * .7))}" r="${P(R(40, 140))}" fill="${['#6f9a5c', '#8db46a', '#4f7a42'][i % 3]}" opacity="${R(.25, .5).toFixed(2)}"/>`;
+    for (let i = 0; i < 18; i++) o += `<circle cx="${P(R(0, W))}" cy="${P(R(0, H * .6))}" r="${P(R(14, 46))}" fill="#fff6d8" opacity="${R(.25, .55).toFixed(2)}"/>`;
+    return o;
+  };
+  const truss = () => {
+    let o = `<rect x="0" y="0" width="${W}" height="250" fill="url(#s-ceil)"/>${corr(0, 0, W, 250, 22, '#5d5850', .5)}`;
+    o += `<rect x="0" y="236" width="${W}" height="22" fill="#8d6136"/>`;
+    o += `<line x1="120" y1="246" x2="600" y2="30" stroke="#9b6c3c" stroke-width="18"/><line x1="1080" y1="246" x2="600" y2="30" stroke="#9b6c3c" stroke-width="18"/><line x1="600" y1="30" x2="600" y2="246" stroke="#9b6c3c" stroke-width="14"/><line x1="360" y1="140" x2="600" y2="246" stroke="#9b6c3c" stroke-width="10"/><line x1="840" y1="140" x2="600" y2="246" stroke="#9b6c3c" stroke-width="10"/>`;
+    return o;
+  };
+  const bulb = (x, y, len) =>
+    `<line x1="${x}" y1="0" x2="${x}" y2="${y - 18}" stroke="#2b2d31" stroke-width="2"/><circle cx="${x}" cy="${y}" r="60" fill="url(#s-sun)" opacity=".8"/><circle cx="${x}" cy="${y}" r="14" fill="#ffe7a8"/><rect x="${x - 6}" y="${y - 24}" width="12" height="10" fill="#2b2d31"/>`;
+  const qr = (x, y, s) => {
+    let o = `<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="#fff"/>`;
+    const c = s / 11;
+    for (let i = 0; i < 9; i++) for (let j = 0; j < 9; j++) {
+      const corner = (i < 3 && j < 3) || (i > 5 && j < 3) || (i < 3 && j > 5);
+      if (corner ? !(i % 6 === 1 && j % 6 === 1) : rnd() < .5) o += `<rect x="${P(x + c + i * c)}" y="${P(y + c + j * c)}" width="${P(c + .5)}" height="${P(c + .5)}" fill="#2b2d31"/>`;
+    }
+    return o;
+  };
+  const chair = (x, y, c, leg) =>
+    `<ellipse cx="${x + 30}" cy="${y + 92}" rx="40" ry="8" fill="#000" opacity=".18"/><line x1="${x + 8}" y1="${y + 20}" x2="${x + 4}" y2="${y + 90}" stroke="${leg}" stroke-width="5"/><line x1="${x + 54}" y1="${y + 20}" x2="${x + 58}" y2="${y + 90}" stroke="${leg}" stroke-width="5"/><rect x="${x}" y="${y}" width="62" height="22" rx="9" fill="${c}"/><rect x="${x + 4}" y="${y - 50}" width="54" height="48" rx="12" fill="${c}"/><rect x="${x + 8}" y="${y - 46}" width="16" height="40" rx="6" fill="#fff" opacity=".22"/>`;
+  const crate = (x, y, w, h) =>
+    `<rect x="${x + 6}" y="${y + 8}" width="${w}" height="${h}" fill="#000" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#d43a2f"/><rect x="${x}" y="${y}" width="${w * .22}" height="${h}" fill="#ef6a55" opacity=".6"/>${[.3, .55, .8].map(f => `<rect x="${P(x + w * .12)}" y="${P(y + h * f - 3)}" width="${P(w * .76)}" height="6" rx="3" fill="#8f2219"/>`).join('')}`;
+  const bench = (x, y, w) =>
+    `<ellipse cx="${x + w / 2 + 20}" cy="${y + 74}" rx="${w / 2 + 10}" ry="12" fill="#000" opacity=".18"/><rect x="${x + 10}" y="${y + 16}" width="12" height="58" fill="#8d6136"/><rect x="${x + w - 22}" y="${y + 16}" width="12" height="58" fill="#8d6136"/><rect x="${x}" y="${y}" width="${w}" height="20" rx="4" fill="url(#s-wood)"/><rect x="${x + 8}" y="${y - 70}" width="${w - 16}" height="26" rx="5" fill="url(#s-wood)"/><rect x="${x + 20}" y="${y - 46}" width="10" height="48" fill="#8d6136"/><rect x="${x + w - 30}" y="${y - 46}" width="10" height="48" fill="#8d6136"/>`;
+  const svg = body => `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${body}${photo()}</svg>`;
+  const scenes = [
+    ['약속 쓰는 자리', '나가기 전, 정낭 엽서(종이 막대)에 다음 제주 여행의 약속을 적습니다.', () =>
+      bokehBg() + posts(90, 80, 60, 420) + bar(60, 220, 420, 220, 18) +
+      woodTable(480) + dapple(0, 480, 1200, 420, 22) +
+      [0, 1, 2, 3, 4].map(i => `<rect x="${170 + i * 14}" y="${560 - i * 8}" width="360" height="90" rx="6" fill="${['#f3e6cf', '#fbf6ea', '#f8e1c8', '#e3efe9', '#fbf6ea'][i]}" stroke="#d9cdb6" stroke-width="2"/>`).join('') +
+      `<g transform="rotate(-5 760 660)"><rect x="560" y="600" width="430" height="120" rx="8" fill="#000" opacity=".2" transform="translate(10 12)"/><rect x="560" y="600" width="430" height="120" rx="8" fill="#fffaf0"/><circle cx="590" cy="660" r="10" fill="#d9cdb6"/><path d="M590 650 Q560 590 600 560" stroke="#c9a26a" stroke-width="3" fill="none"/>${t(790, 672, '내년 봄, 다시 올게요', 34, '#3b4652', 'middle', 0, 500)}</g>` +
+      `<g transform="rotate(28 900 790)"><rect x="760" y="780" width="300" height="20" rx="6" fill="#f2c94c"/><polygon points="1060,780 1100,790 1060,800" fill="#f3d9a6"/><polygon points="1086,786 1100,790 1086,794" fill="#2b2d31"/><rect x="760" y="780" width="30" height="20" fill="#e08a8a"/></g>` +
+      `<rect x="1040" y="520" width="90" height="120" rx="10" fill="#e9e4da"/>${[0, 1, 2].map(i => `<line x1="${1060 + i * 22}" y1="530" x2="${1050 + i * 28}" y2="440" stroke="${['#a8343c', '#41594a', '#2b2d31'][i]}" stroke-width="10" stroke-linecap="round"/>`).join('')}`],
+    ['정낭, 나가는 문', '정낭 막대에 하나둘 걸린 종이 약속. 쌓여 가는 약속이 행사의 마지막 장면이 됩니다.', () =>
+      sky('gold') + sun(1000, 120, 520) + canopy(150, 330, 220, 18, ['#3f6636', '#6f8a3c', '#b4b85a']) + canopy(1050, 360, 200, 16, ['#3f6636', '#6f8a3c', '#b4b85a']) +
+      `<rect x="0" y="560" width="${W}" height="340" fill="url(#s-gnd)"/>` + `<rect x="420" y="420" width="360" height="140" fill="url(#s-cem)"/>` + roof(420, 360, 360, 64, 'org', '#222326') +
+      `<polygon points="200,840 330,840 -200,900 -300,900" fill="#000" opacity=".15"/><polygon points="880,840 1010,840 600,900 480,900" fill="#000" opacity=".15"/>` +
+      posts(200, 280, 80, 560) + posts(920, 280, 80, 560) +
+      bar(170, 390, 1030, 390, 26) + bar(170, 500, 1030, 500, 26) + bar(170, 610, 1030, 610, 26) +
+      (() => { let o = ''; const cs = ['#fbf6ea', '#f8e1c8', '#e3efe9', '#f3e6cf', '#fff']; [390, 500, 610].forEach(by => { for (let x = 300; x < 900; x += R(26, 46)) { const h = R(60, 90), a = R(-8, 8); o += `<line x1="${P(x)}" y1="${by}" x2="${P(x)}" y2="${by + 18}" stroke="#a5743f" stroke-width="2"/><g transform="rotate(${a.toFixed(1)} ${P(x)} ${by + 18})"><rect x="${P(x - 12)}" y="${by + 18}" width="24" height="${P(h)}" rx="3" fill="${cs[Math.floor(R(0, 5))]}" stroke="#d9cdb6"/><line x1="${P(x - 6)}" y1="${P(by + 36)}" x2="${P(x + 6)}" y2="${P(by + 36)}" stroke="#7d8a99" stroke-width="2"/><line x1="${P(x - 6)}" y1="${P(by + 48)}" x2="${P(x + 4)}" y2="${P(by + 48)}" stroke="#7d8a99" stroke-width="2"/></g>`; } }); return o; })() +
+      person(1080, 860, 1.15, '#e5e0d4', '#3b4652', '#3a2a20') + rays(1000, 120, 6, 2.0, 2.9, .2) + `<rect width="${W}" height="${H}" fill="#ffb060" opacity=".08"/>`],
+  ];
+  document.querySelectorAll("[data-scene]").forEach(el => { el.innerHTML = svg(scenes[+el.dataset.scene][2]()); });
+}
+</script>
+
+<script>
+{
+  // [장 이름, [[번호, 선택자, 차례 간격(초), 모양], ...]]  모양: pop(톡 켜짐), bar(옆으로 그어짐), 없으면 아래에서 떠오름
+  const PLAN = [
+    ['기획 배경', [['2-1', '.vs2>div:first-child'], ['2-2', '.vs2>i, .vs2>.us', .25], ['2-3', '.flow2>*, .stat2>div', .2]]],
+    ['구옥을 고른 이유', [['3-2', '.gb, .rt li', .12, 'pop'], ['3-3', '.goalband']]],
+    ['재방문 근거', [['4-1', '.row.c2>.card:nth-child(1)'], ['4-2', '.row.c2>.card:nth-child(2)'], ['4-3', '.camp']]],
+    ['공간 배치도', [['6-2', '.rm.ra', .2], ['6-3', '.rm.yard, .rm.rb2', .25]]],
+    ['정낭에 거는 약속', [['7-1', '[data-scene="1"] svg g[transform^="rotate"]', .02, 'fade'], ['7-1', '.pr-cards span', .4, 'drop', 1.2], ['7-3', '.pr-steps li', .3]]],
+    ['체험 접수 에이전트', [['8-2', '.ag-flow li', .2], ['8-2', '.live', 0, 'keep']]],
+    ['홍보', [['9-3', '.pr-row.sm'], ['9-4', '.pr-home', 0, 'fade']]],
+    ['기대효과', [['10-1', '.eff>div', .25], ['10-2', '.profit>*', .18]]],
+    ['마무리', [['11-2', '.jbar, .grow>h2, .grow>p', .35]]],
+  ];
+  const end = document.querySelector('[aria-label="마무리"] h2');
+  if (end) end.insertAdjacentHTML('beforebegin', '<div class="jbar" aria-hidden="true"></div>');
+  const steps = new Map();
+  for (const [label, list] of PLAN) {
+    const slide = document.querySelector(`.slide[aria-label="${label}"]`);
+    if (!slide) continue;
+    const groups = [];
+    for (const [no, sel, gap = 0, kind, base = 0] of list) {
+      const els = [...slide.querySelectorAll(sel)];
+      els.forEach((el, i) => {
+        el.classList.add('stp');
+        if (kind) el.classList.add(kind);
+        if (kind !== 'bar' && el.classList.contains('jbar')) el.classList.add('bar');
+        el.style.setProperty('--d', `${(base + i * gap).toFixed(2)}s`);
+        el.dataset.step = no;
+      });
+      const g = groups.find(g => g.no === no);
+      if (g) g.els.push(...els); else groups.push({no, els});
+    }
+    steps.set(slide, groups.map(g => g.els));
+  }
+  // 숫자는 0부터 올라가며 나타남
+  const countUp = el => {
+    const m = el.textContent.match(/^([^\d]*)([\d.]+)(.*)$/);
+    if (!m) return;
+    const [, pre, num, post] = m, to = parseFloat(num), dec = (num.split('.')[1] || '').length, t0 = performance.now();
+    const tick = t => { const k = Math.min(1, (t - t0) / 900), v = to * (1 - Math.pow(1 - k, 3)); el.textContent = pre + v.toFixed(dec) + post; if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  };
+  const cur = () => document.querySelector('.slide.on');
+  const shownCount = s => (steps.get(s) || []).filter(g => g[0]?.classList.contains('shown')).length;
+  const setShown = (s, n) => (steps.get(s) || []).forEach((g, i) => g.forEach(el => {
+    const on = i < n, was = el.classList.contains('shown');
+    el.classList.toggle('shown', on);
+    // 움직이는 화면: 나타날 때 처음부터 재생, 숨기면 멈춤
+    if (el.dataset.gif && on !== was) el.src = on ? `${el.dataset.gif}?t=${Date.now()}` : el.dataset.still;
+    const v = el.querySelector('video');
+    if (v && on !== was) { if (on) { v.currentTime = 0; v.play().catch(() => {}); } else v.pause(); }
+    if (on && !was) el.querySelectorAll('.num, b').forEach(b => { if (/^[+]?[\d.]+(%|곳)$/.test(b.textContent.trim())) countUp(b); });
+  }));
+  const NEXT = ['ArrowRight', 'PageDown', ' ', 'Enter'], PREV = ['ArrowLeft', 'PageUp', 'Backspace'];
+  addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('button') && [' ', 'Enter'].includes(e.key)) return;
+    const s = cur(); if (!s) return;
+    const total = (steps.get(s) || []).length, n = shownCount(s);
+    if (NEXT.includes(e.key) && n < total) { e.preventDefault(); e.stopImmediatePropagation(); setShown(s, n + 1); }
+    else if (PREV.includes(e.key) && n > 0) { e.preventDefault(); e.stopImmediatePropagation(); setShown(s, n - 1); }
+    else if (NEXT.includes(e.key) || PREV.includes(e.key)) {
+      const back = PREV.includes(e.key);
+      setTimeout(() => { const t = cur(); if (t && t !== s) setShown(t, back ? (steps.get(t) || []).length : 0); });
+    }
+  }, true);
+  // 처음 열 때와 주소(#번호)로 바로 갈 때는 그 장의 움직임을 처음부터
+  steps.forEach((_, s) => setShown(s, 0));
+  addEventListener('hashchange', () => setTimeout(() => { const t = cur(); if (t) setShown(t, 0); }));
+  // ?step=숫자 로 열면 그 장의 움직임을 그만큼 보여 준 상태로 시작 (대본 검토 화면에서 사용)
+  const q = new URLSearchParams(location.search).get('step');
+  if (q) setTimeout(() => { const t = cur(); if (t) setShown(t, +q); }, 120);
+}
+</script>
+
+<div id="subs" aria-live="polite"><p></p></div>
+<script>
+{
+  const CUES = [{"slide": 1, "step": 0, "lines": ["제주를 기억하고", "다시 찾게 만드는 곳"], "dur": 3.56}, {"slide": 1, "step": 0, "lines": ["제주 구옥", "복합 문화 팝업 눌굽입니다"], "dur": 3.56}, {"slide": 2, "step": 0, "lines": ["팝업 행사와 박람회에 다녀왔을 때", "어떤 기억이 남았나요?"], "dur": 5.3}, {"slide": 2, "step": 0, "lines": ["혹시 산 물건만 남지 않았나요?"], "dur": 2.91}, {"slide": 2, "step": 1, "lines": ["대부분의 박람회는", "보고 사는 곳입니다"], "dur": 3.78}, {"slide": 2, "step": 1, "lines": ["사지 않으면 남는 게 없었습니다"], "dur": 3.13}, {"slide": 2, "step": 2, "lines": ["그래서 겪고, 만들고", "약속하는 곳을 기획했습니다"], "dur": 4.65}, {"slide": 2, "step": 3, "lines": ["요즘 팝업은", "나를 넣어 가져가는 곳입니다"], "dur": 4.0}, {"slide": 3, "step": 0, "lines": ["제주 이야기를 담을 곳으로", "제주 구옥의 구조를 골랐습니다"], "dur": 5.52}, {"slide": 3, "step": 1, "lines": ["제주만의 독특한", "가옥 구조인 올레에서 정낭까지"], "dur": 4.65}, {"slide": 3, "step": 1, "lines": ["번호를 따라 걷습니다"], "dur": 2.26}, {"slide": 3, "step": 2, "lines": ["또한 여기에", "제주에 다시 올 마음을 넣었습니다"], "dur": 4.43}, {"slide": 4, "step": 0, "lines": ["제주는 다시 오는 여행지입니다"], "dur": 3.13}, {"slide": 4, "step": 1, "lines": ["방문객의 90.1%가", "다시 찾은 사람입니다"], "dur": 3.34}, {"slide": 4, "step": 2, "lines": ["95.2%는", "다시 오고 싶다고 답했습니다"], "dur": 3.13}, {"slide": 4, "step": 3, "lines": ["제주도도 ‘제주와의 약속’", "캠페인을 했습니다"], "dur": 4.21}, {"slide": 4, "step": 3, "lines": ["눌굽은 그 약속을", "정낭에 직접 겁니다"], "dur": 3.56}, {"slide": 5, "step": 0, "lines": ["브랜드 이름은 눌굽입니다"], "dur": 2.69}, {"slide": 5, "step": 0, "lines": ["눌굽은 집에서 곡식을", "쌓아 두던 자리를 말합니다"], "dur": 4.65}, {"slide": 5, "step": 0, "lines": ["여기에 제주의 기억이", "쌓이는 집이라는 뜻을 담았습니다"], "dur": 5.3}, {"slide": 6, "step": 0, "lines": ["구성한 팝업 공간의 요소들입니다"], "dur": 3.34}, {"slide": 6, "step": 1, "lines": ["구옥의 공간마다", "다른 체험을 넣었습니다"], "dur": 4.0}, {"slide": 7, "step": 0, "lines": ["정낭을 이용하여", "다시 오는 약속을 만듭니다"], "dur": 4.21}, {"slide": 7, "step": 1, "lines": ["정낭에 걸린 막대 하나는", "곧 돌아온다는 뜻입니다"], "dur": 4.65}, {"slide": 7, "step": 2, "lines": ["엽서에", "다음 여행 약속을 적어 겁니다"], "dur": 3.56}, {"slide": 7, "step": 2, "lines": ["걸어 둔 약속은", "다음 회차에 전시되고"], "dur": 3.56}, {"slide": 7, "step": 2, "lines": ["다시 와서 찾을 수 있습니다"], "dur": 2.69}, {"slide": 8, "step": 0, "lines": ["체험 강사로 일할 때, 접수와", "손님 응대가 가장 힘들었습니다"], "dur": 5.52}, {"slide": 8, "step": 0, "lines": ["그 일을", "AI 에이전트에게 맡겼습니다"], "dur": 3.34}, {"slide": 8, "step": 1, "lines": ["조건을 되묻고", "접수 번호까지 줍니다"], "dur": 3.56}, {"slide": 9, "step": 0, "lines": ["눌굽을 알리는 홍보물입니다"], "dur": 2.91}, {"slide": 9, "step": 1, "lines": ["엽서와 키링, 방향제 상자", "공간 사인까지"], "dur": 3.78}, {"slide": 9, "step": 1, "lines": ["함께 디자인했습니다"], "dur": 2.26}, {"slide": 9, "step": 2, "lines": ["홈페이지에서 구옥을 둘러보고", "바로 신청합니다"], "dur": 4.65}, {"slide": 10, "step": 0, "lines": ["이 팝업 행사의 기대효과입니다"], "dur": 3.13}, {"slide": 10, "step": 1, "lines": ["방문객은 약속을, 가게는 무대를", "제주도는 재방문을 얻습니다"], "dur": 5.73}, {"slide": 10, "step": 2, "lines": ["운영 수익은 체험비, 판매", "수수료 세 가지입니다"], "dur": 4.43}, {"slide": 11, "step": 0, "lines": ["정낭에 막대 하나가 걸려 있으면", "곧 돌아온다는 뜻입니다"], "dur": 5.3}, {"slide": 11, "step": 1, "lines": ["눌굽에서", "곧 돌아올 약속을 걸어 주세요"], "dur": 3.78}, {"slide": 11, "step": 1, "lines": ["감사합니다"], "dur": 1.39}];
+  const box = document.querySelector('#subs p');
+  const BAND = .13;
+  const fit2 = () => {
+    const on = document.body.classList.contains('subs');
+    const band = on ? Math.round(innerHeight * BAND) : 0;
+    document.documentElement.style.setProperty('--band', band + 'px');
+    document.documentElement.style.setProperty('--s', Math.min(innerWidth / 1600, (innerHeight - band) / 900));
+  };
+  document.body.classList.add('subs');
+  addEventListener('resize', fit2); fit2();
+  let key = '', timers = [];
+  const show = lines => { box.innerHTML = lines.map(l => l.replace(/&/g, '&amp;').replace(/</g, '&lt;')).join('<br>'); };
+  const play = (slide, step) => {
+    timers.forEach(clearTimeout); timers = []; show([]);
+    let t = 0;
+    for (const c of CUES.filter(c => c.slide === slide && c.step === step)) {
+      timers.push(setTimeout(() => show(c.lines), t * 1000));
+      t += c.dur;
+      timers.push(setTimeout(() => show([]), t * 1000));
+      t += 2 / 24;
+    }
+  };
+  setInterval(() => {
+    const s = document.querySelector('.slide.on'); if (!s) return;
+    const slide = parseInt(location.hash.slice(1), 10) || 1;
+    const step = new Set([...s.querySelectorAll('.stp.shown')].map(e => e.dataset.step)).size;
+    const k = slide + ':' + step;
+    if (k !== key) { key = k; play(slide, step); }
+  }, 100);
+  addEventListener('keydown', e => {
+    if (e.key === 'c' || e.key === 'C' || e.key === 'ㅊ') { document.body.classList.toggle('subs'); fit2(); }
+  });
+}
+</script>
+</body>
+</html>

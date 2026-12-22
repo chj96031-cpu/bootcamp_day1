@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[눌굽, 제주가 쌓이는 집]-제주 구옥 복합 문화 팝업 · 대본 한 줄씩 검토</title>
+<style>
+:root{--ink:#303234;--mute:#66686c;--line:#d9d1c2;--hanji:#f4f0e8;--leaf:#41594a;--cam:#a8343c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--hanji);color:var(--ink);font:16px/1.5 "Gowun Dodum","Malgun Gothic",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:14px 14px 40px;display:grid;gap:12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{font:800 18px "Hahmlet","Malgun Gothic",serif;margin:0}
+.prog{font-weight:700;color:var(--leaf)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--leaf);width:0}
+.view{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:760px){.view{grid-template-columns:1fr}}
+.frame{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#222;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.card{background:#fff;border-radius:12px;padding:16px;display:grid;gap:10px}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.no{background:var(--cam);color:#fff;border-radius:999px;padding:2px 12px;font-weight:700}
+.no.entry{background:var(--ink)}
+.motion{color:var(--mute)}
+.line{font:700 24px/1.45 "Hahmlet","Malgun Gothic",serif;margin:0;white-space:pre-wrap}
+.line.empty{color:#9a9a9a;font-weight:400}
+.orig{font-size:14px;color:var(--mute)}
+textarea{width:100%;min-height:90px;font:20px/1.45 "Gowun Dodum","Malgun Gothic",sans-serif;border:2px solid var(--leaf);border-radius:8px;padding:8px}
+.state{font-weight:700}.state.ok{color:var(--leaf)}.state.ed{color:var(--cam)}.state.todo{color:var(--mute)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button{font:700 16px "Gowun Dodum","Malgun Gothic",sans-serif;border:0;border-radius:8px;padding:10px 16px;cursor:pointer;background:var(--line);color:var(--ink)}
+button.ok{background:var(--leaf);color:#fff}button.ed{background:var(--cam);color:#fff}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hint{font-size:13px;color:var(--mute)}
+.list{display:flex;flex-wrap:wrap;gap:4px}
+.list button{padding:4px 8px;font-size:13px;min-width:34px}
+.list button.ok{background:#cfdcd3;color:var(--ink)}.list button.ed{background:#f1c9cc;color:var(--ink)}
+.list button.cur{outline:3px solid var(--ink)}
+.time{font-size:14px;color:var(--mute)}
+.alts{display:grid;gap:6px}.alts:empty{display:none}
+.why{margin:0;font-size:15px;background:#fbf3e6;border-left:4px solid var(--cam);padding:6px 10px;border-radius:4px}
+.alts b{font-size:14px;color:var(--leaf)}
+.alts button{text-align:left;font-weight:400;font-size:16px;background:var(--hanji);border:2px solid transparent;display:flex;gap:8px}
+.alts button i{font-style:normal;font-weight:700;color:var(--cam);flex:none}
+.alts button.sel{border-color:var(--leaf);background:#e3ebe5}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>대본 고친 안 고르기</h1>
+    <span class="prog" id="prog"></span>
+  </header>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="view">
+    <div class="frame"><iframe id="deck" title="그 문장을 읽을 때의 슬라이드 화면" tabindex="-1"></iframe></div>
+    <div class="card">
+      <div class="meta"><span class="no" id="no"></span><span class="motion" id="motion"></span></div>
+      <p class="line" id="line"></p>
+      <div id="editBox" hidden>
+        <textarea id="edit" aria-label="문장 고치기"></textarea>
+        <div class="btns" style="margin-top:8px"><button class="ok" id="save">고친 문장 저장</button><button id="cancel">취소</button></div>
+      </div>
+      <p class="orig" id="orig" hidden></p>
+      <div class="alts" id="alts"></div>
+      <div class="meta"><span class="state" id="state"></span></div>
+      <div class="btns" id="actions">
+        <button class="ok" id="okBtn">✓ 이걸로 정하고 다음</button>
+        <button class="ed" id="edBtn">✎ 고치기</button>
+        <button id="prev">← 이전</button>
+        <button id="next">다음 →</button>
+      </div>
+      <p class="hint">키보드: Enter 컨펌 · E 고치기 · ← → 이동 (고치는 중에는 Ctrl+Enter 저장, Esc 취소)</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta"><b>전체 줄</b><span class="time" id="time"></span></div>
+    <div class="list" id="list"></div>
+    <div class="btns"><button id="copy">검토 결과 복사</button><button id="reset">처음 대본으로 되돌리기</button></div>
+  </div>
+</main>
+<script>
+// [슬라이드 번호, 보여 줄 움직임 수, 번호, 화면 움직임, 지금 문장(12/21 컨펌), 고친 안들, 고친 이유]
+// 고친 안이 있는 줄만 '아직 안 봄'으로 두고, 나머지는 컨펌된 상태로 시작한다.
+const SCRIPT = [
+  [1, 0, "▶ 1장", "표지", "사람들이 제주를 기억하고 찾게 만들기 위한 공간인 제주 구옥 복합 문화 팝업, 눌굽입니다.", ["제주를 기억하고 다시 찾게 만드는 곳, 제주 구옥 복합 문화 팝업 눌굽입니다.", "제주 구옥 복합 문화 팝업, 눌굽입니다."], "길고 '~위한 공간인'이 무거워요. 3번은 시간을 줄이는 짧은 안."],
+  [2, 0, "▶ 2장", "제목 \"사지 않으면 남는 게 없던 박람회\"", "팝업 행사와 박람회 등을 방문했을때 어떤 기억이 남았나요? 혹시 물건을 산 기억만 남지 않았나요.", ["팝업이나 박람회에 다녀오면, 무엇이 남았나요?", "팝업 행사와 박람회에 다녀왔을 때 어떤 기억이 남았나요? 혹시 산 물건만 남지 않았나요?"], "띄어쓰기(했을 때)와 끝 물음표. 2번은 질문 하나로 줄인 안."],
+  [2, 1, "2-1", "박람회 카드가 나타남", "현재 많은 박람회는 보고 사는 곳입니다.", ["대부분의 박람회는 보고 사는 곳입니다."], "'현재 많은'이 어색해요."],
+  [2, 1, "2-1", "박람회 카드가 나타남", "사지 않으면 남는 게 없었습니다.", [], ""],
+  [2, 2, "2-2", "화살표와 \"이번 기획\" 카드", "그래서 겪고, 만들고, 약속하는 곳을 기획했습니다.", [], ""],
+  [2, 3, "2-3", "사서 → 만들어 → 나를 넣어, 70곳 숫자가 올라감", "요즘 팝업은 나를 넣어 가져가려는 곳입니다.", ["요즘 팝업은 나를 넣어 가져가는 곳입니다."], "장소가 '가져가려는' 주어가 되어 어색해요."],
+  [3, 0, "▶ 3장", "구옥 그림", "제주 이야기를 담을 곳으로 제주 구옥의 구조를 골랐습니다.", [], ""],
+  [3, 1, "3-2", "번호 1~7이 차례로 켜짐", "제주만의 독특한 가옥 구조인 올레에서 정낭까지, 번호를 따라 걷습니다.", ["올레로 들어와 정낭으로 나가는 구옥 구조를 번호 따라 걷습니다."], "올레와 정낭은 집 구조라기보다 드나드는 길과 문이에요."],
+  [3, 2, "3-3", "목표 띠", "또한 여기에 제주에 다시 올 마음을 넣었습니다.", [], ""],
+  [4, 0, "▶ 4장", "제목 \"제주는 다시 오는 여행지\"", "제주는 다시 오는 여행지입니다.", [], ""],
+  [4, 1, "4-1", "90.1%가 올라감", "제주 방문 후 구십 점 일 퍼센트가 다시 왔습니다.", ["방문객의 구십 점 일 퍼센트가 다시 찾은 사람입니다."], "조사는 '방문객 중 90.1%가 3년 안에 다시 온 사람'이에요. 지금 문장은 '한 번 온 사람의 90.1%가 다시 왔다'로 들려요."],
+  [4, 2, "4-2", "95.2%가 올라감", "또한 구십오 점 이 퍼센트가 또 오고 싶어 합니다.", ["구십오 점 이 퍼센트는 다시 오고 싶다고 답했습니다."], "'또한…또'가 겹쳐요. 설문 답이라는 게 드러나게."],
+  [4, 3, "4-3", "「제주와의 약속」 띠", "이러한 수치에 따라 지자체에서도 제주도의 약속 캠페인을 진행한적이 있었습니다. 눌굽은 그걸 정낭으로 이어 갑니다.", ["제주도도 「제주와의 약속」 캠페인을 했습니다. 눌굽은 그 약속을 정낭에 직접 겁니다.", "눌굽은 「제주와의 약속」 캠페인을 정낭에 직접 겁니다."], "수치 때문에 캠페인을 했다는 근거는 못 찾았어요. 캠페인 이름은 「제주와의 약속」. '진행한적'은 띄어 써야 해요. 3번은 짧은 안."],
+  [5, 0, "▶ 5장", "로고, 색, 서체", "브랜드 이름은 눌굽입니다. 눌굽은 집에서 곡식을 쌓아두던 자리를 말합니다.", ["브랜드 이름은 눌굽, 곡식을 쌓아 두던 자리입니다.", "브랜드 이름은 눌굽입니다. 눌굽은 집에서 곡식을 쌓아 두던 자리를 말합니다."], "띄어쓰기(쌓아 두던). 2번은 한 문장으로 줄인 안."],
+  [5, 0, "▶ 5장", "로고, 색, 서체", "여기에 제주의 기억이 쌓이는 집이라는 뜻을 담았습니다.", ["제주의 기억이 쌓이는 집이라는 뜻입니다."], "시간을 줄이는 짧은 안."],
+  [6, 0, "▶ 6장", "돌담, 올레, 정낭", "구성한 팝업 공간의 요소들입니다.", ["(바로 넘김)"], "시간을 줄이려면 6장은 말 없이 바로 넘겨도 돼요."],
+  [6, 1, "6-2", "안거리 세 칸(정지, 공방, 고팡)", "구옥 구조에 따라 각각 다른 행사를 넣었습니다.", ["구옥의 공간마다 다른 체험을 넣었습니다."], "슬라이드에 나오는 것은 '행사'가 아니라 체험과 판매예요."],
+  [6, 2, "6-3", "눌굽 마당과 밖거리 공방", "(그냥 넘기기)", [], ""],
+  [7, 0, "▶ 7장", "빈 정낭", "정낭을 이용하여 다시 오는 약속을 만듭니다.", [], ""],
+  [7, 1, "7-1", "약속 종이가 하나둘 걸림", "정낭에 걸린 막대 하나는 곧 돌아올게요라는 말입니다.", ["정낭에 걸린 막대 하나는 곧 돌아온다는 뜻입니다.", "막대 하나는 곧 돌아온다는 뜻입니다."], "'곧 돌아올게요라는 말'은 인용이 어색하게 붙어 있어요."],
+  [7, 2, "7-3", "적고, 걸고, 쌓이고 다시 찾고", "엽서에 다음 여행 약속을 적어 겁니다.", [], ""],
+  [7, 2, "7-3", "적고, 걸고, 쌓이고 다시 찾고", "걸어 둔 약속은 다음 회차 눌굽에 전시됩니다.", ["다음 회차에 와서 내 약속을 찾을 수 있습니다.", "걸어 둔 약속은 다음 회차에 전시되고, 다시 와서 찾을 수 있습니다."], "정하신 핵심인 '내 약속 찾으러 다시 오기'가 빠졌어요."],
+  [8, 0, "▶ 8장", "강사 경험 문장", "제가 체험 강사를 해보았을때, 접수및 손님 응대가 가장 힘들었습니다.", ["체험 강사로 일할 때, 접수와 손님 응대가 가장 힘들었습니다.", "제가 체험 강사를 해 보았을 때, 접수 및 손님 응대가 가장 힘들었습니다."], "띄어쓰기(해 보았을 때, 접수 및). 3번은 띄어쓰기만 고친 안."],
+  [8, 0, "▶ 8장", "강사 경험 문장", "그래서 그 일을 에이아이 에이전트에게 맡겼습니다.", ["그 일을 에이아이 에이전트에게 맡겼습니다."], "시간을 줄이는 짧은 안."],
+  [8, 1, "8-2", "4단계가 한 칸씩 켜짐", "조건을 되묻고, 접수 번호까지 줍니다.", [], ""],
+  [8, 1, "시연", "녹화 시연 25초", "시연", [], ""],
+  [9, 0, "▶ 9장", "포스터, 인스타그램, 웹페이지", "눌굽을 알리는 홍보물입니다.", [], ""],
+  [9, 1, "9-3", "아랫줄 굿즈와 사인", "엽서, 키링, 방향제 상자도 함께 디자인했습니다.", ["엽서와 키링, 방향제 상자, 공간 사인까지 함께 디자인했습니다."], "화면에 나오는 손글씨 공간 사인이 빠졌어요."],
+  [10, 0, "▶ 10장", "제목", "이 팝업행사의 기대효과입니다.", ["이 팝업 행사의 기대효과입니다.", "(바로 넘김)"], "띄어쓰기(팝업 행사). 3번은 시간을 줄이는 안."],
+  [10, 1, "10-1", "카드 3장", "방문객은 약속을, 가게는 무대를, 제주도는 재방문을 얻습니다.", [], ""],
+  [10, 2, "10-2", "체험비 + 직접 판매 + 판매 수수료", "운영 수익은 체험비, 판매, 수수료 세 가지입니다.", ["수익은 체험비, 판매, 수수료 세 가지입니다."], "시간을 줄이는 짧은 안."],
+  [11, 0, "▶ 11장", "로고", "정낭에 막대 하나가 걸려 있으면,", ["정낭에 막대 하나가 걸려 있으면, 곧 돌아온다는 뜻입니다."], "'~걸려 있으면,'에 이어지는 말이 없어 문장이 끊겨요."],
+  [11, 1, "11-2", "동백 막대 → \"곧 돌아올게요\"", "눌굽에서 곧 돌아올 약속을 걸어 주세요.", [], ""],
+  [11, 1, "11-2", "동백 막대 → \"곧 돌아올게요\"", "감사합니다.", [], ""]
+];
+const KEY = 'nulgup-script-review-v3';
+const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+let rows = SCRIPT.map((r, i) => ({ slide: r[0], step: r[1], no: r[2], motion: r[3], orig: r[4], alts: r[5] || [], why: r[6] || '', text: saved.rows?.[i]?.text ?? r[4], state: saved.rows?.[i]?.state ?? ((r[5] || []).length ? '' : 'ok') }));
+let cur = Math.min(saved.cur ?? Math.max(0, rows.findIndex(r => !r.state)), rows.length - 1), lastFrame = '';
+const $ = id => document.getElementById(id);
+const store = () => localStorage.setItem(KEY, JSON.stringify({ cur, rows: rows.map(r => ({ text: r.text, state: r.state })) }));
+const secs = t => t === '시연' ? 25 : t.startsWith('(') ? 0 : (t.match(/[가-힣]/g) || []).length / 4.6 + .35;
+const mm = n => `${Math.floor(n / 60)}분 ${String(Math.round(n % 60)).padStart(2, '0')}초`;
+
+function render() {
+  const r = rows[cur];
+  const src = `presentation-short.html?step=${r.step}#${r.slide}`;
+  if (src !== lastFrame) { $('deck').src = `presentation-short.html?step=${r.step}&r=${Date.now()}#${r.slide}`; lastFrame = src; }
+  $('no').textContent = r.no; $('no').className = 'no' + (r.no.startsWith('▶') ? ' entry' : '');
+  $('motion').textContent = r.motion;
+  $('line').textContent = r.text; $('line').className = 'line' + (r.text.startsWith('(') ? ' empty' : '');
+  $('orig').hidden = r.text === r.orig; $('orig').textContent = '지금 문장: ' + r.orig;
+  const opts = r.alts.length ? [r.orig, ...r.alts] : [];
+  $('alts').innerHTML = opts.length ? (r.why ? `<p class="why">${r.why}</p>` : '') + '<b>고르기 (숫자 키 1~' + opts.length + ', 고른 뒤 고치기도 돼요)</b>' + opts.map((t, i) => `<button data-t="${i}" class="${t === r.text ? 'sel' : ''}"><i>${i + 1}</i><span>${i ? '고친 안: ' : '지금 그대로: '}${t}</span></button>`).join('') : '';
+  $('state').textContent = r.state === 'ok' ? '✓ 컨펌함' : r.state === 'ed' ? '✎ 고침 (컨펌함)' : '아직 안 봄';
+  $('state').className = 'state ' + (r.state || 'todo');
+  const done = rows.filter(x => x.state).length;
+  const todo = rows.filter(x => !x.state).length;
+  $('prog').textContent = `${cur + 1} / ${rows.length}줄 · 고를 줄 ${todo}개 남음`;
+  $('bar').style.width = `${done / rows.length * 100}%`;
+  $('list').innerHTML = rows.map((x, i) => `<button class="${x.state} ${i === cur ? 'cur' : ''}" data-i="${i}" title="${x.no} ${x.text.replace(/"/g, '&quot;')}">${i + 1}</button>`).join('');
+  $('time').textContent = `예상 길이 ${mm(rows.reduce((a, x) => a + secs(x.text), 0))} (시연 포함, 목표 2분 20초 안)`;
+  store();
+}
+// 미리보기에서는 슬라이드 아래 이동 버튼과 시간 표시를 숨김
+$('deck').addEventListener('load', () => { try { $('deck').contentDocument.head.insertAdjacentHTML('beforeend', '<style>.nav,#bar{display:none!important}</style>'); } catch (e) {} });
+const go = i => { closeEdit(); cur = Math.max(0, Math.min(rows.length - 1, i)); render(); };
+const confirmLine = () => { const r = rows[cur]; r.state = r.text === r.orig ? 'ok' : 'ed'; const n = rows.findIndex((x, i) => i > cur && !x.state); go(n >= 0 ? n : rows.findIndex(x => !x.state) >= 0 ? rows.findIndex(x => !x.state) : cur); };
+function openEdit() { $('editBox').hidden = false; $('line').hidden = true; $('actions').hidden = true; $('edit').value = rows[cur].text; $('edit').focus(); $('edit').select(); }
+function closeEdit() { $('editBox').hidden = true; $('line').hidden = false; $('actions').hidden = false; }
+function saveEdit() { const v = $('edit').value.trim(); if (v) { rows[cur].text = v; rows[cur].state = v === rows[cur].orig ? 'ok' : 'ed'; } closeEdit(); render(); }
+
+$('okBtn').onclick = confirmLine; $('edBtn').onclick = openEdit;
+$('prev').onclick = () => go(cur - 1); $('next').onclick = () => go(cur + 1);
+$('save').onclick = saveEdit; $('cancel').onclick = () => { closeEdit(); render(); };
+const pick = i => { const r = rows[cur], opts = [r.orig, ...r.alts]; if (!r.alts.length || !opts[i]) return; r.text = opts[i]; r.state = ''; render(); };
+$('alts').onclick = e => { const b = e.target.closest('button'); if (b) pick(+b.dataset.t); };
+$('list').onclick = e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); };
+$('copy').onclick = () => {
+  const text = rows.map((r, i) => `${i + 1}\t${r.no}\t${r.motion}\t${r.text}\t${r.state === 'ok' ? '컨펌' : r.state === 'ed' ? '고침' : '미검토'}`).join('\n');
+  navigator.clipboard.writeText(text).then(() => { $('copy').textContent = '복사했어요'; setTimeout(() => $('copy').textContent = '검토 결과 복사', 1500); });
+};
+$('reset').onclick = () => { if (confirm('고친 문장과 컨펌 표시를 모두 지우고 처음 대본으로 돌아갈까요?')) { localStorage.removeItem(KEY); location.reload(); } };
+addEventListener('keydown', e => {
+  if (!$('editBox').hidden) {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveEdit(); }
+    else if (e.key === 'Escape') { closeEdit(); render(); }
+    return;
+  }
+  if (e.target.closest('button') && e.key === 'Enter') return;
+  if (e.key === 'Enter') { e.preventDefault(); confirmLine(); }
+  else if (e.key === 'e' || e.key === 'E' || e.key === 'ㄷ') { e.preventDefault(); openEdit(); }
+  else if (/^[1-9]$/.test(e.key)) pick(+e.key - 1);
+  else if (e.key === 'ArrowRight') go(cur + 1);
+  else if (e.key === 'ArrowLeft') go(cur - 1);
+});
+render();
+</script>
+</body>
+</html>
