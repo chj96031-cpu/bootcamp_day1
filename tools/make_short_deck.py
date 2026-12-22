@@ -39,7 +39,7 @@ background = '''<section data-sec="20" class="slide" aria-label="기획 배경">
       <div><b>70곳</b><span>제주 로컬브랜드가 팝업으로<br><em>2026 하반기 넉 달 동안 5번</em></span></div>
     </div>
   </div>
-  <p class="src">출처: 제주 로컬브랜드 팝업 보도(제민일보 외, 2026.8~10). 자세한 수치는 부록</p>
+  <p class="src">출처: 제주 로컬브랜드 팝업 보도(제민일보 외, 2026.8~10)</p>
 </section>'''
 
 route = [('올레', '돌담 골목'), ('정낭', '들어가는 문'), ('두 채', '안거리·밖거리 공방'), ('정지', '맛보는 부엌'), ('눌굽', '쉬는 마당'), ('고팡', '담아 가는 곳간'), ('정낭', '약속 걸고 나감')]
@@ -116,7 +116,6 @@ plan = ('''<section data-sec="20" class="slide warm" aria-label="공간 배치�
   </div></div>
 </section>''')
 
-program = take('프로그램과 판매', k='5 · 동선과 프로그램', sec='20')
 pact = take('정낭에 거는 약속', k='동선과 프로그램 · 정낭에 거는 약속', sec='15').replace(
     '<b>적고</b><span>나가기 전, 정낭 엽서(종이 막대)에 다음 제주 여행의 약속을</span>',
     '<b>적고</b><span>나가기 전, 정낭 엽서(종이 막대)에 <em>나만의</em> 다음 제주 여행 약속을</span>').replace(
@@ -170,18 +169,8 @@ promo = '''<section data-sec="15" class="slide sky" aria-label="홍보">
 effect = take('기대효과', k='8 · 기대효과', sec='10')
 closing = take('마무리', sec='5')
 
-divider = '''<section class="slide warm end nomark" aria-label="부록">
-  <div class="grow" style="align-items:center">
-    <span class="k">여기부터 부록</span>
-    <h2>질문이 나오면 꺼내는 장</h2>
-    <p>프로그램과 판매(사진·콜라보) · 트렌드 수치 · 제주와의 약속 협력 제안 · 공간 지도 · 운영 계획 · 출처</p>
-  </div>
-</section>'''
-
-appendix = [program.replace(' data-sec="20"', '')] + [take(l, k=f'부록 · {l}') for l in
-            ['트렌드 근거', '제주와의 약속', '공간과 동선', '운영 계획', '참고 자료']]
-
-main = '\n\n'.join([take('표지', sec='5'), background, goal, revisit, brand, plan, pact, agent, promo, effect, closing, divider] + appendix)
+# 12/22 확정: 질문용 부록 장은 모두 뺐다(원본 presentation.html에는 남아 있음)
+main = '\n\n'.join([take('표지', sec='5'), background, goal, revisit, brand, plan, pact, agent, promo, effect, closing])
 
 css = '''.promo{display:flex;gap:22px;align-items:center;justify-content:center;flex-direction:row}
 .promo figure{margin:0;text-align:center}
@@ -263,7 +252,7 @@ tail = tail.replace(
     const secOf = s => +(s.dataset.sec || 0), total = slides.reduce((a, s) => a + secOf(s), 0);
     const upto = slides.slice(0, cur + 1).reduce((a, s) => a + secOf(s), 0);
     const mm = n => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
-    document.getElementById('time').textContent = secOf(slides[cur]) ? `${secOf(slides[cur])}초 · 누적 ${mm(upto)} / ${mm(total)}` : '부록';""")
+    document.getElementById('time').textContent = secOf(slides[cur]) ? `${secOf(slides[cur])}초 · 누적 ${mm(upto)} / ${mm(total)}` : '';""")
 
 
 # 움직임: 12/21에 고른 핵심 16개. 오른쪽 화살표(또는 PageDown·스페이스)를 누를 때마다 번호 순서대로 하나씩 나타난다.
@@ -376,6 +365,9 @@ STEPS_JS = r"""
 }
 </script>
 </body>"""
+# 부록의 누르는 지도와 함께 쓰던 스크립트도 뺀다
+z0, z1 = tail.index("  const zones = ["), tail.index("  const jn = bars")
+tail = tail[:z0] + tail[z1:]
 tail = tail.replace('</body>', STEPS_JS, 1)
 
 
